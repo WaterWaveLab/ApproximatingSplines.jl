@@ -11,6 +11,8 @@ Consider a single wave cycle of elevation `η(t) = cos(π (t − 3) / 3)` metres
 
 [tut_gauge-1](@example)
 
+[The two crossings of the half-metre level bracket the crest of the synthetic wave. The shaded lobe contributes positive area even though the signed area over a cycle nearly vanishes.](@drawing:gauge_cycle)
+
 Fitting twelve uniform cubic spans matches every analytical quantity through [`turning_points`](@ref), [`spline_roots`](@ref), [`derivative`](@ref) and [`integral`](@ref), combining the B-spline calculus of [DeBoor2001](@cite), Chapters IX and X, with the piecewise Bernstein root finder of [Farouki2008](@cite), Sections 11.2, 11.6 and 11.8. Establishing this clean baseline separates approximation error from measurement noise in the steps that follow. See [levels](@manual) for the piecewise Bernstein root finder.
 
 ## Smooth noisy readings and check slopes
@@ -23,13 +25,13 @@ Raw central differences yield a root mean square slope error of `0.316` m/s, mor
 
 ## Break the fit with a spike and unequal variance
 
-Wave gauges near a breaking or aerated crest often exhibit larger scatter at the crest than in quiet troughs, alongside isolated electrical spikes. Let the local noise standard deviation rise from `0.012` m in the troughs to `0.090` m at the crest, and inject a single `+0.90` m spike at `t = 2.625` s. First inspect how ordinary least squares responds to the spike, then compare naive `:conditional` uncertainty against heteroskedastic `:hc2` uncertainty on the unpenalised linear fit without the spike.
+Wave gauges near a breaking or aerated crest often exhibit larger scatter at the crest than in quiet troughs, alongside isolated electrical spikes. Let the local noise standard deviation rise from `0.012` m in the troughs to `0.090` m at the crest, and inject a single `+0.90` m spike at `t = 2.625` s. Fit the spiked record by penalised least squares. For the uncertainty comparison, remove the spike and fit an eight-span cubic without a penalty. Compare its `:conditional` and `:hc2` standard errors.
 
 [tut_gauge-3](@example)
 
-Ordinary least squares pulls the crest more than `0.10` s early to `2.8951` s, raises the face slope at `2` s to `1.1066` m/s, and biases the full-cycle signed area away from zero to `0.0649` m s. Meanwhile, the naive `:conditional` band, described in [Wood2017](@cite), Section 6.10, pools quiet troughs and noisy crests into one constant variance: at the crest (`t = 3` s) its standard error `0.0138` m is half the honest leverage-adjusted heteroskedastic `:hc2` value `0.0276` m following [Ghysels2018](@cite), Section 2.3, p. 64, Eq. (2.3.1), and [Davison1997](@cite), pp. 259–260, whereas in the quiet trough (`t = 0.5` s) it over-reports `0.0148` m against `0.0038` m.
+Penalised least squares pulls the crest more than `0.10` s early to `2.8951` s, raises the face slope at `2` s to `1.1066` m/s, and biases the full-cycle signed area away from zero to `0.0649` m s. Meanwhile, the naive `:conditional` band, described in [Wood2017](@cite), Section 6.10, pools quiet troughs and noisy crests into one constant variance: at the crest (`t = 3` s) its standard error `0.0138` m is half the honest leverage-adjusted heteroskedastic `:hc2` value `0.0276` m following [Ghysels2018](@cite), Section 2.3, p. 64, Eq. (2.3.1), and [Davison1997](@cite), pp. 259–260, whereas in the quiet trough (`t = 0.5` s) it over-reports `0.0148` m against `0.0038` m.
 
-[Left: synthetic wave-gauge readings with one electrical spike before the crest; ordinary least squares shifts left while precision-weighted Huber stays near the true wave. Right: pointwise standard error across the cycle; the conditional band stays flat whereas HC2 tracks the crest-peaked uncertainty.](@drawing:tut_gauge)
+[The left panel shows how a spike pulls the least squares peak to the left. The right panel uses the record without the spike. The reference standard error propagates the known noise variances through the fitted spline. The HC2 estimate follows its rise near the crest.](@drawing:tut_gauge)
 
 Download the [synthetic gauge samples](@data:tut_gauge_samples), the [fitted wave curves](@data:tut_gauge_fits) and the [pointwise standard errors](@data:tut_gauge_se) as CSV files.
 
@@ -39,7 +41,9 @@ To handle both unequal variance and the spike cleanly, pass inverse-variance wei
 
 [tut_gauge-4](@example)
 
-The precision-weighted Huber fit, using the clipped M-estimator of [Huber2009](@cite), Sections 4.5 and 7.8.3, and [Maronna2019](@cite), pp. 26–30, brings the crest back to `2.9738` s, the face slope to `0.9392` m/s, and the signed area to `0.004` m s, more than an order of magnitude closer to zero than ordinary least squares. Pointwise residual resampling over 199 draws, following [Efron2016](@cite), Section 11.2, and [Davison1997](@cite), pp. 271–272, gives 95 per cent intervals `[0.9666, 1.0512]` m for crest height and `[−0.0468, 0.0427]` m s for signed area, both covering the true values. See [resistance](@manual) for Huber clipping and [resampling](@manual) for `:hc2` and bootstrap conditions.
+[Only the reading at 2.625 s changes. The markers track the fitted peaks as the added spike grows. The dotted line marks the true crest time of 3 s, where the program evaluates the height interval.](@animation:gauge_spike)
+
+The precision-weighted Huber fit, using the clipped M-estimator of [Huber2009](@cite), Sections 4.5 and 7.8.3, and [Maronna2019](@cite), pp. 26–30, brings the crest back to `2.9738` s, the face slope to `0.9392` m/s, and the signed area to `0.004` m s, more than an order of magnitude closer to zero than the least squares fit. Pointwise residual resampling over 199 draws, following [Efron2016](@cite), Section 11.2, and [Davison1997](@cite), pp. 271–272, gives 95 per cent intervals `[0.9666, 1.0512]` m for elevation at the fixed time `t = 3` s and `[−0.0468, 0.0427]` m s for signed area, both covering the true values. See [resistance](@manual) for Huber clipping and [resampling](@manual) for `:hc2` and bootstrap conditions.
 
 ## Test a boundary spike and check real gauges
 

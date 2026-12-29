@@ -6,6 +6,7 @@ export JULIA_LOAD_PATH := @:@stdlib
 export OMP_NUM_THREADS = 1
 export OPENBLAS_NUM_THREADS = 1
 export JULIA_NUM_THREADS = 1
+export MKL_NUM_THREADS = 1
 export RAYON_NUM_THREADS = 1
 PAGES = index tutorial-gauge tutorial-rating tutorial-bathymetry fitting smoothing constraints losses levels geometry hydraulics
 .NOTPARALLEL:
@@ -21,5 +22,6 @@ measure:
 	$(MAKE) figures
 figures:
 	$(PYTHON) -B docs/plots/draw.py
+	$(JULIA) --startup-file=no --project=. docs/plots/tutorials.jl "$(PYTHON)"
 test:
 	$(JULIA) --startup-file=no --project=test test/runtests.jl

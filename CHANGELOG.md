@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 0.1.1
+
+- Add three new static SVG illustrations (`gauge_cycle`, `rating_datum`, and `shoal_cells`) and three synchronized animations (`gauge_spike`, `rating_stages`, and `shoal_sections`) as looping GIFs for the online documentation paired with static multi-panel key-frame SVG montages in the Typst manual across all three tutorials (`tutorial-gauge`, `tutorial-rating`, and `tutorial-bathymetry`).
+
 ## 0.1.0
 
 - Fit open and periodic B-splines of arbitrary degree `p ⩾ 1` to unordered, repeated and unevenly weighted point observations with `fit_spline`, using banded Givens QR factorisation in generic scalar precision (`Float32`, `Float64`, `Double64`, `BigFloat`) with `LinearAlgebra` as the sole runtime dependency.

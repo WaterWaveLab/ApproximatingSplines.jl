@@ -19,6 +19,8 @@ Consider a smooth coastal shoal on a sloping shelf, `d(x, y) = 4.0 − 1.2 sin(�
 
 [tut_bathymetry-2](@example)
 
+[The synthetic survey and the finer grid show mean depth on a common scale. A shallow patch spans several unequal cells. Integrating the fitted surface over the new cells preserves the water volume.](@drawing:shoal_cells)
+
 The transferred fine-mesh cells preserve the exact water volume to machine precision (within `2 × 10⁻¹³` m³). Both the cell-mean histospline (`−0.17198`) and the scattered-sounding surface (`−0.17194`) match the analytical eastward slope `−0.17214` at `(3, 4)` m closely. See [cells](@manual) and [Hiemstra2014](@cite), Eq. (47), for the integral basis rows.
 
 ## Trigger the uneven-knot and measured-area traps
@@ -27,7 +29,7 @@ Two subtle pitfalls appear as soon as smoothing and uncertainty enter an unequal
 
 [tut_bathymetry-3](@example)
 
-Coefficient differences distort the flat plane by `0.2168` m, cut the eastward slope at `(4, 3)` m from `0.15` to `0.0964`, and invent a spurious curvature of `0.0095` m⁻¹. On the transect, conditioning on the preserved measured area collapses its reported standard error to `1.8 × 10⁻¹⁶` m², concealing the real survey noise in the total cross-section.
+Coefficient differences distort the flat plane by `0.2168` m, cut the eastward slope at `(4, 3)` m from `0.15` to `0.0964`, and invent a spurious curvature of `0.0095` m⁻¹. On the transect, conditioning on the preserved measured area reduces its reported standard error to roundoff (below `10⁻¹⁵` m² here), concealing the real survey noise in the total cross-section.
 
 [Left: conservative transfer of a noisy 8 by 6 coastal shoal survey onto a fine 24 by 16 wave-model mesh using roughness smoothing. Right: cross-shore slice of a tilted plane on unequal cells smoothed with penalty 5; coefficient differences bend the plane while the second-derivative roughness penalty preserves it to machine precision.](@drawing:tut_bathymetry)
 
@@ -35,11 +37,13 @@ Download the [transferred fine-mesh cells](@data:tut_bathy_fine), the [uneven-kn
 
 ## Recover with roughness smoothing and sampling covariance
 
-Switch the uneven-knot penalty to `penalty = :roughness` (order two), which integrates squared physical second derivatives as in [Wood2017](@cite), Sections 5.3.4 and 5.6.2, and therefore annihilates every plane identically regardless of knot spacing. Apply the same roughness penalty (`lambda = 0.5` m²) to a noisy `8 × 6` shoal survey (`σ = 0.06` m), transfer conservatively to the `24 × 16` mesh, inspect [`laplacian`](@ref) and [`slope_squared`](@ref), and switch the one-dimensional transect band to `covariance = :sampling`.
+Switch the uneven-knot penalty to `penalty = :roughness` (order two), which integrates squared physical second derivatives as in [Wood2017](@cite), Sections 5.3.4 and 5.6.2, and therefore assigns zero penalty to any plane regardless of knot spacing. Apply the same roughness penalty (`lambda = 0.5` m²) to a noisy `8 × 6` shoal survey (`σ = 0.06` m), transfer conservatively to the `24 × 16` mesh, inspect [`laplacian`](@ref) and [`slope_squared`](@ref), and switch the one-dimensional transect band to `covariance = :sampling`.
 
 [tut_bathymetry-4](@example)
 
-Roughness smoothing restores the tilted plane on uneven knots to `3.6 × 10⁻¹⁵` m error even at `lambda = 5.0`. On the noisy shoal, roughness smoothing reduces interior gradient root mean square error from `0.1279` to `0.0463` while conserving the total measured volume on the fine mesh to machine precision. On the cross-shore transect, `covariance = :sampling` recovers the exact area standard error `0.4699` m², matching `0.08 √(Σ h_i²)`; if a basin volume were instead known independently of the cell survey, one would pass `preserve = false` with an explicit [`Area`](@ref) constraint. See [measured](@manual) and [shore](@manual) for the exact variance formula.
+[Successive eastward sections move north across the same fixed bed. Elevation is the negative of depth. Smoothing reduces the excursions near the edges of the noisy survey. The dotted curve shows the known bed.](@animation:shoal_sections)
+
+Roughness smoothing restores the tilted plane on uneven knots to within `10⁻¹⁴` m even at `lambda = 5.0`. On the noisy shoal, roughness smoothing reduces interior gradient root mean square error from `0.1279` to `0.0463` while conserving the total measured volume on the fine mesh to machine precision. On the cross-shore transect, `covariance = :sampling` recovers the exact area standard error `0.4699` m², matching `0.08 √(Σ h_i²)`; if a basin volume were instead known independently of the cell survey, one would pass `preserve = false` with an explicit [`Area`](@ref) constraint. See [measured](@manual) and [shore](@manual) for the exact variance formula.
 
 ## Check nearshore curvature in extended precision
 
