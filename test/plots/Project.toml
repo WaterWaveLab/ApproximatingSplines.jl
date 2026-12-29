@@ -1,0 +1,16 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+[deps]
+ApproximatingSplines = "83528a95-dff6-451a-bc93-9b8c749db4fe"
+Makie = "ee78f7c6-11fb-53f2-987a-cfe4a2b5a57a"
+RecipesBase = "3cdcf5f2-1ef4-517c-9805-6587b60abb01"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[sources]
+ApproximatingSplines = {path = "../.."}
+
+[compat]
+ApproximatingSplines = "0.1"
+Makie = "0.24"
+RecipesBase = "1"
+Test = "1.10"
+julia = "1.10"

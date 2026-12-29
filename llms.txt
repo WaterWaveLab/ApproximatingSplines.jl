@@ -1,0 +1,27 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+
+# ApproximatingSplines.jl
+
+> Fit smooth open and periodic B-splines, shape-constrained curves, outlier-resistant and envelope fits, parametric curves, cell-average histosplines and two-dimensional bathymetry surfaces in pure Julia (`LinearAlgebra` only), with analytical derivatives, integrals, root-finding, inversion, uncertainty bands and conservative grid transfers.
+
+Use Julia 1.10 or later with ApproximatingSplines in the active environment. All coordinates, values and error scales use the caller's units, and working precision follows the promoted floating type (`Float32`, `Float64`, `Double64`, `BigFloat`).
+
+```julia
+using ApproximatingSplines
+times = collect(0.0:0.25:4.0)
+heights = @. 1 - (times - 2)^2 / 4
+crest = fit_spline(times, heights; degree=2, intervals=1)
+@assert spline_roots(crest, 0.75).points ≈ [1, 3]
+@assert invert(crest, 1) ≈ 2 && integral(crest, 0, 4) ≈ 8/3
+```
+
+Key conventions: fitted `Spline` objects are callable, nonperiodic splines raise `DomainError` outside the knot interval while periodic splines wrap, `diagnostics(s).residuals` gives data minus fit in input order, and `SplineSurface` rows index the first coordinate (`x`). Use `fit_surface` for point soundings and `fit_histospline` for interval or rectangular cell averages; transfer fitted means with `cell_means` and integrate rectangles with `integral(bed, xa, xb, ya, yb)`. For a noisy measured area use `confidence_band` with `covariance=:sampling`; for independent errors of unknown unequal variances under unpenalised least squares with fixed constraints use `covariance=:hc2`; for Huber or Tukey clipping in standardised units set `weighting=:precision`.
+
+## Documentation
+
+- [Getting started](https://raw.githubusercontent.com/WaterWaveLab/ApproximatingSplines.jl/main/README.md): Install the library and run gauge and survey examples.
+- [Conventions and tests](https://raw.githubusercontent.com/WaterWaveLab/ApproximatingSplines.jl/main/AGENTS.md): Numerical rules and verification commands.
+- [Agent guide](https://raw.githubusercontent.com/WaterWaveLab/ApproximatingSplines.jl/main/docs/agent/SKILL.md): Concise recipes for fitting, conservation and uncertainty.
+- [Validation targets](https://raw.githubusercontent.com/WaterWaveLab/ApproximatingSplines.jl/main/VALIDATION.md): Reproducible numerical tolerances and benchmarks.
+- [Online manual and pages](https://waterwavelab.org/docs/ApproximatingSplines/): Searchable pages, three five-act tutorials, plain-text twins and Typst PDF manual.
+- [Module](https://raw.githubusercontent.com/WaterWaveLab/ApproximatingSplines.jl/main/src/ApproximatingSplines.jl): Public exports and module help.

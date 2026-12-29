@@ -1,0 +1,1127 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.01329 176.976808" role="img" aria-label="The same shallow western shoal and deep eastern channel on two grids. Both sets of mean depths give a total volume of 36 cubic metres." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="raster-figure_1">
+  <g id="raster-patch_1">
+   <path d="M 0 176.976808  L 439.01329 176.976808  L 439.01329 0  L 0 0  L 0 176.976808  z " fill="none" />
+  </g>
+  <g id="raster-axes_1">
+   <g id="raster-patch_2">
+    <path d="M 29.791328 142.796183  L 195.112489 142.796183  L 195.112489 18.805312  L 29.791328 18.805312  L 29.791328 142.796183  z " fill="none" />
+   </g>
+   <g id="raster-matplotlib.axis_1">
+    <g id="raster-xtick_1">
+     <g id="raster-line2d_1">
+      <defs>
+       <path id="raster-meb2df33a9f" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#raster-meb2df33a9f" x="29.791328" y="142.796183" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_1">
+      <g transform="translate(27.558828 155.926886) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="raster-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#raster-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-xtick_2">
+     <g id="raster-line2d_2">
+      <g>
+       <use xlink:href="#raster-meb2df33a9f" x="71.121618" y="142.796183" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_2">
+      <g transform="translate(68.889118 155.926886) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="raster-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#raster-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-xtick_3">
+     <g id="raster-line2d_3">
+      <g>
+       <use xlink:href="#raster-meb2df33a9f" x="112.451909" y="142.796183" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_3">
+      <g transform="translate(110.219409 155.926886) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="raster-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#raster-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-xtick_4">
+     <g id="raster-line2d_4">
+      <g>
+       <use xlink:href="#raster-meb2df33a9f" x="153.782199" y="142.796183" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_4">
+      <g transform="translate(151.549699 155.926886) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="raster-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#raster-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-xtick_5">
+     <g id="raster-line2d_5">
+      <g>
+       <use xlink:href="#raster-meb2df33a9f" x="195.112489" y="142.796183" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_5">
+      <g transform="translate(192.879989 155.926886) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="raster-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#raster-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-text_6">
+     <g transform="translate(94.833237 169.479152) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="raster-LinLibertineO-45" d="M 1798 2310  L 1216 2310  L 1216 3462  C 1216 3744 1293 3872 1638 3872  L 2118 3872  C 2598 3872 2701 3616 2842 3174  C 2918 3162 2989 3174 3053 3206  C 3021 3469 2925 4083 2912 4134  C 2912 4147 2906 4154 2886 4154  C 2778 4134 2726 4128 2573 4128  L 941 4128  C 742 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 352 -6 736 0 947 0  L 2323 0  C 2630 0 3142 -13 3142 -13  C 3232 307 3328 730 3379 1056  C 3309 1088 3238 1107 3155 1088  C 3027 627 2803 250 2317 250  L 1574 250  C 1306 250 1216 352 1216 653  L 1216 2067  L 1798 2067  C 2342 2067 2362 1920 2381 1632  C 2419 1594 2554 1594 2592 1632  C 2586 1798 2579 1971 2579 2195  C 2579 2374 2586 2592 2592 2746  C 2554 2784 2419 2784 2381 2746  C 2362 2394 2342 2310 1798 2310  z " transform="scale(0.015625)" />
+       <path id="raster-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="raster-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="raster-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="raster-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="raster-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+       <path id="raster-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="raster-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#raster-LinLibertineO-45" />
+      <use xlink:href="#raster-LinLibertineO-61" transform="translate(55.699997 0)" />
+      <use xlink:href="#raster-LinLibertineO-73" transform="translate(101.399994 0)" />
+      <use xlink:href="#raster-LinLibertineO-74" transform="translate(140.399979 0)" />
+      <use xlink:href="#raster-LinLibertineO-20" transform="translate(171.999969 0)" />
+      <use xlink:href="#raster-LinLibertineO-28" transform="translate(196.999954 0)" />
+      <use xlink:href="#raster-LinLibertineO-6d" transform="translate(226.799942 0)" />
+      <use xlink:href="#raster-LinLibertineO-29" transform="translate(305.799927 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="raster-matplotlib.axis_2">
+    <g id="raster-ytick_1">
+     <g id="raster-line2d_6">
+      <defs>
+       <path id="raster-ma694e573a7" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#raster-ma694e573a7" x="29.791328" y="142.796183" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_7">
+      <g transform="translate(18.826328 146.111535) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-ytick_2">
+     <g id="raster-line2d_7">
+      <g>
+       <use xlink:href="#raster-ma694e573a7" x="29.791328" y="101.465893" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_8">
+      <g transform="translate(18.826328 104.781245) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-ytick_3">
+     <g id="raster-line2d_8">
+      <g>
+       <use xlink:href="#raster-ma694e573a7" x="29.791328" y="60.135603" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_9">
+      <g transform="translate(18.826328 63.450954) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-ytick_4">
+     <g id="raster-line2d_9">
+      <g>
+       <use xlink:href="#raster-ma694e573a7" x="29.791328" y="18.805312" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_10">
+      <g transform="translate(18.826328 22.120664) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-text_11">
+     <g transform="translate(12.368672 102.141998) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="raster-LinLibertineO-4e" d="M 3558 3277  L 3558 1184  C 3558 1062 3558 992 3514 992  C 3488 992 3392 1107 3206 1344  L 1011 4128  L 147 4141  C 109 4102 109 3968 147 3930  C 422 3910 614 3686 653 3520  L 653 851  C 653 282 544 243 96 198  C 58 160 58 26 96 -13  C 371 -6 659 0 813 0  C 960 0 1254 -6 1523 -13  C 1562 26 1562 160 1523 198  C 1075 243 966 269 966 851  L 966 2810  C 966 3027 966 3123 1018 3123  C 1056 3123 1126 3053 1235 2912  L 3469 90  C 3539 -6 3622 -64 3725 -64  C 3814 -64 3872 13 3872 134  L 3872 3277  C 3872 3846 3981 3885 4429 3930  C 4467 3968 4467 4102 4429 4141  C 4166 4134 3859 4128 3712 4128  C 3571 4128 3283 4134 3002 4141  C 2963 4102 2963 3968 3002 3930  C 3450 3885 3558 3859 3558 3277  z " transform="scale(0.015625)" />
+       <path id="raster-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="raster-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="raster-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#raster-LinLibertineO-4e" />
+      <use xlink:href="#raster-LinLibertineO-6f" transform="translate(69.899994 0)" />
+      <use xlink:href="#raster-LinLibertineO-72" transform="translate(120.299988 0)" />
+      <use xlink:href="#raster-LinLibertineO-74" transform="translate(157.499985 0)" />
+      <use xlink:href="#raster-LinLibertineO-68" transform="translate(189.099976 0)" />
+      <use xlink:href="#raster-LinLibertineO-20" transform="translate(242.899963 0)" />
+      <use xlink:href="#raster-LinLibertineO-28" transform="translate(267.899948 0)" />
+      <use xlink:href="#raster-LinLibertineO-6d" transform="translate(297.699936 0)" />
+      <use xlink:href="#raster-LinLibertineO-29" transform="translate(376.699921 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="raster-QuadMesh_1">
+    <path d="M 29.791328 142.796183  L 54.072874 142.796183  L 54.072874 125.575229  L 29.791328 125.575229  L 29.791328 142.796183  " clip-path="url(#raster-p91ddd8b837)" fill="#64adad" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 54.072874 142.796183  L 77.321162 142.796183  L 77.321162 125.575229  L 54.072874 125.575229  L 54.072874 142.796183  " clip-path="url(#raster-p91ddd8b837)" fill="#7fb9b6" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 77.321162 142.796183  L 99.536193 142.796183  L 99.536193 125.575229  L 77.321162 125.575229  L 77.321162 142.796183  " clip-path="url(#raster-p91ddd8b837)" fill="#76b5b3" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 99.536193 142.796183  L 120.717967 142.796183  L 120.717967 125.575229  L 99.536193 125.575229  L 99.536193 142.796183  " clip-path="url(#raster-p91ddd8b837)" fill="#54a5a8" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 120.717967 142.796183  L 140.866483 142.796183  L 140.866483 125.575229  L 120.717967 125.575229  L 120.717967 142.796183  " clip-path="url(#raster-p91ddd8b837)" fill="#3b8e99" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 140.866483 142.796183  L 159.981742 142.796183  L 159.981742 125.575229  L 140.866483 125.575229  L 140.866483 142.796183  " clip-path="url(#raster-p91ddd8b837)" fill="#308392" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 159.981742 142.796183  L 178.063744 142.796183  L 178.063744 125.575229  L 159.981742 125.575229  L 159.981742 142.796183  " clip-path="url(#raster-p91ddd8b837)" fill="#358795" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 178.063744 142.796183  L 195.112489 142.796183  L 195.112489 125.575229  L 178.063744 125.575229  L 178.063744 142.796183  " clip-path="url(#raster-p91ddd8b837)" fill="#4599a0" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 29.791328 125.575229  L 54.072874 125.575229  L 54.072874 106.976598  L 29.791328 106.976598  L 29.791328 125.575229  " clip-path="url(#raster-p91ddd8b837)" fill="#8cbfba" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 54.072874 125.575229  L 77.321162 125.575229  L 77.321162 106.976598  L 54.072874 106.976598  L 54.072874 125.575229  " clip-path="url(#raster-p91ddd8b837)" fill="#ccdfda" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 77.321162 125.575229  L 99.536193 125.575229  L 99.536193 106.976598  L 77.321162 106.976598  L 77.321162 125.575229  " clip-path="url(#raster-p91ddd8b837)" fill="#b7d5cf" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 99.536193 125.575229  L 120.717967 125.575229  L 120.717967 106.976598  L 99.536193 106.976598  L 99.536193 125.575229  " clip-path="url(#raster-p91ddd8b837)" fill="#5ba9aa" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 120.717967 125.575229  L 140.866483 125.575229  L 140.866483 106.976598  L 120.717967 106.976598  L 120.717967 125.575229  " clip-path="url(#raster-p91ddd8b837)" fill="#1d667f" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 140.866483 125.575229  L 159.981742 125.575229  L 159.981742 106.976598  L 140.866483 106.976598  L 140.866483 125.575229  " clip-path="url(#raster-p91ddd8b837)" fill="#184165" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 159.981742 125.575229  L 178.063744 125.575229  L 178.063744 106.976598  L 159.981742 106.976598  L 159.981742 125.575229  " clip-path="url(#raster-p91ddd8b837)" fill="#1a5171" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 178.063744 125.575229  L 195.112489 125.575229  L 195.112489 106.976598  L 178.063744 106.976598  L 178.063744 125.575229  " clip-path="url(#raster-p91ddd8b837)" fill="#338594" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 29.791328 106.976598  L 54.072874 106.976598  L 54.072874 87.000291  L 29.791328 87.000291  L 29.791328 106.976598  " clip-path="url(#raster-p91ddd8b837)" fill="#a7ccc6" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 54.072874 106.976598  L 77.321162 106.976598  L 77.321162 87.000291  L 54.072874 87.000291  L 54.072874 106.976598  " clip-path="url(#raster-p91ddd8b837)" fill="#eff2ed" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 77.321162 106.976598  L 99.536193 106.976598  L 99.536193 87.000291  L 77.321162 87.000291  L 77.321162 106.976598  " clip-path="url(#raster-p91ddd8b837)" fill="#dfe9e5" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 99.536193 106.976598  L 120.717967 106.976598  L 120.717967 87.000291  L 99.536193 87.000291  L 99.536193 106.976598  " clip-path="url(#raster-p91ddd8b837)" fill="#60abac" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 120.717967 106.976598  L 140.866483 106.976598  L 140.866483 87.000291  L 120.717967 87.000291  L 120.717967 106.976598  " clip-path="url(#raster-p91ddd8b837)" fill="#194769" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 140.866483 106.976598  L 159.981742 106.976598  L 159.981742 87.000291  L 140.866483 87.000291  L 140.866483 106.976598  " clip-path="url(#raster-p91ddd8b837)" fill="#0f2442" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 159.981742 106.976598  L 178.063744 106.976598  L 178.063744 87.000291  L 159.981742 87.000291  L 159.981742 106.976598  " clip-path="url(#raster-p91ddd8b837)" fill="#142f53" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 178.063744 106.976598  L 195.112489 106.976598  L 195.112489 87.000291  L 178.063744 87.000291  L 178.063744 106.976598  " clip-path="url(#raster-p91ddd8b837)" fill="#25768b" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 29.791328 87.000291  L 54.072874 87.000291  L 54.072874 65.646308  L 29.791328 65.646308  L 29.791328 87.000291  " clip-path="url(#raster-p91ddd8b837)" fill="#adcfc9" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 54.072874 87.000291  L 77.321162 87.000291  L 77.321162 65.646308  L 54.072874 65.646308  L 54.072874 87.000291  " clip-path="url(#raster-p91ddd8b837)" fill="#f5f6f1" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 77.321162 87.000291  L 99.536193 87.000291  L 99.536193 65.646308  L 77.321162 65.646308  L 77.321162 87.000291  " clip-path="url(#raster-p91ddd8b837)" fill="#e4ece8" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 99.536193 87.000291  L 120.717967 87.000291  L 120.717967 65.646308  L 99.536193 65.646308  L 99.536193 87.000291  " clip-path="url(#raster-p91ddd8b837)" fill="#62acac" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 120.717967 87.000291  L 140.866483 87.000291  L 140.866483 65.646308  L 120.717967 65.646308  L 120.717967 87.000291  " clip-path="url(#raster-p91ddd8b837)" fill="#183f63" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 140.866483 87.000291  L 159.981742 87.000291  L 159.981742 65.646308  L 140.866483 65.646308  L 140.866483 87.000291  " clip-path="url(#raster-p91ddd8b837)" fill="#0d1e39" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 159.981742 87.000291  L 178.063744 87.000291  L 178.063744 65.646308  L 159.981742 65.646308  L 159.981742 87.000291  " clip-path="url(#raster-p91ddd8b837)" fill="#122a4b" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 178.063744 87.000291  L 195.112489 87.000291  L 195.112489 65.646308  L 178.063744 65.646308  L 178.063744 87.000291  " clip-path="url(#raster-p91ddd8b837)" fill="#217388" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 29.791328 65.646308  L 54.072874 65.646308  L 54.072874 42.914648  L 29.791328 42.914648  L 29.791328 65.646308  " clip-path="url(#raster-p91ddd8b837)" fill="#9cc7c0" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 54.072874 65.646308  L 77.321162 65.646308  L 77.321162 42.914648  L 54.072874 42.914648  L 54.072874 65.646308  " clip-path="url(#raster-p91ddd8b837)" fill="#e2ebe6" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 77.321162 65.646308  L 99.536193 65.646308  L 99.536193 42.914648  L 77.321162 42.914648  L 77.321162 65.646308  " clip-path="url(#raster-p91ddd8b837)" fill="#cee0db" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 99.536193 65.646308  L 120.717967 65.646308  L 120.717967 42.914648  L 99.536193 42.914648  L 99.536193 65.646308  " clip-path="url(#raster-p91ddd8b837)" fill="#5eaaab" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 120.717967 65.646308  L 140.866483 65.646308  L 140.866483 42.914648  L 120.717967 42.914648  L 120.717967 65.646308  " clip-path="url(#raster-p91ddd8b837)" fill="#1b5674" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 140.866483 65.646308  L 159.981742 65.646308  L 159.981742 42.914648  L 140.866483 42.914648  L 140.866483 65.646308  " clip-path="url(#raster-p91ddd8b837)" fill="#142f53" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 159.981742 65.646308  L 178.063744 65.646308  L 178.063744 42.914648  L 159.981742 42.914648  L 159.981742 65.646308  " clip-path="url(#raster-p91ddd8b837)" fill="#183b60" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 178.063744 65.646308  L 195.112489 65.646308  L 195.112489 42.914648  L 178.063744 42.914648  L 178.063744 65.646308  " clip-path="url(#raster-p91ddd8b837)" fill="#2c7e8f" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 29.791328 42.914648  L 54.072874 42.914648  L 54.072874 18.805312  L 29.791328 18.805312  L 29.791328 42.914648  " clip-path="url(#raster-p91ddd8b837)" fill="#6db1b0" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 54.072874 42.914648  L 77.321162 42.914648  L 77.321162 18.805312  L 54.072874 18.805312  L 54.072874 42.914648  " clip-path="url(#raster-p91ddd8b837)" fill="#8fc1bc" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 77.321162 42.914648  L 99.536193 42.914648  L 99.536193 18.805312  L 77.321162 18.805312  L 77.321162 42.914648  " clip-path="url(#raster-p91ddd8b837)" fill="#84bcb8" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 99.536193 42.914648  L 120.717967 42.914648  L 120.717967 18.805312  L 99.536193 18.805312  L 99.536193 42.914648  " clip-path="url(#raster-p91ddd8b837)" fill="#55a6a8" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 120.717967 42.914648  L 140.866483 42.914648  L 140.866483 18.805312  L 120.717967 18.805312  L 120.717967 42.914648  " clip-path="url(#raster-p91ddd8b837)" fill="#348694" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 140.866483 42.914648  L 159.981742 42.914648  L 159.981742 18.805312  L 140.866483 18.805312  L 140.866483 42.914648  " clip-path="url(#raster-p91ddd8b837)" fill="#25768b" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 159.981742 42.914648  L 178.063744 42.914648  L 178.063744 18.805312  L 159.981742 18.805312  L 159.981742 42.914648  " clip-path="url(#raster-p91ddd8b837)" fill="#2b7c8e" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 178.063744 42.914648  L 195.112489 42.914648  L 195.112489 18.805312  L 178.063744 18.805312  L 178.063744 42.914648  " clip-path="url(#raster-p91ddd8b837)" fill="#42959d" stroke="#fbf9f4" stroke-width="0.35" />
+   </g>
+   <g id="raster-patch_3">
+    <path d="M 29.791328 142.796183  L 29.791328 18.805312  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="raster-patch_4">
+    <path d="M 29.791328 142.796183  L 195.112489 142.796183  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="raster-text_12">
+    <g transform="translate(29.791328 12.805312) scale(0.11 -0.11)" fill="#1c1c1c">
+     <defs>
+      <path id="raster-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+      <path id="raster-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+      <path id="raster-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+      <path id="raster-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+      <path id="raster-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+      <path id="raster-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+      <path id="raster-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#raster-LinLibertineO-28" />
+     <use xlink:href="#raster-LinLibertineO-61" transform="translate(29.799988 0)" />
+     <use xlink:href="#raster-LinLibertineO-29" transform="translate(75.499985 0)" />
+     <use xlink:href="#raster-LinLibertineO-20" transform="translate(105.299973 0)" />
+     <use xlink:href="#raster-LinLibertineO-20" transform="translate(130.299957 0)" />
+     <use xlink:href="#raster-LinLibertineO-53" transform="translate(155.299942 0)" />
+     <use xlink:href="#raster-LinLibertineO-75" transform="translate(203.799927 0)" />
+     <use xlink:href="#raster-LinLibertineO-72" transform="translate(256.899918 0)" />
+     <use xlink:href="#raster-LinLibertineO-76" transform="translate(294.099915 0)" />
+     <use xlink:href="#raster-LinLibertineO-65" transform="translate(343.799911 0)" />
+     <use xlink:href="#raster-LinLibertineO-79" transform="translate(388.499908 0)" />
+     <use xlink:href="#raster-LinLibertineO-20" transform="translate(439.999893 0)" />
+     <use xlink:href="#raster-LinLibertineO-63" transform="translate(464.999878 0)" />
+     <use xlink:href="#raster-LinLibertineO-65" transform="translate(507.799866 0)" />
+     <use xlink:href="#raster-LinLibertineO-6c" transform="translate(552.499863 0)" />
+     <use xlink:href="#raster-LinLibertineO-6c" transform="translate(578.899857 0)" />
+     <use xlink:href="#raster-LinLibertineO-73" transform="translate(605.29985 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="raster-axes_2">
+   <g id="raster-patch_5">
+    <path d="M 214.310469 142.796183  L 379.63163 142.796183  L 379.63163 18.805313  L 214.310469 18.805313  L 214.310469 142.796183  z " fill="none" />
+   </g>
+   <g id="raster-matplotlib.axis_3">
+    <g id="raster-xtick_6">
+     <g id="raster-line2d_10">
+      <g>
+       <use xlink:href="#raster-meb2df33a9f" x="214.310469" y="142.796183" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_13">
+      <g transform="translate(212.077969 155.926886) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-xtick_7">
+     <g id="raster-line2d_11">
+      <g>
+       <use xlink:href="#raster-meb2df33a9f" x="255.640759" y="142.796183" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_14">
+      <g transform="translate(253.408259 155.926886) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-xtick_8">
+     <g id="raster-line2d_12">
+      <g>
+       <use xlink:href="#raster-meb2df33a9f" x="296.97105" y="142.796183" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_15">
+      <g transform="translate(294.73855 155.926886) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-xtick_9">
+     <g id="raster-line2d_13">
+      <g>
+       <use xlink:href="#raster-meb2df33a9f" x="338.30134" y="142.796183" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_16">
+      <g transform="translate(336.06884 155.926886) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-xtick_10">
+     <g id="raster-line2d_14">
+      <g>
+       <use xlink:href="#raster-meb2df33a9f" x="379.63163" y="142.796183" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_17">
+      <g transform="translate(377.39913 155.926886) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-text_18">
+     <g transform="translate(279.352378 169.479152) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#raster-LinLibertineO-45" />
+      <use xlink:href="#raster-LinLibertineO-61" transform="translate(55.699997 0)" />
+      <use xlink:href="#raster-LinLibertineO-73" transform="translate(101.399994 0)" />
+      <use xlink:href="#raster-LinLibertineO-74" transform="translate(140.399979 0)" />
+      <use xlink:href="#raster-LinLibertineO-20" transform="translate(171.999969 0)" />
+      <use xlink:href="#raster-LinLibertineO-28" transform="translate(196.999954 0)" />
+      <use xlink:href="#raster-LinLibertineO-6d" transform="translate(226.799942 0)" />
+      <use xlink:href="#raster-LinLibertineO-29" transform="translate(305.799927 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="raster-matplotlib.axis_4">
+    <g id="raster-ytick_5">
+     <g id="raster-line2d_15">
+      <g>
+       <use xlink:href="#raster-ma694e573a7" x="214.310469" y="142.796183" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_19">
+      <g transform="translate(203.345469 146.111535) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-ytick_6">
+     <g id="raster-line2d_16">
+      <g>
+       <use xlink:href="#raster-ma694e573a7" x="214.310469" y="101.465893" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_20">
+      <g transform="translate(203.345469 104.781245) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-ytick_7">
+     <g id="raster-line2d_17">
+      <g>
+       <use xlink:href="#raster-ma694e573a7" x="214.310469" y="60.135603" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_21">
+      <g transform="translate(203.345469 63.450954) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-ytick_8">
+     <g id="raster-line2d_18">
+      <g>
+       <use xlink:href="#raster-ma694e573a7" x="214.310469" y="18.805313" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_22">
+      <g transform="translate(203.345469 22.120664) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="raster-QuadMesh_2">
+    <path d="M 214.310469 142.796183  L 222.576527 142.796183  L 222.576527 134.530125  L 214.310469 134.530125  L 214.310469 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#52a4a7" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 222.576527 142.796183  L 230.842585 142.796183  L 230.842585 134.530125  L 222.576527 134.530125  L 222.576527 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#5ba9aa" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 230.842585 142.796183  L 239.108643 142.796183  L 239.108643 134.530125  L 230.842585 134.530125  L 230.842585 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#60abac" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 239.108643 142.796183  L 247.374701 142.796183  L 247.374701 134.530125  L 239.108643 134.530125  L 239.108643 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#64adad" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 247.374701 142.796183  L 255.640759 142.796183  L 255.640759 134.530125  L 247.374701 134.530125  L 247.374701 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#66aeae" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 255.640759 142.796183  L 263.906818 142.796183  L 263.906818 134.530125  L 255.640759 134.530125  L 255.640759 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#66aeae" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 263.906818 142.796183  L 272.172876 142.796183  L 272.172876 134.530125  L 263.906818 134.530125  L 263.906818 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#64adad" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 272.172876 142.796183  L 280.438934 142.796183  L 280.438934 134.530125  L 272.172876 134.530125  L 272.172876 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#60abac" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 280.438934 142.796183  L 288.704992 142.796183  L 288.704992 134.530125  L 280.438934 134.530125  L 280.438934 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#59a8a9" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 288.704992 142.796183  L 296.97105 142.796183  L 296.97105 134.530125  L 288.704992 134.530125  L 288.704992 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#54a5a8" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 296.97105 142.796183  L 305.237108 142.796183  L 305.237108 134.530125  L 296.97105 134.530125  L 296.97105 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#4ca0a4" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 305.237108 142.796183  L 313.503166 142.796183  L 313.503166 134.530125  L 305.237108 134.530125  L 305.237108 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#499ca2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 313.503166 142.796183  L 321.769224 142.796183  L 321.769224 134.530125  L 313.503166 134.530125  L 313.503166 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#44979f" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 321.769224 142.796183  L 330.035282 142.796183  L 330.035282 134.530125  L 321.769224 134.530125  L 321.769224 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#42959d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 330.035282 142.796183  L 338.30134 142.796183  L 338.30134 134.530125  L 330.035282 134.530125  L 330.035282 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#3f929c" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 338.30134 142.796183  L 346.567398 142.796183  L 346.567398 134.530125  L 338.30134 134.530125  L 338.30134 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#41949d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 346.567398 142.796183  L 354.833456 142.796183  L 354.833456 134.530125  L 346.567398 134.530125  L 346.567398 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#42959d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 354.833456 142.796183  L 363.099514 142.796183  L 363.099514 134.530125  L 354.833456 134.530125  L 354.833456 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#44979f" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 363.099514 142.796183  L 371.365572 142.796183  L 371.365572 134.530125  L 363.099514 134.530125  L 363.099514 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#489ba1" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 371.365572 142.796183  L 379.63163 142.796183  L 379.63163 134.530125  L 371.365572 134.530125  L 371.365572 142.796183  " clip-path="url(#raster-p46e709667c)" fill="#4da1a5" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 214.310469 134.530125  L 222.576527 134.530125  L 222.576527 126.264067  L 214.310469 126.264067  L 214.310469 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#57a7a9" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 222.576527 134.530125  L 230.842585 134.530125  L 230.842585 126.264067  L 222.576527 126.264067  L 222.576527 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#71b3b1" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 230.842585 134.530125  L 239.108643 134.530125  L 239.108643 126.264067  L 230.842585 126.264067  L 230.842585 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#83bbb7" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 239.108643 134.530125  L 247.374701 134.530125  L 247.374701 126.264067  L 239.108643 126.264067  L 239.108643 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#8fc1bc" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 247.374701 134.530125  L 255.640759 134.530125  L 255.640759 126.264067  L 247.374701 126.264067  L 247.374701 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#95c4be" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 255.640759 134.530125  L 263.906818 134.530125  L 263.906818 126.264067  L 255.640759 126.264067  L 255.640759 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#95c4be" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 263.906818 134.530125  L 272.172876 134.530125  L 272.172876 126.264067  L 263.906818 126.264067  L 263.906818 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#8fc1bc" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 272.172876 134.530125  L 280.438934 134.530125  L 280.438934 126.264067  L 272.172876 126.264067  L 272.172876 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#81bab7" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 280.438934 134.530125  L 288.704992 134.530125  L 288.704992 126.264067  L 280.438934 126.264067  L 280.438934 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#6fb2b1" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 288.704992 134.530125  L 296.97105 134.530125  L 296.97105 126.264067  L 288.704992 126.264067  L 288.704992 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#5ba9aa" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 296.97105 134.530125  L 305.237108 134.530125  L 305.237108 126.264067  L 296.97105 126.264067  L 296.97105 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#489ba1" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 305.237108 134.530125  L 313.503166 134.530125  L 313.503166 126.264067  L 305.237108 126.264067  L 305.237108 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#3b8e99" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 313.503166 134.530125  L 321.769224 134.530125  L 321.769224 126.264067  L 313.503166 126.264067  L 313.503166 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#2f8191" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 321.769224 134.530125  L 330.035282 134.530125  L 330.035282 126.264067  L 321.769224 126.264067  L 321.769224 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#26788b" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 330.035282 134.530125  L 338.30134 134.530125  L 338.30134 126.264067  L 330.035282 126.264067  L 330.035282 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#237489" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 338.30134 134.530125  L 346.567398 134.530125  L 346.567398 126.264067  L 338.30134 126.264067  L 338.30134 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#237489" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 346.567398 134.530125  L 354.833456 134.530125  L 354.833456 126.264067  L 346.567398 126.264067  L 346.567398 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#26788b" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 354.833456 134.530125  L 363.099514 134.530125  L 363.099514 126.264067  L 354.833456 126.264067  L 354.833456 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#2e8091" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 363.099514 134.530125  L 371.365572 134.530125  L 371.365572 126.264067  L 363.099514 126.264067  L 363.099514 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#3a8c98" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 371.365572 134.530125  L 379.63163 134.530125  L 379.63163 126.264067  L 371.365572 126.264067  L 371.365572 134.530125  " clip-path="url(#raster-p46e709667c)" fill="#499ca2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 214.310469 126.264067  L 222.576527 126.264067  L 222.576527 117.998009  L 214.310469 117.998009  L 214.310469 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#5da9ab" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 222.576527 126.264067  L 230.842585 126.264067  L 230.842585 117.998009  L 222.576527 117.998009  L 222.576527 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#84bcb8" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 230.842585 126.264067  L 239.108643 126.264067  L 239.108643 117.998009  L 230.842585 117.998009  L 230.842585 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#a2cac3" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 239.108643 126.264067  L 247.374701 126.264067  L 247.374701 117.998009  L 239.108643 117.998009  L 239.108643 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#b3d2cc" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 247.374701 126.264067  L 255.640759 126.264067  L 255.640759 117.998009  L 247.374701 117.998009  L 247.374701 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#bad6d0" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 255.640759 126.264067  L 263.906818 126.264067  L 263.906818 117.998009  L 255.640759 117.998009  L 255.640759 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#bad6d0" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 263.906818 126.264067  L 272.172876 126.264067  L 272.172876 117.998009  L 263.906818 117.998009  L 263.906818 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#b1d2cc" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 272.172876 126.264067  L 280.438934 126.264067  L 280.438934 117.998009  L 272.172876 117.998009  L 272.172876 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#a1c9c2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 280.438934 126.264067  L 288.704992 126.264067  L 288.704992 117.998009  L 280.438934 117.998009  L 280.438934 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#83bbb7" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 288.704992 126.264067  L 296.97105 126.264067  L 296.97105 117.998009  L 288.704992 117.998009  L 288.704992 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#60abac" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 296.97105 126.264067  L 305.237108 126.264067  L 305.237108 117.998009  L 296.97105 117.998009  L 296.97105 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#44979f" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 305.237108 126.264067  L 313.503166 126.264067  L 313.503166 117.998009  L 305.237108 117.998009  L 305.237108 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#2e8091" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 313.503166 126.264067  L 321.769224 126.264067  L 321.769224 117.998009  L 313.503166 117.998009  L 313.503166 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#1e6b83" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 321.769224 126.264067  L 330.035282 126.264067  L 330.035282 117.998009  L 321.769224 117.998009  L 321.769224 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#1c5c78" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 330.035282 126.264067  L 338.30134 126.264067  L 338.30134 117.998009  L 330.035282 117.998009  L 330.035282 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#1b5473" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 338.30134 126.264067  L 346.567398 126.264067  L 346.567398 117.998009  L 338.30134 117.998009  L 338.30134 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#1b5473" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 346.567398 126.264067  L 354.833456 126.264067  L 354.833456 117.998009  L 346.567398 117.998009  L 346.567398 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#1c5c78" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 354.833456 126.264067  L 363.099514 126.264067  L 363.099514 117.998009  L 354.833456 117.998009  L 354.833456 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#1e6b83" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 363.099514 126.264067  L 371.365572 126.264067  L 371.365572 117.998009  L 363.099514 117.998009  L 363.099514 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#2d7f90" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 371.365572 126.264067  L 379.63163 126.264067  L 379.63163 117.998009  L 371.365572 117.998009  L 371.365572 126.264067  " clip-path="url(#raster-p46e709667c)" fill="#44979f" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 214.310469 117.998009  L 222.576527 117.998009  L 222.576527 109.731951  L 214.310469 109.731951  L 214.310469 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#62acac" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 222.576527 117.998009  L 230.842585 117.998009  L 230.842585 109.731951  L 222.576527 109.731951  L 222.576527 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#97c4be" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 230.842585 117.998009  L 239.108643 117.998009  L 239.108643 109.731951  L 230.842585 109.731951  L 230.842585 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#b9d5d0" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 239.108643 117.998009  L 247.374701 117.998009  L 247.374701 109.731951  L 239.108643 109.731951  L 239.108643 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#cfe1dc" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 247.374701 117.998009  L 255.640759 117.998009  L 255.640759 109.731951  L 247.374701 109.731951  L 247.374701 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#dae6e2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 255.640759 117.998009  L 263.906818 117.998009  L 263.906818 109.731951  L 255.640759 109.731951  L 255.640759 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#dae6e2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 263.906818 117.998009  L 272.172876 117.998009  L 272.172876 109.731951  L 263.906818 109.731951  L 263.906818 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#cee0db" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 272.172876 117.998009  L 280.438934 117.998009  L 280.438934 109.731951  L 272.172876 109.731951  L 272.172876 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#b7d5cf" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 280.438934 117.998009  L 288.704992 117.998009  L 288.704992 109.731951  L 280.438934 109.731951  L 280.438934 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#95c4be" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 288.704992 117.998009  L 296.97105 117.998009  L 296.97105 109.731951  L 288.704992 109.731951  L 288.704992 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#67aeae" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 296.97105 117.998009  L 305.237108 117.998009  L 305.237108 109.731951  L 296.97105 109.731951  L 296.97105 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#3f929c" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 305.237108 117.998009  L 313.503166 117.998009  L 313.503166 109.731951  L 305.237108 109.731951  L 305.237108 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#237489" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 313.503166 117.998009  L 321.769224 117.998009  L 321.769224 109.731951  L 313.503166 109.731951  L 313.503166 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#1b5775" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 321.769224 117.998009  L 330.035282 117.998009  L 330.035282 109.731951  L 321.769224 109.731951  L 321.769224 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#194366" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 330.035282 117.998009  L 338.30134 117.998009  L 338.30134 109.731951  L 330.035282 109.731951  L 330.035282 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#17375d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 338.30134 117.998009  L 346.567398 117.998009  L 346.567398 109.731951  L 338.30134 109.731951  L 338.30134 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#17385e" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 346.567398 117.998009  L 354.833456 117.998009  L 354.833456 109.731951  L 346.567398 109.731951  L 346.567398 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#194366" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 354.833456 117.998009  L 363.099514 117.998009  L 363.099514 109.731951  L 354.833456 109.731951  L 354.833456 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#1b5775" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 363.099514 117.998009  L 371.365572 117.998009  L 371.365572 109.731951  L 363.099514 109.731951  L 363.099514 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#217388" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 371.365572 117.998009  L 379.63163 117.998009  L 379.63163 109.731951  L 371.365572 109.731951  L 371.365572 117.998009  " clip-path="url(#raster-p46e709667c)" fill="#41949d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 214.310469 109.731951  L 222.576527 109.731951  L 222.576527 101.465893  L 214.310469 101.465893  L 214.310469 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#66aeae" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 222.576527 109.731951  L 230.842585 109.731951  L 230.842585 101.465893  L 222.576527 101.465893  L 222.576527 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#a5ccc5" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 230.842585 109.731951  L 239.108643 109.731951  L 239.108643 101.465893  L 230.842585 101.465893  L 230.842585 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#ccdfda" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 239.108643 109.731951  L 247.374701 109.731951  L 247.374701 101.465893  L 239.108643 101.465893  L 239.108643 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#e1eae6" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 247.374701 109.731951  L 255.640759 109.731951  L 255.640759 101.465893  L 247.374701 101.465893  L 247.374701 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#e8eeea" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 255.640759 109.731951  L 263.906818 109.731951  L 263.906818 101.465893  L 255.640759 101.465893  L 255.640759 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#e7eee9" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 263.906818 109.731951  L 272.172876 109.731951  L 272.172876 101.465893  L 263.906818 101.465893  L 263.906818 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#e1eae6" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 272.172876 109.731951  L 280.438934 109.731951  L 280.438934 101.465893  L 272.172876 101.465893  L 272.172876 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#c9ded9" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 280.438934 109.731951  L 288.704992 109.731951  L 288.704992 101.465893  L 280.438934 101.465893  L 280.438934 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#a2cac3" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 288.704992 109.731951  L 296.97105 109.731951  L 296.97105 101.465893  L 288.704992 101.465893  L 288.704992 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#6db1b0" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 296.97105 109.731951  L 305.237108 109.731951  L 305.237108 101.465893  L 296.97105 101.465893  L 296.97105 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#3c8f9a" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 305.237108 109.731951  L 313.503166 109.731951  L 313.503166 101.465893  L 305.237108 101.465893  L 305.237108 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#1d6a82" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 313.503166 109.731951  L 321.769224 109.731951  L 321.769224 101.465893  L 313.503166 101.465893  L 313.503166 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#194769" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 321.769224 109.731951  L 330.035282 109.731951  L 330.035282 101.465893  L 321.769224 101.465893  L 321.769224 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#153257" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 330.035282 109.731951  L 338.30134 109.731951  L 338.30134 101.465893  L 330.035282 101.465893  L 330.035282 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#122b4d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 338.30134 109.731951  L 346.567398 109.731951  L 346.567398 101.465893  L 338.30134 101.465893  L 338.30134 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#122b4d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 346.567398 109.731951  L 354.833456 109.731951  L 354.833456 101.465893  L 346.567398 101.465893  L 346.567398 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#153257" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 354.833456 109.731951  L 363.099514 109.731951  L 363.099514 101.465893  L 354.833456 101.465893  L 354.833456 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#194568" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 363.099514 109.731951  L 371.365572 109.731951  L 371.365572 101.465893  L 363.099514 101.465893  L 363.099514 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#1d6881" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 371.365572 109.731951  L 379.63163 109.731951  L 379.63163 101.465893  L 371.365572 101.465893  L 371.365572 109.731951  " clip-path="url(#raster-p46e709667c)" fill="#3d909a" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 214.310469 101.465893  L 222.576527 101.465893  L 222.576527 93.199835  L 214.310469 93.199835  L 214.310469 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#69afaf" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 222.576527 101.465893  L 230.842585 101.465893  L 230.842585 93.199835  L 222.576527 93.199835  L 222.576527 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#aed0ca" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 230.842585 101.465893  L 239.108643 101.465893  L 239.108643 93.199835  L 230.842585 93.199835  L 230.842585 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#dbe7e3" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 239.108643 101.465893  L 247.374701 101.465893  L 247.374701 93.199835  L 239.108643 93.199835  L 239.108643 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#eaefeb" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 247.374701 101.465893  L 255.640759 101.465893  L 255.640759 93.199835  L 247.374701 93.199835  L 247.374701 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#f2f3ef" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 255.640759 101.465893  L 263.906818 101.465893  L 263.906818 93.199835  L 255.640759 93.199835  L 255.640759 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#f2f3ef" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 263.906818 101.465893  L 272.172876 101.465893  L 272.172876 93.199835  L 263.906818 93.199835  L 263.906818 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#e9efea" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 272.172876 101.465893  L 280.438934 101.465893  L 280.438934 93.199835  L 272.172876 93.199835  L 272.172876 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#d8e5e1" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 280.438934 101.465893  L 288.704992 101.465893  L 288.704992 93.199835  L 280.438934 93.199835  L 280.438934 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#abcfc8" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 288.704992 101.465893  L 296.97105 101.465893  L 296.97105 93.199835  L 288.704992 93.199835  L 288.704992 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#71b3b1" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 296.97105 101.465893  L 305.237108 101.465893  L 305.237108 93.199835  L 296.97105 93.199835  L 296.97105 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#3a8c98" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 305.237108 101.465893  L 313.503166 101.465893  L 313.503166 93.199835  L 305.237108 93.199835  L 305.237108 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#1c627c" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 313.503166 101.465893  L 321.769224 101.465893  L 321.769224 93.199835  L 313.503166 93.199835  L 313.503166 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#17395f" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 321.769224 101.465893  L 330.035282 101.465893  L 330.035282 93.199835  L 321.769224 93.199835  L 321.769224 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#122a4b" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 330.035282 101.465893  L 338.30134 101.465893  L 338.30134 93.199835  L 330.035282 93.199835  L 330.035282 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#0f2340" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 338.30134 101.465893  L 346.567398 101.465893  L 346.567398 93.199835  L 338.30134 93.199835  L 338.30134 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#0f2340" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 346.567398 101.465893  L 354.833456 101.465893  L 354.833456 93.199835  L 346.567398 93.199835  L 346.567398 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#122a4b" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 354.833456 101.465893  L 363.099514 101.465893  L 363.099514 93.199835  L 354.833456 93.199835  L 354.833456 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#17395f" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 363.099514 101.465893  L 371.365572 101.465893  L 371.365572 93.199835  L 363.099514 93.199835  L 363.099514 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#1c607b" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 371.365572 101.465893  L 379.63163 101.465893  L 379.63163 93.199835  L 371.365572 93.199835  L 371.365572 101.465893  " clip-path="url(#raster-p46e709667c)" fill="#3b8e99" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 214.310469 93.199835  L 222.576527 93.199835  L 222.576527 84.933777  L 214.310469 84.933777  L 214.310469 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#6bb0af" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 222.576527 93.199835  L 230.842585 93.199835  L 230.842585 84.933777  L 222.576527 84.933777  L 222.576527 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#b4d3cd" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 230.842585 93.199835  L 239.108643 93.199835  L 239.108643 84.933777  L 230.842585 84.933777  L 230.842585 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#e0e9e5" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 239.108643 93.199835  L 247.374701 93.199835  L 247.374701 84.933777  L 239.108643 84.933777  L 239.108643 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#eff2ee" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 247.374701 93.199835  L 255.640759 93.199835  L 255.640759 84.933777  L 247.374701 84.933777  L 247.374701 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#f7f7f2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 255.640759 93.199835  L 263.906818 93.199835  L 263.906818 84.933777  L 255.640759 84.933777  L 255.640759 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#f7f7f2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 263.906818 93.199835  L 272.172876 93.199835  L 272.172876 84.933777  L 263.906818 84.933777  L 263.906818 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#eff2ed" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 272.172876 93.199835  L 280.438934 93.199835  L 280.438934 84.933777  L 272.172876 84.933777  L 272.172876 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#dfe8e4" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 280.438934 93.199835  L 288.704992 93.199835  L 288.704992 84.933777  L 280.438934 84.933777  L 280.438934 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#b1d2cc" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 288.704992 93.199835  L 296.97105 93.199835  L 296.97105 84.933777  L 288.704992 84.933777  L 288.704992 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#72b4b2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 296.97105 93.199835  L 305.237108 93.199835  L 305.237108 84.933777  L 296.97105 84.933777  L 296.97105 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#398b97" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 305.237108 93.199835  L 313.503166 93.199835  L 313.503166 84.933777  L 305.237108 84.933777  L 305.237108 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#1c5c78" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 313.503166 93.199835  L 321.769224 93.199835  L 321.769224 84.933777  L 313.503166 84.933777  L 313.503166 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#16345a" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 321.769224 93.199835  L 330.035282 93.199835  L 330.035282 84.933777  L 321.769224 84.933777  L 321.769224 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#102544" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 330.035282 93.199835  L 338.30134 93.199835  L 338.30134 84.933777  L 330.035282 84.933777  L 330.035282 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#0c1d37" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 338.30134 93.199835  L 346.567398 93.199835  L 346.567398 84.933777  L 338.30134 84.933777  L 338.30134 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#0c1d38" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 346.567398 93.199835  L 354.833456 93.199835  L 354.833456 84.933777  L 346.567398 84.933777  L 346.567398 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#102544" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 354.833456 93.199835  L 363.099514 93.199835  L 363.099514 84.933777  L 354.833456 84.933777  L 354.833456 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#16345a" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 363.099514 93.199835  L 371.365572 93.199835  L 371.365572 84.933777  L 363.099514 84.933777  L 363.099514 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#1c5b78" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 371.365572 93.199835  L 379.63163 93.199835  L 379.63163 84.933777  L 371.365572 84.933777  L 371.365572 93.199835  " clip-path="url(#raster-p46e709667c)" fill="#3a8c98" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 214.310469 84.933777  L 222.576527 84.933777  L 222.576527 76.667719  L 214.310469 76.667719  L 214.310469 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#6bb0af" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 222.576527 84.933777  L 230.842585 84.933777  L 230.842585 76.667719  L 222.576527 76.667719  L 222.576527 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#b6d4ce" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 230.842585 84.933777  L 239.108643 84.933777  L 239.108643 76.667719  L 230.842585 76.667719  L 230.842585 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#e1eae6" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 239.108643 84.933777  L 247.374701 84.933777  L 247.374701 76.667719  L 239.108643 76.667719  L 239.108643 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#f2f3ef" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 247.374701 84.933777  L 255.640759 84.933777  L 255.640759 76.667719  L 247.374701 76.667719  L 247.374701 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#faf8f3" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 255.640759 84.933777  L 263.906818 84.933777  L 263.906818 76.667719  L 255.640759 76.667719  L 255.640759 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#f9f8f3" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 263.906818 84.933777  L 272.172876 84.933777  L 272.172876 76.667719  L 263.906818 76.667719  L 263.906818 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#f1f3ee" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 272.172876 84.933777  L 280.438934 84.933777  L 280.438934 76.667719  L 272.172876 76.667719  L 272.172876 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#e0e9e5" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 280.438934 84.933777  L 288.704992 84.933777  L 288.704992 76.667719  L 280.438934 76.667719  L 280.438934 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#b3d2cc" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 288.704992 84.933777  L 296.97105 84.933777  L 296.97105 76.667719  L 288.704992 76.667719  L 288.704992 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#72b4b2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 296.97105 84.933777  L 305.237108 84.933777  L 305.237108 76.667719  L 296.97105 76.667719  L 296.97105 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#398b97" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 305.237108 84.933777  L 313.503166 84.933777  L 313.503166 76.667719  L 305.237108 76.667719  L 305.237108 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#1c5b78" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 313.503166 84.933777  L 321.769224 84.933777  L 321.769224 76.667719  L 313.503166 76.667719  L 313.503166 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#153258" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 321.769224 84.933777  L 330.035282 84.933777  L 330.035282 76.667719  L 321.769224 76.667719  L 321.769224 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#0f2341" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 330.035282 84.933777  L 338.30134 84.933777  L 338.30134 76.667719  L 330.035282 76.667719  L 330.035282 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#0c1b35" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 338.30134 84.933777  L 346.567398 84.933777  L 346.567398 76.667719  L 338.30134 76.667719  L 338.30134 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#0c1b35" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 346.567398 84.933777  L 354.833456 84.933777  L 354.833456 76.667719  L 346.567398 76.667719  L 346.567398 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#0f2341" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 354.833456 84.933777  L 363.099514 84.933777  L 363.099514 76.667719  L 354.833456 76.667719  L 354.833456 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#153258" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 363.099514 84.933777  L 371.365572 84.933777  L 371.365572 76.667719  L 363.099514 76.667719  L 363.099514 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#1b5a77" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 371.365572 84.933777  L 379.63163 84.933777  L 379.63163 76.667719  L 371.365572 76.667719  L 371.365572 84.933777  " clip-path="url(#raster-p46e709667c)" fill="#398b97" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 214.310469 76.667719  L 222.576527 76.667719  L 222.576527 68.401661  L 214.310469 68.401661  L 214.310469 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#6bb0af" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 222.576527 76.667719  L 230.842585 76.667719  L 230.842585 68.401661  L 222.576527 68.401661  L 222.576527 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#b4d3cd" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 230.842585 76.667719  L 239.108643 76.667719  L 239.108643 68.401661  L 230.842585 68.401661  L 230.842585 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#e0e9e5" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 239.108643 76.667719  L 247.374701 76.667719  L 247.374701 68.401661  L 239.108643 68.401661  L 239.108643 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#eff2ee" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 247.374701 76.667719  L 255.640759 76.667719  L 255.640759 68.401661  L 247.374701 68.401661  L 247.374701 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#f7f7f2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 255.640759 76.667719  L 263.906818 76.667719  L 263.906818 68.401661  L 255.640759 68.401661  L 255.640759 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#f7f7f2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 263.906818 76.667719  L 272.172876 76.667719  L 272.172876 68.401661  L 263.906818 68.401661  L 263.906818 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#eff2ed" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 272.172876 76.667719  L 280.438934 76.667719  L 280.438934 68.401661  L 272.172876 68.401661  L 272.172876 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#dfe8e4" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 280.438934 76.667719  L 288.704992 76.667719  L 288.704992 68.401661  L 280.438934 68.401661  L 280.438934 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#b1d2cc" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 288.704992 76.667719  L 296.97105 76.667719  L 296.97105 68.401661  L 288.704992 68.401661  L 288.704992 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#72b4b2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 296.97105 76.667719  L 305.237108 76.667719  L 305.237108 68.401661  L 296.97105 68.401661  L 296.97105 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#398b97" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 305.237108 76.667719  L 313.503166 76.667719  L 313.503166 68.401661  L 305.237108 68.401661  L 305.237108 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#1c5c78" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 313.503166 76.667719  L 321.769224 76.667719  L 321.769224 68.401661  L 313.503166 68.401661  L 313.503166 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#16345b" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 321.769224 76.667719  L 330.035282 76.667719  L 330.035282 68.401661  L 321.769224 68.401661  L 321.769224 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#102544" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 330.035282 76.667719  L 338.30134 76.667719  L 338.30134 68.401661  L 330.035282 68.401661  L 330.035282 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#0c1d37" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 338.30134 76.667719  L 346.567398 76.667719  L 346.567398 68.401661  L 338.30134 68.401661  L 338.30134 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#0c1d38" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 346.567398 76.667719  L 354.833456 76.667719  L 354.833456 68.401661  L 346.567398 68.401661  L 346.567398 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#102544" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 354.833456 76.667719  L 363.099514 76.667719  L 363.099514 68.401661  L 354.833456 68.401661  L 354.833456 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#16345a" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 363.099514 76.667719  L 371.365572 76.667719  L 371.365572 68.401661  L 363.099514 68.401661  L 363.099514 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#1c5b78" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 371.365572 76.667719  L 379.63163 76.667719  L 379.63163 68.401661  L 371.365572 68.401661  L 371.365572 76.667719  " clip-path="url(#raster-p46e709667c)" fill="#3a8c98" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 214.310469 68.401661  L 222.576527 68.401661  L 222.576527 60.135603  L 214.310469 60.135603  L 214.310469 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#69afaf" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 222.576527 68.401661  L 230.842585 68.401661  L 230.842585 60.135603  L 222.576527 60.135603  L 222.576527 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#aed0ca" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 230.842585 68.401661  L 239.108643 68.401661  L 239.108643 60.135603  L 230.842585 60.135603  L 230.842585 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#dbe7e3" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 239.108643 68.401661  L 247.374701 68.401661  L 247.374701 60.135603  L 239.108643 60.135603  L 239.108643 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#eaefeb" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 247.374701 68.401661  L 255.640759 68.401661  L 255.640759 60.135603  L 247.374701 60.135603  L 247.374701 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#f2f3ef" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 255.640759 68.401661  L 263.906818 68.401661  L 263.906818 60.135603  L 255.640759 60.135603  L 255.640759 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#f1f3ee" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 263.906818 68.401661  L 272.172876 68.401661  L 272.172876 60.135603  L 263.906818 60.135603  L 263.906818 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#e9efea" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 272.172876 68.401661  L 280.438934 68.401661  L 280.438934 60.135603  L 272.172876 60.135603  L 272.172876 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#d8e5e1" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 280.438934 68.401661  L 288.704992 68.401661  L 288.704992 60.135603  L 280.438934 60.135603  L 280.438934 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#abcfc8" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 288.704992 68.401661  L 296.97105 68.401661  L 296.97105 60.135603  L 288.704992 60.135603  L 288.704992 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#71b3b1" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 296.97105 68.401661  L 305.237108 68.401661  L 305.237108 60.135603  L 296.97105 60.135603  L 296.97105 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#3a8c98" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 305.237108 68.401661  L 313.503166 68.401661  L 313.503166 60.135603  L 305.237108 60.135603  L 305.237108 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#1c627c" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 313.503166 68.401661  L 321.769224 68.401661  L 321.769224 60.135603  L 313.503166 60.135603  L 313.503166 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#17395f" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 321.769224 68.401661  L 330.035282 68.401661  L 330.035282 60.135603  L 321.769224 60.135603  L 321.769224 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#122a4b" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 330.035282 68.401661  L 338.30134 68.401661  L 338.30134 60.135603  L 330.035282 60.135603  L 330.035282 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#0f2340" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 338.30134 68.401661  L 346.567398 68.401661  L 346.567398 60.135603  L 338.30134 60.135603  L 338.30134 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#0f2340" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 346.567398 68.401661  L 354.833456 68.401661  L 354.833456 60.135603  L 346.567398 60.135603  L 346.567398 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#122a4b" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 354.833456 68.401661  L 363.099514 68.401661  L 363.099514 60.135603  L 354.833456 60.135603  L 354.833456 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#17395f" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 363.099514 68.401661  L 371.365572 68.401661  L 371.365572 60.135603  L 363.099514 60.135603  L 363.099514 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#1c607b" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 371.365572 68.401661  L 379.63163 68.401661  L 379.63163 60.135603  L 371.365572 60.135603  L 371.365572 68.401661  " clip-path="url(#raster-p46e709667c)" fill="#3b8e99" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 214.310469 60.135603  L 222.576527 60.135603  L 222.576527 51.869545  L 214.310469 51.869545  L 214.310469 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#66aeae" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 222.576527 60.135603  L 230.842585 60.135603  L 230.842585 51.869545  L 222.576527 51.869545  L 222.576527 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#a5ccc5" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 230.842585 60.135603  L 239.108643 60.135603  L 239.108643 51.869545  L 230.842585 51.869545  L 230.842585 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#ccdfda" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 239.108643 60.135603  L 247.374701 60.135603  L 247.374701 51.869545  L 239.108643 51.869545  L 239.108643 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#e1eae6" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 247.374701 60.135603  L 255.640759 60.135603  L 255.640759 51.869545  L 247.374701 51.869545  L 247.374701 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#e8eeea" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 255.640759 60.135603  L 263.906818 60.135603  L 263.906818 51.869545  L 255.640759 51.869545  L 255.640759 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#e7eee9" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 263.906818 60.135603  L 272.172876 60.135603  L 272.172876 51.869545  L 263.906818 51.869545  L 263.906818 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#e1eae6" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 272.172876 60.135603  L 280.438934 60.135603  L 280.438934 51.869545  L 272.172876 51.869545  L 272.172876 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#c9ded9" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 280.438934 60.135603  L 288.704992 60.135603  L 288.704992 51.869545  L 280.438934 51.869545  L 280.438934 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#a2cac3" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 288.704992 60.135603  L 296.97105 60.135603  L 296.97105 51.869545  L 288.704992 51.869545  L 288.704992 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#6db1b0" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 296.97105 60.135603  L 305.237108 60.135603  L 305.237108 51.869545  L 296.97105 51.869545  L 296.97105 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#3c8f9a" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 305.237108 60.135603  L 313.503166 60.135603  L 313.503166 51.869545  L 305.237108 51.869545  L 305.237108 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#1d6a82" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 313.503166 60.135603  L 321.769224 60.135603  L 321.769224 51.869545  L 313.503166 51.869545  L 313.503166 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#194769" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 321.769224 60.135603  L 330.035282 60.135603  L 330.035282 51.869545  L 321.769224 51.869545  L 321.769224 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#153257" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 330.035282 60.135603  L 338.30134 60.135603  L 338.30134 51.869545  L 330.035282 51.869545  L 330.035282 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#122b4d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 338.30134 60.135603  L 346.567398 60.135603  L 346.567398 51.869545  L 338.30134 51.869545  L 338.30134 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#122b4d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 346.567398 60.135603  L 354.833456 60.135603  L 354.833456 51.869545  L 346.567398 51.869545  L 346.567398 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#153257" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 354.833456 60.135603  L 363.099514 60.135603  L 363.099514 51.869545  L 354.833456 51.869545  L 354.833456 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#194568" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 363.099514 60.135603  L 371.365572 60.135603  L 371.365572 51.869545  L 363.099514 51.869545  L 363.099514 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#1d6881" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 371.365572 60.135603  L 379.63163 60.135603  L 379.63163 51.869545  L 371.365572 51.869545  L 371.365572 60.135603  " clip-path="url(#raster-p46e709667c)" fill="#3d909a" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 214.310469 51.869545  L 222.576527 51.869545  L 222.576527 43.603487  L 214.310469 43.603487  L 214.310469 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#62acac" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 222.576527 51.869545  L 230.842585 51.869545  L 230.842585 43.603487  L 222.576527 43.603487  L 222.576527 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#97c4be" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 230.842585 51.869545  L 239.108643 51.869545  L 239.108643 43.603487  L 230.842585 43.603487  L 230.842585 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#b9d5d0" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 239.108643 51.869545  L 247.374701 51.869545  L 247.374701 43.603487  L 239.108643 43.603487  L 239.108643 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#cfe1dc" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 247.374701 51.869545  L 255.640759 51.869545  L 255.640759 43.603487  L 247.374701 43.603487  L 247.374701 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#dae6e2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 255.640759 51.869545  L 263.906818 51.869545  L 263.906818 43.603487  L 255.640759 43.603487  L 255.640759 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#dae6e2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 263.906818 51.869545  L 272.172876 51.869545  L 272.172876 43.603487  L 263.906818 43.603487  L 263.906818 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#cee0db" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 272.172876 51.869545  L 280.438934 51.869545  L 280.438934 43.603487  L 272.172876 43.603487  L 272.172876 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#b7d5cf" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 280.438934 51.869545  L 288.704992 51.869545  L 288.704992 43.603487  L 280.438934 43.603487  L 280.438934 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#95c4be" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 288.704992 51.869545  L 296.97105 51.869545  L 296.97105 43.603487  L 288.704992 43.603487  L 288.704992 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#67aeae" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 296.97105 51.869545  L 305.237108 51.869545  L 305.237108 43.603487  L 296.97105 43.603487  L 296.97105 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#3f929c" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 305.237108 51.869545  L 313.503166 51.869545  L 313.503166 43.603487  L 305.237108 43.603487  L 305.237108 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#237489" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 313.503166 51.869545  L 321.769224 51.869545  L 321.769224 43.603487  L 313.503166 43.603487  L 313.503166 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#1b5775" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 321.769224 51.869545  L 330.035282 51.869545  L 330.035282 43.603487  L 321.769224 43.603487  L 321.769224 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#184165" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 330.035282 51.869545  L 338.30134 51.869545  L 338.30134 43.603487  L 330.035282 43.603487  L 330.035282 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#17375d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 338.30134 51.869545  L 346.567398 51.869545  L 346.567398 43.603487  L 338.30134 43.603487  L 338.30134 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#17375d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 346.567398 51.869545  L 354.833456 51.869545  L 354.833456 43.603487  L 346.567398 43.603487  L 346.567398 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#194366" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 354.833456 51.869545  L 363.099514 51.869545  L 363.099514 43.603487  L 354.833456 43.603487  L 354.833456 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#1b5775" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 363.099514 51.869545  L 371.365572 51.869545  L 371.365572 43.603487  L 363.099514 43.603487  L 363.099514 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#217388" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 371.365572 51.869545  L 379.63163 51.869545  L 379.63163 43.603487  L 371.365572 43.603487  L 371.365572 51.869545  " clip-path="url(#raster-p46e709667c)" fill="#41949d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 214.310469 43.603487  L 222.576527 43.603487  L 222.576527 35.337429  L 214.310469 35.337429  L 214.310469 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#5da9ab" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 222.576527 43.603487  L 230.842585 43.603487  L 230.842585 35.337429  L 222.576527 35.337429  L 222.576527 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#84bcb8" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 230.842585 43.603487  L 239.108643 43.603487  L 239.108643 35.337429  L 230.842585 35.337429  L 230.842585 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#a2cac3" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 239.108643 43.603487  L 247.374701 43.603487  L 247.374701 35.337429  L 239.108643 35.337429  L 239.108643 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#b3d2cc" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 247.374701 43.603487  L 255.640759 43.603487  L 255.640759 35.337429  L 247.374701 35.337429  L 247.374701 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#bad6d0" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 255.640759 43.603487  L 263.906818 43.603487  L 263.906818 35.337429  L 255.640759 35.337429  L 255.640759 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#bad6d0" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 263.906818 43.603487  L 272.172876 43.603487  L 272.172876 35.337429  L 263.906818 35.337429  L 263.906818 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#b1d2cc" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 272.172876 43.603487  L 280.438934 43.603487  L 280.438934 35.337429  L 272.172876 35.337429  L 272.172876 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#a1c9c2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 280.438934 43.603487  L 288.704992 43.603487  L 288.704992 35.337429  L 280.438934 35.337429  L 280.438934 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#84bcb8" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 288.704992 43.603487  L 296.97105 43.603487  L 296.97105 35.337429  L 288.704992 35.337429  L 288.704992 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#60abac" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 296.97105 43.603487  L 305.237108 43.603487  L 305.237108 35.337429  L 296.97105 35.337429  L 296.97105 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#43969e" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 305.237108 43.603487  L 313.503166 43.603487  L 313.503166 35.337429  L 305.237108 35.337429  L 305.237108 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#2d7f90" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 313.503166 43.603487  L 321.769224 43.603487  L 321.769224 35.337429  L 313.503166 35.337429  L 313.503166 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#1e6b83" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 321.769224 43.603487  L 330.035282 43.603487  L 330.035282 35.337429  L 321.769224 35.337429  L 321.769224 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#1c5b78" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 330.035282 43.603487  L 338.30134 43.603487  L 338.30134 35.337429  L 330.035282 35.337429  L 330.035282 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#1b5372" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 338.30134 43.603487  L 346.567398 43.603487  L 346.567398 35.337429  L 338.30134 35.337429  L 338.30134 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#1b5372" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 346.567398 43.603487  L 354.833456 43.603487  L 354.833456 35.337429  L 346.567398 35.337429  L 346.567398 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#1c5c78" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 354.833456 43.603487  L 363.099514 43.603487  L 363.099514 35.337429  L 354.833456 35.337429  L 354.833456 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#1e6b83" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 363.099514 43.603487  L 371.365572 43.603487  L 371.365572 35.337429  L 363.099514 35.337429  L 363.099514 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#2d7f90" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 371.365572 43.603487  L 379.63163 43.603487  L 379.63163 35.337429  L 371.365572 35.337429  L 371.365572 43.603487  " clip-path="url(#raster-p46e709667c)" fill="#44979f" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 214.310469 35.337429  L 222.576527 35.337429  L 222.576527 27.071371  L 214.310469 27.071371  L 214.310469 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#57a7a9" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 222.576527 35.337429  L 230.842585 35.337429  L 230.842585 27.071371  L 222.576527 27.071371  L 222.576527 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#71b3b1" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 230.842585 35.337429  L 239.108643 35.337429  L 239.108643 27.071371  L 230.842585 27.071371  L 230.842585 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#83bbb7" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 239.108643 35.337429  L 247.374701 35.337429  L 247.374701 27.071371  L 239.108643 27.071371  L 239.108643 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#8fc1bc" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 247.374701 35.337429  L 255.640759 35.337429  L 255.640759 27.071371  L 247.374701 27.071371  L 247.374701 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#95c4be" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 255.640759 35.337429  L 263.906818 35.337429  L 263.906818 27.071371  L 255.640759 27.071371  L 255.640759 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#95c4be" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 263.906818 35.337429  L 272.172876 35.337429  L 272.172876 27.071371  L 263.906818 27.071371  L 263.906818 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#8fc1bc" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 272.172876 35.337429  L 280.438934 35.337429  L 280.438934 27.071371  L 272.172876 27.071371  L 272.172876 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#83bbb7" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 280.438934 35.337429  L 288.704992 35.337429  L 288.704992 27.071371  L 280.438934 27.071371  L 280.438934 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#71b3b1" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 288.704992 35.337429  L 296.97105 35.337429  L 296.97105 27.071371  L 288.704992 27.071371  L 288.704992 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#5ba9aa" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 296.97105 35.337429  L 305.237108 35.337429  L 305.237108 27.071371  L 296.97105 27.071371  L 296.97105 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#489ba1" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 305.237108 35.337429  L 313.503166 35.337429  L 313.503166 27.071371  L 305.237108 27.071371  L 305.237108 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#3b8e99" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 313.503166 35.337429  L 321.769224 35.337429  L 321.769224 27.071371  L 313.503166 27.071371  L 313.503166 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#2f8191" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 321.769224 35.337429  L 330.035282 35.337429  L 330.035282 27.071371  L 321.769224 27.071371  L 321.769224 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#26788b" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 330.035282 35.337429  L 338.30134 35.337429  L 338.30134 27.071371  L 330.035282 27.071371  L 330.035282 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#217388" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 338.30134 35.337429  L 346.567398 35.337429  L 346.567398 27.071371  L 338.30134 27.071371  L 338.30134 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#217388" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 346.567398 35.337429  L 354.833456 35.337429  L 354.833456 27.071371  L 346.567398 27.071371  L 346.567398 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#26788b" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 354.833456 35.337429  L 363.099514 35.337429  L 363.099514 27.071371  L 354.833456 27.071371  L 354.833456 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#2e8091" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 363.099514 35.337429  L 371.365572 35.337429  L 371.365572 27.071371  L 363.099514 27.071371  L 363.099514 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#3a8c98" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 371.365572 35.337429  L 379.63163 35.337429  L 379.63163 27.071371  L 371.365572 27.071371  L 371.365572 35.337429  " clip-path="url(#raster-p46e709667c)" fill="#499ca2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 214.310469 27.071371  L 222.576527 27.071371  L 222.576527 18.805313  L 214.310469 18.805313  L 214.310469 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#52a4a7" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 222.576527 27.071371  L 230.842585 27.071371  L 230.842585 18.805313  L 222.576527 18.805313  L 222.576527 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#59a8a9" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 230.842585 27.071371  L 239.108643 27.071371  L 239.108643 18.805313  L 230.842585 18.805313  L 230.842585 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#60abac" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 239.108643 27.071371  L 247.374701 27.071371  L 247.374701 18.805313  L 239.108643 18.805313  L 239.108643 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#64adad" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 247.374701 27.071371  L 255.640759 27.071371  L 255.640759 18.805313  L 247.374701 18.805313  L 247.374701 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#66aeae" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 255.640759 27.071371  L 263.906818 27.071371  L 263.906818 18.805313  L 255.640759 18.805313  L 255.640759 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#66aeae" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 263.906818 27.071371  L 272.172876 27.071371  L 272.172876 18.805313  L 263.906818 18.805313  L 263.906818 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#64adad" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 272.172876 27.071371  L 280.438934 27.071371  L 280.438934 18.805313  L 272.172876 18.805313  L 272.172876 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#5eaaab" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 280.438934 27.071371  L 288.704992 27.071371  L 288.704992 18.805313  L 280.438934 18.805313  L 280.438934 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#59a8a9" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 288.704992 27.071371  L 296.97105 27.071371  L 296.97105 18.805313  L 288.704992 18.805313  L 288.704992 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#52a4a7" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 296.97105 27.071371  L 305.237108 27.071371  L 305.237108 18.805313  L 296.97105 18.805313  L 296.97105 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#4da1a5" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 305.237108 27.071371  L 313.503166 27.071371  L 313.503166 18.805313  L 305.237108 18.805313  L 305.237108 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#499ca2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 313.503166 27.071371  L 321.769224 27.071371  L 321.769224 18.805313  L 313.503166 18.805313  L 313.503166 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#4599a0" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 321.769224 27.071371  L 330.035282 27.071371  L 330.035282 18.805313  L 321.769224 18.805313  L 321.769224 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#42959d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 330.035282 27.071371  L 338.30134 27.071371  L 338.30134 18.805313  L 330.035282 18.805313  L 330.035282 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#41949d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 338.30134 27.071371  L 346.567398 27.071371  L 346.567398 18.805313  L 338.30134 18.805313  L 338.30134 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#41949d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 346.567398 27.071371  L 354.833456 27.071371  L 354.833456 18.805313  L 346.567398 18.805313  L 346.567398 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#42959d" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 354.833456 27.071371  L 363.099514 27.071371  L 363.099514 18.805313  L 354.833456 18.805313  L 354.833456 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#4599a0" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 363.099514 27.071371  L 371.365572 27.071371  L 371.365572 18.805313  L 363.099514 18.805313  L 363.099514 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#499ca2" stroke="#fbf9f4" stroke-width="0.35" />
+    <path d="M 371.365572 27.071371  L 379.63163 27.071371  L 379.63163 18.805313  L 371.365572 18.805313  L 371.365572 27.071371  " clip-path="url(#raster-p46e709667c)" fill="#4da1a5" stroke="#fbf9f4" stroke-width="0.35" />
+   </g>
+   <g id="raster-patch_6">
+    <path d="M 214.310469 142.796183  L 214.310469 18.805313  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="raster-patch_7">
+    <path d="M 214.310469 142.796183  L 379.63163 142.796183  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="raster-text_23">
+    <g transform="translate(214.310469 12.805313) scale(0.11 -0.11)" fill="#1c1c1c">
+     <defs>
+      <path id="raster-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+      <path id="raster-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
+      <path id="raster-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+      <path id="raster-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+      <path id="raster-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#raster-LinLibertineO-28" />
+     <use xlink:href="#raster-LinLibertineO-62" transform="translate(29.799988 0)" />
+     <use xlink:href="#raster-LinLibertineO-29" transform="translate(79.099976 0)" />
+     <use xlink:href="#raster-LinLibertineO-20" transform="translate(108.899963 0)" />
+     <use xlink:href="#raster-LinLibertineO-20" transform="translate(133.899948 0)" />
+     <use xlink:href="#raster-LinLibertineO-54" transform="translate(158.899933 0)" />
+     <use xlink:href="#raster-LinLibertineO-72" transform="translate(218.59993 0)" />
+     <use xlink:href="#raster-LinLibertineO-61" transform="translate(255.799927 0)" />
+     <use xlink:href="#raster-LinLibertineO-6e" transform="translate(301.499924 0)" />
+     <use xlink:href="#raster-LinLibertineO-73" transform="translate(355.699921 0)" />
+     <use xlink:href="#raster-LinLibertineO-66" transform="translate(394.699905 0)" />
+     <use xlink:href="#raster-LinLibertineO-65" transform="translate(425.69989 0)" />
+     <use xlink:href="#raster-LinLibertineO-72" transform="translate(470.399887 0)" />
+     <use xlink:href="#raster-LinLibertineO-72" transform="translate(507.599884 0)" />
+     <use xlink:href="#raster-LinLibertineO-65" transform="translate(544.799881 0)" />
+     <use xlink:href="#raster-LinLibertineO-64" transform="translate(589.499878 0)" />
+     <use xlink:href="#raster-LinLibertineO-20" transform="translate(640.099869 0)" />
+     <use xlink:href="#raster-LinLibertineO-6d" transform="translate(665.099854 0)" />
+     <use xlink:href="#raster-LinLibertineO-65" transform="translate(744.099838 0)" />
+     <use xlink:href="#raster-LinLibertineO-61" transform="translate(788.799835 0)" />
+     <use xlink:href="#raster-LinLibertineO-6e" transform="translate(834.499832 0)" />
+     <use xlink:href="#raster-LinLibertineO-73" transform="translate(888.699829 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="raster-axes_3">
+   <g id="raster-patch_8">
+    <path d="M 395.857742 148.792941  L 402.656962 148.792941  L 402.656962 12.808555  L 395.857742 12.808555  L 395.857742 148.792941  z " fill="none" />
+   </g>
+   <g id="raster-matplotlib.axis_5" />
+   <g id="raster-matplotlib.axis_6">
+    <g id="raster-ytick_9">
+     <g id="raster-line2d_19">
+      <defs>
+       <path id="raster-m9cbb638406" d="M 0 0  L 3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#raster-m9cbb638406" x="402.656962" y="148.792941" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_24">
+      <g transform="translate(409.156962 152.108293) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="raster-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#raster-LinLibertineO-32" />
+       <use xlink:href="#raster-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#raster-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-ytick_10">
+     <g id="raster-line2d_20">
+      <g>
+       <use xlink:href="#raster-m9cbb638406" x="402.656962" y="114.796845" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_25">
+      <g transform="translate(409.156962 118.112196) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="raster-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#raster-LinLibertineO-32" transform="translate(0 0.90625)" />
+       <use xlink:href="#raster-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#raster-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-ytick_11">
+     <g id="raster-line2d_21">
+      <g>
+       <use xlink:href="#raster-m9cbb638406" x="402.656962" y="80.800748" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_26">
+      <g transform="translate(409.156962 84.116099) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-33" />
+       <use xlink:href="#raster-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#raster-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-ytick_12">
+     <g id="raster-line2d_22">
+      <g>
+       <use xlink:href="#raster-m9cbb638406" x="402.656962" y="46.804651" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_27">
+      <g transform="translate(409.156962 50.120003) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-33" transform="translate(0 0.90625)" />
+       <use xlink:href="#raster-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#raster-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-ytick_13">
+     <g id="raster-line2d_23">
+      <g>
+       <use xlink:href="#raster-m9cbb638406" x="402.656962" y="12.808555" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="raster-text_28">
+      <g transform="translate(409.156962 16.123906) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#raster-LinLibertineO-34" />
+       <use xlink:href="#raster-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#raster-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="raster-text_29">
+     <g transform="translate(431.515634 114.910162) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="raster-LinLibertineO-4d" d="M 4237 742  C 4269 224 4250 218 3834 198  C 3795 160 3795 26 3834 -13  C 4070 -6 4326 0 4518 0  C 4710 0 4998 -6 5216 -13  C 5254 26 5254 160 5216 198  C 4781 218 4755 243 4723 774  L 4531 3469  C 4506 3814 4538 3904 4973 3930  C 5011 3968 5011 4102 4973 4141  L 4134 4128  L 2778 883  C 2752 819 2733 794 2720 794  C 2707 794 2688 826 2669 877  L 1357 4128  L 429 4141  C 390 4102 390 3968 429 3930  C 870 3904 909 3891 864 3411  L 602 774  C 570 390 493 230 128 198  C 90 160 90 26 128 -13  C 320 -6 525 0 678 0  C 832 0 1088 -6 1280 -13  C 1318 26 1318 160 1280 198  C 858 230 819 422 858 787  L 1101 3354  L 1114 3354  L 2438 32  C 2451 -19 2496 -64 2534 -64  C 2573 -64 2598 -19 2624 32  L 4064 3418  L 4077 3418  L 4237 742  z " transform="scale(0.015625)" />
+       <path id="raster-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#raster-LinLibertineO-4d" />
+      <use xlink:href="#raster-LinLibertineO-65" transform="translate(83.899994 0)" />
+      <use xlink:href="#raster-LinLibertineO-61" transform="translate(128.599991 0)" />
+      <use xlink:href="#raster-LinLibertineO-6e" transform="translate(174.299988 0)" />
+      <use xlink:href="#raster-LinLibertineO-20" transform="translate(228.499985 0)" />
+      <use xlink:href="#raster-LinLibertineO-64" transform="translate(253.499969 0)" />
+      <use xlink:href="#raster-LinLibertineO-65" transform="translate(304.09996 0)" />
+      <use xlink:href="#raster-LinLibertineO-70" transform="translate(348.799957 0)" />
+      <use xlink:href="#raster-LinLibertineO-74" transform="translate(400.699951 0)" />
+      <use xlink:href="#raster-LinLibertineO-68" transform="translate(432.299942 0)" />
+      <use xlink:href="#raster-LinLibertineO-20" transform="translate(486.09993 0)" />
+      <use xlink:href="#raster-LinLibertineO-28" transform="translate(511.099915 0)" />
+      <use xlink:href="#raster-LinLibertineO-6d" transform="translate(540.899902 0)" />
+      <use xlink:href="#raster-LinLibertineO-29" transform="translate(619.899887 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="raster-QuadMesh_3">
+    <path d="M 395.857742 148.792941  L 402.656962 148.792941  L 402.656962 148.261752  L 395.857742 148.261752  L 395.857742 148.792941  " clip-path="url(#raster-p071261a3fb)" fill="#fbf9f4" stroke="#fbf9f4" />
+    <path d="M 395.857742 148.261752  L 402.656962 148.261752  L 402.656962 147.730563  L 395.857742 147.730563  L 395.857742 148.261752  " clip-path="url(#raster-p071261a3fb)" fill="#faf9f4" stroke="#faf9f4" />
+    <path d="M 395.857742 147.730563  L 402.656962 147.730563  L 402.656962 147.199374  L 395.857742 147.199374  L 395.857742 147.730563  " clip-path="url(#raster-p071261a3fb)" fill="#faf8f3" stroke="#faf8f3" />
+    <path d="M 395.857742 147.199374  L 402.656962 147.199374  L 402.656962 146.668185  L 395.857742 146.668185  L 395.857742 147.199374  " clip-path="url(#raster-p071261a3fb)" fill="#f9f8f3" stroke="#f9f8f3" />
+    <path d="M 395.857742 146.668185  L 402.656962 146.668185  L 402.656962 146.136996  L 395.857742 146.136996  L 395.857742 146.668185  " clip-path="url(#raster-p071261a3fb)" fill="#f8f7f2" stroke="#f8f7f2" />
+    <path d="M 395.857742 146.136996  L 402.656962 146.136996  L 402.656962 145.605807  L 395.857742 145.605807  L 395.857742 146.136996  " clip-path="url(#raster-p071261a3fb)" fill="#f7f7f2" stroke="#f7f7f2" />
+    <path d="M 395.857742 145.605807  L 402.656962 145.605807  L 402.656962 145.074618  L 395.857742 145.074618  L 395.857742 145.605807  " clip-path="url(#raster-p071261a3fb)" fill="#f7f6f2" stroke="#f7f6f2" />
+    <path d="M 395.857742 145.074618  L 402.656962 145.074618  L 402.656962 144.543429  L 395.857742 144.543429  L 395.857742 145.074618  " clip-path="url(#raster-p071261a3fb)" fill="#f6f6f1" stroke="#f6f6f1" />
+    <path d="M 395.857742 144.543429  L 402.656962 144.543429  L 402.656962 144.01224  L 395.857742 144.01224  L 395.857742 144.543429  " clip-path="url(#raster-p071261a3fb)" fill="#f5f6f1" stroke="#f5f6f1" />
+    <path d="M 395.857742 144.01224  L 402.656962 144.01224  L 402.656962 143.481051  L 395.857742 143.481051  L 395.857742 144.01224  " clip-path="url(#raster-p071261a3fb)" fill="#f4f5f0" stroke="#f4f5f0" />
+    <path d="M 395.857742 143.481051  L 402.656962 143.481051  L 402.656962 142.949862  L 395.857742 142.949862  L 395.857742 143.481051  " clip-path="url(#raster-p071261a3fb)" fill="#f4f5f0" stroke="#f4f5f0" />
+    <path d="M 395.857742 142.949862  L 402.656962 142.949862  L 402.656962 142.418673  L 395.857742 142.418673  L 395.857742 142.949862  " clip-path="url(#raster-p071261a3fb)" fill="#f3f4f0" stroke="#f3f4f0" />
+    <path d="M 395.857742 142.418673  L 402.656962 142.418673  L 402.656962 141.887484  L 395.857742 141.887484  L 395.857742 142.418673  " clip-path="url(#raster-p071261a3fb)" fill="#f2f4ef" stroke="#f2f4ef" />
+    <path d="M 395.857742 141.887484  L 402.656962 141.887484  L 402.656962 141.356295  L 395.857742 141.356295  L 395.857742 141.887484  " clip-path="url(#raster-p071261a3fb)" fill="#f2f3ef" stroke="#f2f3ef" />
+    <path d="M 395.857742 141.356295  L 402.656962 141.356295  L 402.656962 140.825106  L 395.857742 140.825106  L 395.857742 141.356295  " clip-path="url(#raster-p071261a3fb)" fill="#f1f3ee" stroke="#f1f3ee" />
+    <path d="M 395.857742 140.825106  L 402.656962 140.825106  L 402.656962 140.293917  L 395.857742 140.293917  L 395.857742 140.825106  " clip-path="url(#raster-p071261a3fb)" fill="#f0f3ee" stroke="#f0f3ee" />
+    <path d="M 395.857742 140.293917  L 402.656962 140.293917  L 402.656962 139.762728  L 395.857742 139.762728  L 395.857742 140.293917  " clip-path="url(#raster-p071261a3fb)" fill="#eff2ee" stroke="#eff2ee" />
+    <path d="M 395.857742 139.762728  L 402.656962 139.762728  L 402.656962 139.231539  L 395.857742 139.231539  L 395.857742 139.762728  " clip-path="url(#raster-p071261a3fb)" fill="#eff2ed" stroke="#eff2ed" />
+    <path d="M 395.857742 139.231539  L 402.656962 139.231539  L 402.656962 138.70035  L 395.857742 138.70035  L 395.857742 139.231539  " clip-path="url(#raster-p071261a3fb)" fill="#eef1ed" stroke="#eef1ed" />
+    <path d="M 395.857742 138.70035  L 402.656962 138.70035  L 402.656962 138.169161  L 395.857742 138.169161  L 395.857742 138.70035  " clip-path="url(#raster-p071261a3fb)" fill="#edf1ec" stroke="#edf1ec" />
+    <path d="M 395.857742 138.169161  L 402.656962 138.169161  L 402.656962 137.637972  L 395.857742 137.637972  L 395.857742 138.169161  " clip-path="url(#raster-p071261a3fb)" fill="#ecf1ec" stroke="#ecf1ec" />
+    <path d="M 395.857742 137.637972  L 402.656962 137.637972  L 402.656962 137.106783  L 395.857742 137.106783  L 395.857742 137.637972  " clip-path="url(#raster-p071261a3fb)" fill="#ecf0ec" stroke="#ecf0ec" />
+    <path d="M 395.857742 137.106783  L 402.656962 137.106783  L 402.656962 136.575594  L 395.857742 136.575594  L 395.857742 137.106783  " clip-path="url(#raster-p071261a3fb)" fill="#ebf0eb" stroke="#ebf0eb" />
+    <path d="M 395.857742 136.575594  L 402.656962 136.575594  L 402.656962 136.044405  L 395.857742 136.044405  L 395.857742 136.575594  " clip-path="url(#raster-p071261a3fb)" fill="#eaefeb" stroke="#eaefeb" />
+    <path d="M 395.857742 136.044405  L 402.656962 136.044405  L 402.656962 135.513216  L 395.857742 135.513216  L 395.857742 136.044405  " clip-path="url(#raster-p071261a3fb)" fill="#e9efea" stroke="#e9efea" />
+    <path d="M 395.857742 135.513216  L 402.656962 135.513216  L 402.656962 134.982027  L 395.857742 134.982027  L 395.857742 135.513216  " clip-path="url(#raster-p071261a3fb)" fill="#e9eeea" stroke="#e9eeea" />
+    <path d="M 395.857742 134.982027  L 402.656962 134.982027  L 402.656962 134.450838  L 395.857742 134.450838  L 395.857742 134.982027  " clip-path="url(#raster-p071261a3fb)" fill="#e8eeea" stroke="#e8eeea" />
+    <path d="M 395.857742 134.450838  L 402.656962 134.450838  L 402.656962 133.919649  L 395.857742 133.919649  L 395.857742 134.450838  " clip-path="url(#raster-p071261a3fb)" fill="#e7eee9" stroke="#e7eee9" />
+    <path d="M 395.857742 133.919649  L 402.656962 133.919649  L 402.656962 133.38846  L 395.857742 133.38846  L 395.857742 133.919649  " clip-path="url(#raster-p071261a3fb)" fill="#e7ede9" stroke="#e7ede9" />
+    <path d="M 395.857742 133.38846  L 402.656962 133.38846  L 402.656962 132.857271  L 395.857742 132.857271  L 395.857742 133.38846  " clip-path="url(#raster-p071261a3fb)" fill="#e6ede8" stroke="#e6ede8" />
+    <path d="M 395.857742 132.857271  L 402.656962 132.857271  L 402.656962 132.326082  L 395.857742 132.326082  L 395.857742 132.857271  " clip-path="url(#raster-p071261a3fb)" fill="#e5ece8" stroke="#e5ece8" />
+    <path d="M 395.857742 132.326082  L 402.656962 132.326082  L 402.656962 131.794893  L 395.857742 131.794893  L 395.857742 132.326082  " clip-path="url(#raster-p071261a3fb)" fill="#e4ece8" stroke="#e4ece8" />
+    <path d="M 395.857742 131.794893  L 402.656962 131.794893  L 402.656962 131.263704  L 395.857742 131.263704  L 395.857742 131.794893  " clip-path="url(#raster-p071261a3fb)" fill="#e4ebe7" stroke="#e4ebe7" />
+    <path d="M 395.857742 131.263704  L 402.656962 131.263704  L 402.656962 130.732515  L 395.857742 130.732515  L 395.857742 131.263704  " clip-path="url(#raster-p071261a3fb)" fill="#e3ebe7" stroke="#e3ebe7" />
+    <path d="M 395.857742 130.732515  L 402.656962 130.732515  L 402.656962 130.201326  L 395.857742 130.201326  L 395.857742 130.732515  " clip-path="url(#raster-p071261a3fb)" fill="#e2ebe6" stroke="#e2ebe6" />
+    <path d="M 395.857742 130.201326  L 402.656962 130.201326  L 402.656962 129.670137  L 395.857742 129.670137  L 395.857742 130.201326  " clip-path="url(#raster-p071261a3fb)" fill="#e1eae6" stroke="#e1eae6" />
+    <path d="M 395.857742 129.670137  L 402.656962 129.670137  L 402.656962 129.138948  L 395.857742 129.138948  L 395.857742 129.670137  " clip-path="url(#raster-p071261a3fb)" fill="#e1eae6" stroke="#e1eae6" />
+    <path d="M 395.857742 129.138948  L 402.656962 129.138948  L 402.656962 128.607759  L 395.857742 128.607759  L 395.857742 129.138948  " clip-path="url(#raster-p071261a3fb)" fill="#e0e9e5" stroke="#e0e9e5" />
+    <path d="M 395.857742 128.607759  L 402.656962 128.607759  L 402.656962 128.07657  L 395.857742 128.07657  L 395.857742 128.607759  " clip-path="url(#raster-p071261a3fb)" fill="#dfe9e5" stroke="#dfe9e5" />
+    <path d="M 395.857742 128.07657  L 402.656962 128.07657  L 402.656962 127.545381  L 395.857742 127.545381  L 395.857742 128.07657  " clip-path="url(#raster-p071261a3fb)" fill="#dfe8e4" stroke="#dfe8e4" />
+    <path d="M 395.857742 127.545381  L 402.656962 127.545381  L 402.656962 127.014192  L 395.857742 127.014192  L 395.857742 127.545381  " clip-path="url(#raster-p071261a3fb)" fill="#dee8e4" stroke="#dee8e4" />
+    <path d="M 395.857742 127.014192  L 402.656962 127.014192  L 402.656962 126.483003  L 395.857742 126.483003  L 395.857742 127.014192  " clip-path="url(#raster-p071261a3fb)" fill="#dde8e4" stroke="#dde8e4" />
+    <path d="M 395.857742 126.483003  L 402.656962 126.483003  L 402.656962 125.951814  L 395.857742 125.951814  L 395.857742 126.483003  " clip-path="url(#raster-p071261a3fb)" fill="#dce7e3" stroke="#dce7e3" />
+    <path d="M 395.857742 125.951814  L 402.656962 125.951814  L 402.656962 125.420625  L 395.857742 125.420625  L 395.857742 125.951814  " clip-path="url(#raster-p071261a3fb)" fill="#dbe7e3" stroke="#dbe7e3" />
+    <path d="M 395.857742 125.420625  L 402.656962 125.420625  L 402.656962 124.889436  L 395.857742 124.889436  L 395.857742 125.420625  " clip-path="url(#raster-p071261a3fb)" fill="#dae6e2" stroke="#dae6e2" />
+    <path d="M 395.857742 124.889436  L 402.656962 124.889436  L 402.656962 124.358247  L 395.857742 124.358247  L 395.857742 124.889436  " clip-path="url(#raster-p071261a3fb)" fill="#d8e5e1" stroke="#d8e5e1" />
+    <path d="M 395.857742 124.358247  L 402.656962 124.358247  L 402.656962 123.827058  L 395.857742 123.827058  L 395.857742 124.358247  " clip-path="url(#raster-p071261a3fb)" fill="#d7e4e0" stroke="#d7e4e0" />
+    <path d="M 395.857742 123.827058  L 402.656962 123.827058  L 402.656962 123.295869  L 395.857742 123.295869  L 395.857742 123.827058  " clip-path="url(#raster-p071261a3fb)" fill="#d5e4df" stroke="#d5e4df" />
+    <path d="M 395.857742 123.295869  L 402.656962 123.295869  L 402.656962 122.76468  L 395.857742 122.76468  L 395.857742 123.295869  " clip-path="url(#raster-p071261a3fb)" fill="#d4e3de" stroke="#d4e3de" />
+    <path d="M 395.857742 122.76468  L 402.656962 122.76468  L 402.656962 122.233491  L 395.857742 122.233491  L 395.857742 122.76468  " clip-path="url(#raster-p071261a3fb)" fill="#d2e2de" stroke="#d2e2de" />
+    <path d="M 395.857742 122.233491  L 402.656962 122.233491  L 402.656962 121.702302  L 395.857742 121.702302  L 395.857742 122.233491  " clip-path="url(#raster-p071261a3fb)" fill="#d1e1dd" stroke="#d1e1dd" />
+    <path d="M 395.857742 121.702302  L 402.656962 121.702302  L 402.656962 121.171113  L 395.857742 121.171113  L 395.857742 121.702302  " clip-path="url(#raster-p071261a3fb)" fill="#cfe1dc" stroke="#cfe1dc" />
+    <path d="M 395.857742 121.171113  L 402.656962 121.171113  L 402.656962 120.639924  L 395.857742 120.639924  L 395.857742 121.171113  " clip-path="url(#raster-p071261a3fb)" fill="#cee0db" stroke="#cee0db" />
+    <path d="M 395.857742 120.639924  L 402.656962 120.639924  L 402.656962 120.108735  L 395.857742 120.108735  L 395.857742 120.639924  " clip-path="url(#raster-p071261a3fb)" fill="#ccdfda" stroke="#ccdfda" />
+    <path d="M 395.857742 120.108735  L 402.656962 120.108735  L 402.656962 119.577546  L 395.857742 119.577546  L 395.857742 120.108735  " clip-path="url(#raster-p071261a3fb)" fill="#cbdeda" stroke="#cbdeda" />
+    <path d="M 395.857742 119.577546  L 402.656962 119.577546  L 402.656962 119.046357  L 395.857742 119.046357  L 395.857742 119.577546  " clip-path="url(#raster-p071261a3fb)" fill="#c9ded9" stroke="#c9ded9" />
+    <path d="M 395.857742 119.046357  L 402.656962 119.046357  L 402.656962 118.515168  L 395.857742 118.515168  L 395.857742 119.046357  " clip-path="url(#raster-p071261a3fb)" fill="#c8ddd8" stroke="#c8ddd8" />
+    <path d="M 395.857742 118.515168  L 402.656962 118.515168  L 402.656962 117.983979  L 395.857742 117.983979  L 395.857742 118.515168  " clip-path="url(#raster-p071261a3fb)" fill="#c6dcd7" stroke="#c6dcd7" />
+    <path d="M 395.857742 117.983979  L 402.656962 117.983979  L 402.656962 117.45279  L 395.857742 117.45279  L 395.857742 117.983979  " clip-path="url(#raster-p071261a3fb)" fill="#c5dbd6" stroke="#c5dbd6" />
+    <path d="M 395.857742 117.45279  L 402.656962 117.45279  L 402.656962 116.921601  L 395.857742 116.921601  L 395.857742 117.45279  " clip-path="url(#raster-p071261a3fb)" fill="#c3dbd5" stroke="#c3dbd5" />
+    <path d="M 395.857742 116.921601  L 402.656962 116.921601  L 402.656962 116.390412  L 395.857742 116.390412  L 395.857742 116.921601  " clip-path="url(#raster-p071261a3fb)" fill="#c2dad5" stroke="#c2dad5" />
+    <path d="M 395.857742 116.390412  L 402.656962 116.390412  L 402.656962 115.859223  L 395.857742 115.859223  L 395.857742 116.390412  " clip-path="url(#raster-p071261a3fb)" fill="#c0d9d4" stroke="#c0d9d4" />
+    <path d="M 395.857742 115.859223  L 402.656962 115.859223  L 402.656962 115.328034  L 395.857742 115.328034  L 395.857742 115.859223  " clip-path="url(#raster-p071261a3fb)" fill="#bfd8d3" stroke="#bfd8d3" />
+    <path d="M 395.857742 115.328034  L 402.656962 115.328034  L 402.656962 114.796845  L 395.857742 114.796845  L 395.857742 115.328034  " clip-path="url(#raster-p071261a3fb)" fill="#bdd8d2" stroke="#bdd8d2" />
+    <path d="M 395.857742 114.796845  L 402.656962 114.796845  L 402.656962 114.265656  L 395.857742 114.265656  L 395.857742 114.796845  " clip-path="url(#raster-p071261a3fb)" fill="#bcd7d1" stroke="#bcd7d1" />
+    <path d="M 395.857742 114.265656  L 402.656962 114.265656  L 402.656962 113.734467  L 395.857742 113.734467  L 395.857742 114.265656  " clip-path="url(#raster-p071261a3fb)" fill="#bad6d0" stroke="#bad6d0" />
+    <path d="M 395.857742 113.734467  L 402.656962 113.734467  L 402.656962 113.203278  L 395.857742 113.203278  L 395.857742 113.734467  " clip-path="url(#raster-p071261a3fb)" fill="#b9d5d0" stroke="#b9d5d0" />
+    <path d="M 395.857742 113.203278  L 402.656962 113.203278  L 402.656962 112.672089  L 395.857742 112.672089  L 395.857742 113.203278  " clip-path="url(#raster-p071261a3fb)" fill="#b7d5cf" stroke="#b7d5cf" />
+    <path d="M 395.857742 112.672089  L 402.656962 112.672089  L 402.656962 112.140899  L 395.857742 112.140899  L 395.857742 112.672089  " clip-path="url(#raster-p071261a3fb)" fill="#b6d4ce" stroke="#b6d4ce" />
+    <path d="M 395.857742 112.140899  L 402.656962 112.140899  L 402.656962 111.60971  L 395.857742 111.60971  L 395.857742 112.140899  " clip-path="url(#raster-p071261a3fb)" fill="#b4d3cd" stroke="#b4d3cd" />
+    <path d="M 395.857742 111.60971  L 402.656962 111.60971  L 402.656962 111.078521  L 395.857742 111.078521  L 395.857742 111.60971  " clip-path="url(#raster-p071261a3fb)" fill="#b3d2cc" stroke="#b3d2cc" />
+    <path d="M 395.857742 111.078521  L 402.656962 111.078521  L 402.656962 110.547332  L 395.857742 110.547332  L 395.857742 111.078521  " clip-path="url(#raster-p071261a3fb)" fill="#b1d2cc" stroke="#b1d2cc" />
+    <path d="M 395.857742 110.547332  L 402.656962 110.547332  L 402.656962 110.016143  L 395.857742 110.016143  L 395.857742 110.547332  " clip-path="url(#raster-p071261a3fb)" fill="#b0d1cb" stroke="#b0d1cb" />
+    <path d="M 395.857742 110.016143  L 402.656962 110.016143  L 402.656962 109.484954  L 395.857742 109.484954  L 395.857742 110.016143  " clip-path="url(#raster-p071261a3fb)" fill="#aed0ca" stroke="#aed0ca" />
+    <path d="M 395.857742 109.484954  L 402.656962 109.484954  L 402.656962 108.953765  L 395.857742 108.953765  L 395.857742 109.484954  " clip-path="url(#raster-p071261a3fb)" fill="#adcfc9" stroke="#adcfc9" />
+    <path d="M 395.857742 108.953765  L 402.656962 108.953765  L 402.656962 108.422576  L 395.857742 108.422576  L 395.857742 108.953765  " clip-path="url(#raster-p071261a3fb)" fill="#abcfc8" stroke="#abcfc8" />
+    <path d="M 395.857742 108.422576  L 402.656962 108.422576  L 402.656962 107.891387  L 395.857742 107.891387  L 395.857742 108.422576  " clip-path="url(#raster-p071261a3fb)" fill="#aacec7" stroke="#aacec7" />
+    <path d="M 395.857742 107.891387  L 402.656962 107.891387  L 402.656962 107.360198  L 395.857742 107.360198  L 395.857742 107.891387  " clip-path="url(#raster-p071261a3fb)" fill="#a8cdc7" stroke="#a8cdc7" />
+    <path d="M 395.857742 107.360198  L 402.656962 107.360198  L 402.656962 106.829009  L 395.857742 106.829009  L 395.857742 107.360198  " clip-path="url(#raster-p071261a3fb)" fill="#a7ccc6" stroke="#a7ccc6" />
+    <path d="M 395.857742 106.829009  L 402.656962 106.829009  L 402.656962 106.29782  L 395.857742 106.29782  L 395.857742 106.829009  " clip-path="url(#raster-p071261a3fb)" fill="#a5ccc5" stroke="#a5ccc5" />
+    <path d="M 395.857742 106.29782  L 402.656962 106.29782  L 402.656962 105.766631  L 395.857742 105.766631  L 395.857742 106.29782  " clip-path="url(#raster-p071261a3fb)" fill="#a4cbc4" stroke="#a4cbc4" />
+    <path d="M 395.857742 105.766631  L 402.656962 105.766631  L 402.656962 105.235442  L 395.857742 105.235442  L 395.857742 105.766631  " clip-path="url(#raster-p071261a3fb)" fill="#a2cac3" stroke="#a2cac3" />
+    <path d="M 395.857742 105.235442  L 402.656962 105.235442  L 402.656962 104.704253  L 395.857742 104.704253  L 395.857742 105.235442  " clip-path="url(#raster-p071261a3fb)" fill="#a1c9c2" stroke="#a1c9c2" />
+    <path d="M 395.857742 104.704253  L 402.656962 104.704253  L 402.656962 104.173064  L 395.857742 104.173064  L 395.857742 104.704253  " clip-path="url(#raster-p071261a3fb)" fill="#9fc9c2" stroke="#9fc9c2" />
+    <path d="M 395.857742 104.173064  L 402.656962 104.173064  L 402.656962 103.641875  L 395.857742 103.641875  L 395.857742 104.173064  " clip-path="url(#raster-p071261a3fb)" fill="#9ec8c1" stroke="#9ec8c1" />
+    <path d="M 395.857742 103.641875  L 402.656962 103.641875  L 402.656962 103.110686  L 395.857742 103.110686  L 395.857742 103.641875  " clip-path="url(#raster-p071261a3fb)" fill="#9cc7c0" stroke="#9cc7c0" />
+    <path d="M 395.857742 103.110686  L 402.656962 103.110686  L 402.656962 102.579497  L 395.857742 102.579497  L 395.857742 103.110686  " clip-path="url(#raster-p071261a3fb)" fill="#9ac6bf" stroke="#9ac6bf" />
+    <path d="M 395.857742 102.579497  L 402.656962 102.579497  L 402.656962 102.048308  L 395.857742 102.048308  L 395.857742 102.579497  " clip-path="url(#raster-p071261a3fb)" fill="#98c5bf" stroke="#98c5bf" />
+    <path d="M 395.857742 102.048308  L 402.656962 102.048308  L 402.656962 101.517119  L 395.857742 101.517119  L 395.857742 102.048308  " clip-path="url(#raster-p071261a3fb)" fill="#97c4be" stroke="#97c4be" />
+    <path d="M 395.857742 101.517119  L 402.656962 101.517119  L 402.656962 100.98593  L 395.857742 100.98593  L 395.857742 101.517119  " clip-path="url(#raster-p071261a3fb)" fill="#95c4be" stroke="#95c4be" />
+    <path d="M 395.857742 100.98593  L 402.656962 100.98593  L 402.656962 100.454741  L 395.857742 100.454741  L 395.857742 100.98593  " clip-path="url(#raster-p071261a3fb)" fill="#93c3bd" stroke="#93c3bd" />
+    <path d="M 395.857742 100.454741  L 402.656962 100.454741  L 402.656962 99.923552  L 395.857742 99.923552  L 395.857742 100.454741  " clip-path="url(#raster-p071261a3fb)" fill="#91c2bc" stroke="#91c2bc" />
+    <path d="M 395.857742 99.923552  L 402.656962 99.923552  L 402.656962 99.392363  L 395.857742 99.392363  L 395.857742 99.923552  " clip-path="url(#raster-p071261a3fb)" fill="#8fc1bc" stroke="#8fc1bc" />
+    <path d="M 395.857742 99.392363  L 402.656962 99.392363  L 402.656962 98.861174  L 395.857742 98.861174  L 395.857742 99.392363  " clip-path="url(#raster-p071261a3fb)" fill="#8ec0bb" stroke="#8ec0bb" />
+    <path d="M 395.857742 98.861174  L 402.656962 98.861174  L 402.656962 98.329985  L 395.857742 98.329985  L 395.857742 98.861174  " clip-path="url(#raster-p071261a3fb)" fill="#8cbfba" stroke="#8cbfba" />
+    <path d="M 395.857742 98.329985  L 402.656962 98.329985  L 402.656962 97.798796  L 395.857742 97.798796  L 395.857742 98.329985  " clip-path="url(#raster-p071261a3fb)" fill="#8abfba" stroke="#8abfba" />
+    <path d="M 395.857742 97.798796  L 402.656962 97.798796  L 402.656962 97.267607  L 395.857742 97.267607  L 395.857742 97.798796  " clip-path="url(#raster-p071261a3fb)" fill="#88beb9" stroke="#88beb9" />
+    <path d="M 395.857742 97.267607  L 402.656962 97.267607  L 402.656962 96.736418  L 395.857742 96.736418  L 395.857742 97.267607  " clip-path="url(#raster-p071261a3fb)" fill="#86bdb9" stroke="#86bdb9" />
+    <path d="M 395.857742 96.736418  L 402.656962 96.736418  L 402.656962 96.205229  L 395.857742 96.205229  L 395.857742 96.736418  " clip-path="url(#raster-p071261a3fb)" fill="#84bcb8" stroke="#84bcb8" />
+    <path d="M 395.857742 96.205229  L 402.656962 96.205229  L 402.656962 95.67404  L 395.857742 95.67404  L 395.857742 96.205229  " clip-path="url(#raster-p071261a3fb)" fill="#83bbb7" stroke="#83bbb7" />
+    <path d="M 395.857742 95.67404  L 402.656962 95.67404  L 402.656962 95.142851  L 395.857742 95.142851  L 395.857742 95.67404  " clip-path="url(#raster-p071261a3fb)" fill="#81bab7" stroke="#81bab7" />
+    <path d="M 395.857742 95.142851  L 402.656962 95.142851  L 402.656962 94.611662  L 395.857742 94.611662  L 395.857742 95.142851  " clip-path="url(#raster-p071261a3fb)" fill="#7fb9b6" stroke="#7fb9b6" />
+    <path d="M 395.857742 94.611662  L 402.656962 94.611662  L 402.656962 94.080473  L 395.857742 94.080473  L 395.857742 94.611662  " clip-path="url(#raster-p071261a3fb)" fill="#7db9b6" stroke="#7db9b6" />
+    <path d="M 395.857742 94.080473  L 402.656962 94.080473  L 402.656962 93.549284  L 395.857742 93.549284  L 395.857742 94.080473  " clip-path="url(#raster-p071261a3fb)" fill="#7bb8b5" stroke="#7bb8b5" />
+    <path d="M 395.857742 93.549284  L 402.656962 93.549284  L 402.656962 93.018095  L 395.857742 93.018095  L 395.857742 93.549284  " clip-path="url(#raster-p071261a3fb)" fill="#7ab7b4" stroke="#7ab7b4" />
+    <path d="M 395.857742 93.018095  L 402.656962 93.018095  L 402.656962 92.486906  L 395.857742 92.486906  L 395.857742 93.018095  " clip-path="url(#raster-p071261a3fb)" fill="#78b6b4" stroke="#78b6b4" />
+    <path d="M 395.857742 92.486906  L 402.656962 92.486906  L 402.656962 91.955717  L 395.857742 91.955717  L 395.857742 92.486906  " clip-path="url(#raster-p071261a3fb)" fill="#76b5b3" stroke="#76b5b3" />
+    <path d="M 395.857742 91.955717  L 402.656962 91.955717  L 402.656962 91.424528  L 395.857742 91.424528  L 395.857742 91.955717  " clip-path="url(#raster-p071261a3fb)" fill="#74b4b3" stroke="#74b4b3" />
+    <path d="M 395.857742 91.424528  L 402.656962 91.424528  L 402.656962 90.893339  L 395.857742 90.893339  L 395.857742 91.424528  " clip-path="url(#raster-p071261a3fb)" fill="#72b4b2" stroke="#72b4b2" />
+    <path d="M 395.857742 90.893339  L 402.656962 90.893339  L 402.656962 90.36215  L 395.857742 90.36215  L 395.857742 90.893339  " clip-path="url(#raster-p071261a3fb)" fill="#71b3b1" stroke="#71b3b1" />
+    <path d="M 395.857742 90.36215  L 402.656962 90.36215  L 402.656962 89.830961  L 395.857742 89.830961  L 395.857742 90.36215  " clip-path="url(#raster-p071261a3fb)" fill="#6fb2b1" stroke="#6fb2b1" />
+    <path d="M 395.857742 89.830961  L 402.656962 89.830961  L 402.656962 89.299772  L 395.857742 89.299772  L 395.857742 89.830961  " clip-path="url(#raster-p071261a3fb)" fill="#6db1b0" stroke="#6db1b0" />
+    <path d="M 395.857742 89.299772  L 402.656962 89.299772  L 402.656962 88.768583  L 395.857742 88.768583  L 395.857742 89.299772  " clip-path="url(#raster-p071261a3fb)" fill="#6bb0af" stroke="#6bb0af" />
+    <path d="M 395.857742 88.768583  L 402.656962 88.768583  L 402.656962 88.237394  L 395.857742 88.237394  L 395.857742 88.768583  " clip-path="url(#raster-p071261a3fb)" fill="#69afaf" stroke="#69afaf" />
+    <path d="M 395.857742 88.237394  L 402.656962 88.237394  L 402.656962 87.706205  L 395.857742 87.706205  L 395.857742 88.237394  " clip-path="url(#raster-p071261a3fb)" fill="#67aeae" stroke="#67aeae" />
+    <path d="M 395.857742 87.706205  L 402.656962 87.706205  L 402.656962 87.175016  L 395.857742 87.175016  L 395.857742 87.706205  " clip-path="url(#raster-p071261a3fb)" fill="#66aeae" stroke="#66aeae" />
+    <path d="M 395.857742 87.175016  L 402.656962 87.175016  L 402.656962 86.643827  L 395.857742 86.643827  L 395.857742 87.175016  " clip-path="url(#raster-p071261a3fb)" fill="#64adad" stroke="#64adad" />
+    <path d="M 395.857742 86.643827  L 402.656962 86.643827  L 402.656962 86.112638  L 395.857742 86.112638  L 395.857742 86.643827  " clip-path="url(#raster-p071261a3fb)" fill="#62acac" stroke="#62acac" />
+    <path d="M 395.857742 86.112638  L 402.656962 86.112638  L 402.656962 85.581449  L 395.857742 85.581449  L 395.857742 86.112638  " clip-path="url(#raster-p071261a3fb)" fill="#60abac" stroke="#60abac" />
+    <path d="M 395.857742 85.581449  L 402.656962 85.581449  L 402.656962 85.05026  L 395.857742 85.05026  L 395.857742 85.581449  " clip-path="url(#raster-p071261a3fb)" fill="#5eaaab" stroke="#5eaaab" />
+    <path d="M 395.857742 85.05026  L 402.656962 85.05026  L 402.656962 84.519071  L 395.857742 84.519071  L 395.857742 85.05026  " clip-path="url(#raster-p071261a3fb)" fill="#5da9ab" stroke="#5da9ab" />
+    <path d="M 395.857742 84.519071  L 402.656962 84.519071  L 402.656962 83.987882  L 395.857742 83.987882  L 395.857742 84.519071  " clip-path="url(#raster-p071261a3fb)" fill="#5ba9aa" stroke="#5ba9aa" />
+    <path d="M 395.857742 83.987882  L 402.656962 83.987882  L 402.656962 83.456693  L 395.857742 83.456693  L 395.857742 83.987882  " clip-path="url(#raster-p071261a3fb)" fill="#59a8a9" stroke="#59a8a9" />
+    <path d="M 395.857742 83.456693  L 402.656962 83.456693  L 402.656962 82.925504  L 395.857742 82.925504  L 395.857742 83.456693  " clip-path="url(#raster-p071261a3fb)" fill="#57a7a9" stroke="#57a7a9" />
+    <path d="M 395.857742 82.925504  L 402.656962 82.925504  L 402.656962 82.394315  L 395.857742 82.394315  L 395.857742 82.925504  " clip-path="url(#raster-p071261a3fb)" fill="#55a6a8" stroke="#55a6a8" />
+    <path d="M 395.857742 82.394315  L 402.656962 82.394315  L 402.656962 81.863126  L 395.857742 81.863126  L 395.857742 82.394315  " clip-path="url(#raster-p071261a3fb)" fill="#54a5a8" stroke="#54a5a8" />
+    <path d="M 395.857742 81.863126  L 402.656962 81.863126  L 402.656962 81.331937  L 395.857742 81.331937  L 395.857742 81.863126  " clip-path="url(#raster-p071261a3fb)" fill="#52a4a7" stroke="#52a4a7" />
+    <path d="M 395.857742 81.331937  L 402.656962 81.331937  L 402.656962 80.800748  L 395.857742 80.800748  L 395.857742 81.331937  " clip-path="url(#raster-p071261a3fb)" fill="#50a3a6" stroke="#50a3a6" />
+    <path d="M 395.857742 80.800748  L 402.656962 80.800748  L 402.656962 80.269559  L 395.857742 80.269559  L 395.857742 80.800748  " clip-path="url(#raster-p071261a3fb)" fill="#4ea2a6" stroke="#4ea2a6" />
+    <path d="M 395.857742 80.269559  L 402.656962 80.269559  L 402.656962 79.73837  L 395.857742 79.73837  L 395.857742 80.269559  " clip-path="url(#raster-p071261a3fb)" fill="#4da1a5" stroke="#4da1a5" />
+    <path d="M 395.857742 79.73837  L 402.656962 79.73837  L 402.656962 79.207181  L 395.857742 79.207181  L 395.857742 79.73837  " clip-path="url(#raster-p071261a3fb)" fill="#4ca0a4" stroke="#4ca0a4" />
+    <path d="M 395.857742 79.207181  L 402.656962 79.207181  L 402.656962 78.675992  L 395.857742 78.675992  L 395.857742 79.207181  " clip-path="url(#raster-p071261a3fb)" fill="#4b9fa3" stroke="#4b9fa3" />
+    <path d="M 395.857742 78.675992  L 402.656962 78.675992  L 402.656962 78.144803  L 395.857742 78.144803  L 395.857742 78.675992  " clip-path="url(#raster-p071261a3fb)" fill="#4a9da3" stroke="#4a9da3" />
+    <path d="M 395.857742 78.144803  L 402.656962 78.144803  L 402.656962 77.613614  L 395.857742 77.613614  L 395.857742 78.144803  " clip-path="url(#raster-p071261a3fb)" fill="#499ca2" stroke="#499ca2" />
+    <path d="M 395.857742 77.613614  L 402.656962 77.613614  L 402.656962 77.082425  L 395.857742 77.082425  L 395.857742 77.613614  " clip-path="url(#raster-p071261a3fb)" fill="#489ba1" stroke="#489ba1" />
+    <path d="M 395.857742 77.082425  L 402.656962 77.082425  L 402.656962 76.551236  L 395.857742 76.551236  L 395.857742 77.082425  " clip-path="url(#raster-p071261a3fb)" fill="#469aa0" stroke="#469aa0" />
+    <path d="M 395.857742 76.551236  L 402.656962 76.551236  L 402.656962 76.020047  L 395.857742 76.020047  L 395.857742 76.551236  " clip-path="url(#raster-p071261a3fb)" fill="#4599a0" stroke="#4599a0" />
+    <path d="M 395.857742 76.020047  L 402.656962 76.020047  L 402.656962 75.488858  L 395.857742 75.488858  L 395.857742 76.020047  " clip-path="url(#raster-p071261a3fb)" fill="#44979f" stroke="#44979f" />
+    <path d="M 395.857742 75.488858  L 402.656962 75.488858  L 402.656962 74.957669  L 395.857742 74.957669  L 395.857742 75.488858  " clip-path="url(#raster-p071261a3fb)" fill="#43969e" stroke="#43969e" />
+    <path d="M 395.857742 74.957669  L 402.656962 74.957669  L 402.656962 74.42648  L 395.857742 74.42648  L 395.857742 74.957669  " clip-path="url(#raster-p071261a3fb)" fill="#42959d" stroke="#42959d" />
+    <path d="M 395.857742 74.42648  L 402.656962 74.42648  L 402.656962 73.895291  L 395.857742 73.895291  L 395.857742 74.42648  " clip-path="url(#raster-p071261a3fb)" fill="#41949d" stroke="#41949d" />
+    <path d="M 395.857742 73.895291  L 402.656962 73.895291  L 402.656962 73.364102  L 395.857742 73.364102  L 395.857742 73.895291  " clip-path="url(#raster-p071261a3fb)" fill="#3f929c" stroke="#3f929c" />
+    <path d="M 395.857742 73.364102  L 402.656962 73.364102  L 402.656962 72.832913  L 395.857742 72.832913  L 395.857742 73.364102  " clip-path="url(#raster-p071261a3fb)" fill="#3e919b" stroke="#3e919b" />
+    <path d="M 395.857742 72.832913  L 402.656962 72.832913  L 402.656962 72.301724  L 395.857742 72.301724  L 395.857742 72.832913  " clip-path="url(#raster-p071261a3fb)" fill="#3d909a" stroke="#3d909a" />
+    <path d="M 395.857742 72.301724  L 402.656962 72.301724  L 402.656962 71.770535  L 395.857742 71.770535  L 395.857742 72.301724  " clip-path="url(#raster-p071261a3fb)" fill="#3c8f9a" stroke="#3c8f9a" />
+    <path d="M 395.857742 71.770535  L 402.656962 71.770535  L 402.656962 71.239346  L 395.857742 71.239346  L 395.857742 71.770535  " clip-path="url(#raster-p071261a3fb)" fill="#3b8e99" stroke="#3b8e99" />
+    <path d="M 395.857742 71.239346  L 402.656962 71.239346  L 402.656962 70.708157  L 395.857742 70.708157  L 395.857742 71.239346  " clip-path="url(#raster-p071261a3fb)" fill="#3a8c98" stroke="#3a8c98" />
+    <path d="M 395.857742 70.708157  L 402.656962 70.708157  L 402.656962 70.176968  L 395.857742 70.176968  L 395.857742 70.708157  " clip-path="url(#raster-p071261a3fb)" fill="#398b97" stroke="#398b97" />
+    <path d="M 395.857742 70.176968  L 402.656962 70.176968  L 402.656962 69.645779  L 395.857742 69.645779  L 395.857742 70.176968  " clip-path="url(#raster-p071261a3fb)" fill="#378a97" stroke="#378a97" />
+    <path d="M 395.857742 69.645779  L 402.656962 69.645779  L 402.656962 69.11459  L 395.857742 69.11459  L 395.857742 69.645779  " clip-path="url(#raster-p071261a3fb)" fill="#368996" stroke="#368996" />
+    <path d="M 395.857742 69.11459  L 402.656962 69.11459  L 402.656962 68.583401  L 395.857742 68.583401  L 395.857742 69.11459  " clip-path="url(#raster-p071261a3fb)" fill="#358795" stroke="#358795" />
+    <path d="M 395.857742 68.583401  L 402.656962 68.583401  L 402.656962 68.052212  L 395.857742 68.052212  L 395.857742 68.583401  " clip-path="url(#raster-p071261a3fb)" fill="#348694" stroke="#348694" />
+    <path d="M 395.857742 68.052212  L 402.656962 68.052212  L 402.656962 67.521023  L 395.857742 67.521023  L 395.857742 68.052212  " clip-path="url(#raster-p071261a3fb)" fill="#338594" stroke="#338594" />
+    <path d="M 395.857742 67.521023  L 402.656962 67.521023  L 402.656962 66.989834  L 395.857742 66.989834  L 395.857742 67.521023  " clip-path="url(#raster-p071261a3fb)" fill="#328493" stroke="#328493" />
+    <path d="M 395.857742 66.989834  L 402.656962 66.989834  L 402.656962 66.458645  L 395.857742 66.458645  L 395.857742 66.989834  " clip-path="url(#raster-p071261a3fb)" fill="#308392" stroke="#308392" />
+    <path d="M 395.857742 66.458645  L 402.656962 66.458645  L 402.656962 65.927456  L 395.857742 65.927456  L 395.857742 66.458645  " clip-path="url(#raster-p071261a3fb)" fill="#2f8191" stroke="#2f8191" />
+    <path d="M 395.857742 65.927456  L 402.656962 65.927456  L 402.656962 65.396267  L 395.857742 65.396267  L 395.857742 65.927456  " clip-path="url(#raster-p071261a3fb)" fill="#2e8091" stroke="#2e8091" />
+    <path d="M 395.857742 65.396267  L 402.656962 65.396267  L 402.656962 64.865078  L 395.857742 64.865078  L 395.857742 65.396267  " clip-path="url(#raster-p071261a3fb)" fill="#2d7f90" stroke="#2d7f90" />
+    <path d="M 395.857742 64.865078  L 402.656962 64.865078  L 402.656962 64.333889  L 395.857742 64.333889  L 395.857742 64.865078  " clip-path="url(#raster-p071261a3fb)" fill="#2c7e8f" stroke="#2c7e8f" />
+    <path d="M 395.857742 64.333889  L 402.656962 64.333889  L 402.656962 63.8027  L 395.857742 63.8027  L 395.857742 64.333889  " clip-path="url(#raster-p071261a3fb)" fill="#2b7c8e" stroke="#2b7c8e" />
+    <path d="M 395.857742 63.8027  L 402.656962 63.8027  L 402.656962 63.271511  L 395.857742 63.271511  L 395.857742 63.8027  " clip-path="url(#raster-p071261a3fb)" fill="#2a7b8e" stroke="#2a7b8e" />
+    <path d="M 395.857742 63.271511  L 402.656962 63.271511  L 402.656962 62.740322  L 395.857742 62.740322  L 395.857742 63.271511  " clip-path="url(#raster-p071261a3fb)" fill="#287a8d" stroke="#287a8d" />
+    <path d="M 395.857742 62.740322  L 402.656962 62.740322  L 402.656962 62.209133  L 395.857742 62.209133  L 395.857742 62.740322  " clip-path="url(#raster-p071261a3fb)" fill="#27798c" stroke="#27798c" />
+    <path d="M 395.857742 62.209133  L 402.656962 62.209133  L 402.656962 61.677944  L 395.857742 61.677944  L 395.857742 62.209133  " clip-path="url(#raster-p071261a3fb)" fill="#26788b" stroke="#26788b" />
+    <path d="M 395.857742 61.677944  L 402.656962 61.677944  L 402.656962 61.146755  L 395.857742 61.146755  L 395.857742 61.677944  " clip-path="url(#raster-p071261a3fb)" fill="#25768b" stroke="#25768b" />
+    <path d="M 395.857742 61.146755  L 402.656962 61.146755  L 402.656962 60.615566  L 395.857742 60.615566  L 395.857742 61.146755  " clip-path="url(#raster-p071261a3fb)" fill="#24758a" stroke="#24758a" />
+    <path d="M 395.857742 60.615566  L 402.656962 60.615566  L 402.656962 60.084377  L 395.857742 60.084377  L 395.857742 60.615566  " clip-path="url(#raster-p071261a3fb)" fill="#237489" stroke="#237489" />
+    <path d="M 395.857742 60.084377  L 402.656962 60.084377  L 402.656962 59.553188  L 395.857742 59.553188  L 395.857742 60.084377  " clip-path="url(#raster-p071261a3fb)" fill="#217388" stroke="#217388" />
+    <path d="M 395.857742 59.553188  L 402.656962 59.553188  L 402.656962 59.021999  L 395.857742 59.021999  L 395.857742 59.553188  " clip-path="url(#raster-p071261a3fb)" fill="#207188" stroke="#207188" />
+    <path d="M 395.857742 59.021999  L 402.656962 59.021999  L 402.656962 58.490809  L 395.857742 58.490809  L 395.857742 59.021999  " clip-path="url(#raster-p071261a3fb)" fill="#1f7087" stroke="#1f7087" />
+    <path d="M 395.857742 58.490809  L 402.656962 58.490809  L 402.656962 57.95962  L 395.857742 57.95962  L 395.857742 58.490809  " clip-path="url(#raster-p071261a3fb)" fill="#1e6f86" stroke="#1e6f86" />
+    <path d="M 395.857742 57.95962  L 402.656962 57.95962  L 402.656962 57.428431  L 395.857742 57.428431  L 395.857742 57.95962  " clip-path="url(#raster-p071261a3fb)" fill="#1e6e85" stroke="#1e6e85" />
+    <path d="M 395.857742 57.428431  L 402.656962 57.428431  L 402.656962 56.897242  L 395.857742 56.897242  L 395.857742 57.428431  " clip-path="url(#raster-p071261a3fb)" fill="#1e6c84" stroke="#1e6c84" />
+    <path d="M 395.857742 56.897242  L 402.656962 56.897242  L 402.656962 56.366053  L 395.857742 56.366053  L 395.857742 56.897242  " clip-path="url(#raster-p071261a3fb)" fill="#1e6b83" stroke="#1e6b83" />
+    <path d="M 395.857742 56.366053  L 402.656962 56.366053  L 402.656962 55.834864  L 395.857742 55.834864  L 395.857742 56.366053  " clip-path="url(#raster-p071261a3fb)" fill="#1d6a82" stroke="#1d6a82" />
+    <path d="M 395.857742 55.834864  L 402.656962 55.834864  L 402.656962 55.303675  L 395.857742 55.303675  L 395.857742 55.834864  " clip-path="url(#raster-p071261a3fb)" fill="#1d6881" stroke="#1d6881" />
+    <path d="M 395.857742 55.303675  L 402.656962 55.303675  L 402.656962 54.772486  L 395.857742 54.772486  L 395.857742 55.303675  " clip-path="url(#raster-p071261a3fb)" fill="#1d6780" stroke="#1d6780" />
+    <path d="M 395.857742 54.772486  L 402.656962 54.772486  L 402.656962 54.241297  L 395.857742 54.241297  L 395.857742 54.772486  " clip-path="url(#raster-p071261a3fb)" fill="#1d667f" stroke="#1d667f" />
+    <path d="M 395.857742 54.241297  L 402.656962 54.241297  L 402.656962 53.710108  L 395.857742 53.710108  L 395.857742 54.241297  " clip-path="url(#raster-p071261a3fb)" fill="#1d647e" stroke="#1d647e" />
+    <path d="M 395.857742 53.710108  L 402.656962 53.710108  L 402.656962 53.178919  L 395.857742 53.178919  L 395.857742 53.710108  " clip-path="url(#raster-p071261a3fb)" fill="#1d637d" stroke="#1d637d" />
+    <path d="M 395.857742 53.178919  L 402.656962 53.178919  L 402.656962 52.64773  L 395.857742 52.64773  L 395.857742 53.178919  " clip-path="url(#raster-p071261a3fb)" fill="#1c627c" stroke="#1c627c" />
+    <path d="M 395.857742 52.64773  L 402.656962 52.64773  L 402.656962 52.116541  L 395.857742 52.116541  L 395.857742 52.64773  " clip-path="url(#raster-p071261a3fb)" fill="#1c607b" stroke="#1c607b" />
+    <path d="M 395.857742 52.116541  L 402.656962 52.116541  L 402.656962 51.585352  L 395.857742 51.585352  L 395.857742 52.116541  " clip-path="url(#raster-p071261a3fb)" fill="#1c5f7a" stroke="#1c5f7a" />
+    <path d="M 395.857742 51.585352  L 402.656962 51.585352  L 402.656962 51.054163  L 395.857742 51.054163  L 395.857742 51.585352  " clip-path="url(#raster-p071261a3fb)" fill="#1c5e79" stroke="#1c5e79" />
+    <path d="M 395.857742 51.054163  L 402.656962 51.054163  L 402.656962 50.522974  L 395.857742 50.522974  L 395.857742 51.054163  " clip-path="url(#raster-p071261a3fb)" fill="#1c5c78" stroke="#1c5c78" />
+    <path d="M 395.857742 50.522974  L 402.656962 50.522974  L 402.656962 49.991785  L 395.857742 49.991785  L 395.857742 50.522974  " clip-path="url(#raster-p071261a3fb)" fill="#1c5b78" stroke="#1c5b78" />
+    <path d="M 395.857742 49.991785  L 402.656962 49.991785  L 402.656962 49.460596  L 395.857742 49.460596  L 395.857742 49.991785  " clip-path="url(#raster-p071261a3fb)" fill="#1b5a77" stroke="#1b5a77" />
+    <path d="M 395.857742 49.460596  L 402.656962 49.460596  L 402.656962 48.929407  L 395.857742 48.929407  L 395.857742 49.460596  " clip-path="url(#raster-p071261a3fb)" fill="#1b5876" stroke="#1b5876" />
+    <path d="M 395.857742 48.929407  L 402.656962 48.929407  L 402.656962 48.398218  L 395.857742 48.398218  L 395.857742 48.929407  " clip-path="url(#raster-p071261a3fb)" fill="#1b5775" stroke="#1b5775" />
+    <path d="M 395.857742 48.398218  L 402.656962 48.398218  L 402.656962 47.867029  L 395.857742 47.867029  L 395.857742 48.398218  " clip-path="url(#raster-p071261a3fb)" fill="#1b5674" stroke="#1b5674" />
+    <path d="M 395.857742 47.867029  L 402.656962 47.867029  L 402.656962 47.33584  L 395.857742 47.33584  L 395.857742 47.867029  " clip-path="url(#raster-p071261a3fb)" fill="#1b5473" stroke="#1b5473" />
+    <path d="M 395.857742 47.33584  L 402.656962 47.33584  L 402.656962 46.804651  L 395.857742 46.804651  L 395.857742 47.33584  " clip-path="url(#raster-p071261a3fb)" fill="#1b5372" stroke="#1b5372" />
+    <path d="M 395.857742 46.804651  L 402.656962 46.804651  L 402.656962 46.273462  L 395.857742 46.273462  L 395.857742 46.804651  " clip-path="url(#raster-p071261a3fb)" fill="#1a5171" stroke="#1a5171" />
+    <path d="M 395.857742 46.273462  L 402.656962 46.273462  L 402.656962 45.742273  L 395.857742 45.742273  L 395.857742 46.273462  " clip-path="url(#raster-p071261a3fb)" fill="#1a5070" stroke="#1a5070" />
+    <path d="M 395.857742 45.742273  L 402.656962 45.742273  L 402.656962 45.211084  L 395.857742 45.211084  L 395.857742 45.742273  " clip-path="url(#raster-p071261a3fb)" fill="#1a4f6f" stroke="#1a4f6f" />
+    <path d="M 395.857742 45.211084  L 402.656962 45.211084  L 402.656962 44.679895  L 395.857742 44.679895  L 395.857742 45.211084  " clip-path="url(#raster-p071261a3fb)" fill="#1a4d6e" stroke="#1a4d6e" />
+    <path d="M 395.857742 44.679895  L 402.656962 44.679895  L 402.656962 44.148706  L 395.857742 44.148706  L 395.857742 44.679895  " clip-path="url(#raster-p071261a3fb)" fill="#1a4c6d" stroke="#1a4c6d" />
+    <path d="M 395.857742 44.148706  L 402.656962 44.148706  L 402.656962 43.617517  L 395.857742 43.617517  L 395.857742 44.148706  " clip-path="url(#raster-p071261a3fb)" fill="#1a4b6c" stroke="#1a4b6c" />
+    <path d="M 395.857742 43.617517  L 402.656962 43.617517  L 402.656962 43.086328  L 395.857742 43.086328  L 395.857742 43.617517  " clip-path="url(#raster-p071261a3fb)" fill="#19496b" stroke="#19496b" />
+    <path d="M 395.857742 43.086328  L 402.656962 43.086328  L 402.656962 42.555139  L 395.857742 42.555139  L 395.857742 43.086328  " clip-path="url(#raster-p071261a3fb)" fill="#19486a" stroke="#19486a" />
+    <path d="M 395.857742 42.555139  L 402.656962 42.555139  L 402.656962 42.02395  L 395.857742 42.02395  L 395.857742 42.555139  " clip-path="url(#raster-p071261a3fb)" fill="#194769" stroke="#194769" />
+    <path d="M 395.857742 42.02395  L 402.656962 42.02395  L 402.656962 41.492761  L 395.857742 41.492761  L 395.857742 42.02395  " clip-path="url(#raster-p071261a3fb)" fill="#194568" stroke="#194568" />
+    <path d="M 395.857742 41.492761  L 402.656962 41.492761  L 402.656962 40.961572  L 395.857742 40.961572  L 395.857742 41.492761  " clip-path="url(#raster-p071261a3fb)" fill="#194467" stroke="#194467" />
+    <path d="M 395.857742 40.961572  L 402.656962 40.961572  L 402.656962 40.430383  L 395.857742 40.430383  L 395.857742 40.961572  " clip-path="url(#raster-p071261a3fb)" fill="#194366" stroke="#194366" />
+    <path d="M 395.857742 40.430383  L 402.656962 40.430383  L 402.656962 39.899194  L 395.857742 39.899194  L 395.857742 40.430383  " clip-path="url(#raster-p071261a3fb)" fill="#184165" stroke="#184165" />
+    <path d="M 395.857742 39.899194  L 402.656962 39.899194  L 402.656962 39.368005  L 395.857742 39.368005  L 395.857742 39.899194  " clip-path="url(#raster-p071261a3fb)" fill="#184064" stroke="#184064" />
+    <path d="M 395.857742 39.368005  L 402.656962 39.368005  L 402.656962 38.836816  L 395.857742 38.836816  L 395.857742 39.368005  " clip-path="url(#raster-p071261a3fb)" fill="#183f63" stroke="#183f63" />
+    <path d="M 395.857742 38.836816  L 402.656962 38.836816  L 402.656962 38.305627  L 395.857742 38.305627  L 395.857742 38.836816  " clip-path="url(#raster-p071261a3fb)" fill="#183d62" stroke="#183d62" />
+    <path d="M 395.857742 38.305627  L 402.656962 38.305627  L 402.656962 37.774438  L 395.857742 37.774438  L 395.857742 38.305627  " clip-path="url(#raster-p071261a3fb)" fill="#183c61" stroke="#183c61" />
+    <path d="M 395.857742 37.774438  L 402.656962 37.774438  L 402.656962 37.243249  L 395.857742 37.243249  L 395.857742 37.774438  " clip-path="url(#raster-p071261a3fb)" fill="#183b60" stroke="#183b60" />
+    <path d="M 395.857742 37.243249  L 402.656962 37.243249  L 402.656962 36.71206  L 395.857742 36.71206  L 395.857742 37.243249  " clip-path="url(#raster-p071261a3fb)" fill="#17395f" stroke="#17395f" />
+    <path d="M 395.857742 36.71206  L 402.656962 36.71206  L 402.656962 36.180871  L 395.857742 36.180871  L 395.857742 36.71206  " clip-path="url(#raster-p071261a3fb)" fill="#17385e" stroke="#17385e" />
+    <path d="M 395.857742 36.180871  L 402.656962 36.180871  L 402.656962 35.649682  L 395.857742 35.649682  L 395.857742 36.180871  " clip-path="url(#raster-p071261a3fb)" fill="#17375d" stroke="#17375d" />
+    <path d="M 395.857742 35.649682  L 402.656962 35.649682  L 402.656962 35.118493  L 395.857742 35.118493  L 395.857742 35.649682  " clip-path="url(#raster-p071261a3fb)" fill="#17365d" stroke="#17365d" />
+    <path d="M 395.857742 35.118493  L 402.656962 35.118493  L 402.656962 34.587304  L 395.857742 34.587304  L 395.857742 35.118493  " clip-path="url(#raster-p071261a3fb)" fill="#17355c" stroke="#17355c" />
+    <path d="M 395.857742 34.587304  L 402.656962 34.587304  L 402.656962 34.056115  L 395.857742 34.056115  L 395.857742 34.587304  " clip-path="url(#raster-p071261a3fb)" fill="#16345b" stroke="#16345b" />
+    <path d="M 395.857742 34.056115  L 402.656962 34.056115  L 402.656962 33.524926  L 395.857742 33.524926  L 395.857742 34.056115  " clip-path="url(#raster-p071261a3fb)" fill="#16345a" stroke="#16345a" />
+    <path d="M 395.857742 33.524926  L 402.656962 33.524926  L 402.656962 32.993737  L 395.857742 32.993737  L 395.857742 33.524926  " clip-path="url(#raster-p071261a3fb)" fill="#163359" stroke="#163359" />
+    <path d="M 395.857742 32.993737  L 402.656962 32.993737  L 402.656962 32.462548  L 395.857742 32.462548  L 395.857742 32.993737  " clip-path="url(#raster-p071261a3fb)" fill="#153258" stroke="#153258" />
+    <path d="M 395.857742 32.462548  L 402.656962 32.462548  L 402.656962 31.931359  L 395.857742 31.931359  L 395.857742 32.462548  " clip-path="url(#raster-p071261a3fb)" fill="#153257" stroke="#153257" />
+    <path d="M 395.857742 31.931359  L 402.656962 31.931359  L 402.656962 31.40017  L 395.857742 31.40017  L 395.857742 31.931359  " clip-path="url(#raster-p071261a3fb)" fill="#153156" stroke="#153156" />
+    <path d="M 395.857742 31.40017  L 402.656962 31.40017  L 402.656962 30.868981  L 395.857742 30.868981  L 395.857742 31.40017  " clip-path="url(#raster-p071261a3fb)" fill="#153055" stroke="#153055" />
+    <path d="M 395.857742 30.868981  L 402.656962 30.868981  L 402.656962 30.337792  L 395.857742 30.337792  L 395.857742 30.868981  " clip-path="url(#raster-p071261a3fb)" fill="#143054" stroke="#143054" />
+    <path d="M 395.857742 30.337792  L 402.656962 30.337792  L 402.656962 29.806603  L 395.857742 29.806603  L 395.857742 30.337792  " clip-path="url(#raster-p071261a3fb)" fill="#142f53" stroke="#142f53" />
+    <path d="M 395.857742 29.806603  L 402.656962 29.806603  L 402.656962 29.275414  L 395.857742 29.275414  L 395.857742 29.806603  " clip-path="url(#raster-p071261a3fb)" fill="#142e52" stroke="#142e52" />
+    <path d="M 395.857742 29.275414  L 402.656962 29.275414  L 402.656962 28.744225  L 395.857742 28.744225  L 395.857742 29.275414  " clip-path="url(#raster-p071261a3fb)" fill="#132e51" stroke="#132e51" />
+    <path d="M 395.857742 28.744225  L 402.656962 28.744225  L 402.656962 28.213036  L 395.857742 28.213036  L 395.857742 28.744225  " clip-path="url(#raster-p071261a3fb)" fill="#132d50" stroke="#132d50" />
+    <path d="M 395.857742 28.213036  L 402.656962 28.213036  L 402.656962 27.681847  L 395.857742 27.681847  L 395.857742 28.213036  " clip-path="url(#raster-p071261a3fb)" fill="#132c4f" stroke="#132c4f" />
+    <path d="M 395.857742 27.681847  L 402.656962 27.681847  L 402.656962 27.150658  L 395.857742 27.150658  L 395.857742 27.681847  " clip-path="url(#raster-p071261a3fb)" fill="#132c4e" stroke="#132c4e" />
+    <path d="M 395.857742 27.150658  L 402.656962 27.150658  L 402.656962 26.619469  L 395.857742 26.619469  L 395.857742 27.150658  " clip-path="url(#raster-p071261a3fb)" fill="#122b4d" stroke="#122b4d" />
+    <path d="M 395.857742 26.619469  L 402.656962 26.619469  L 402.656962 26.08828  L 395.857742 26.08828  L 395.857742 26.619469  " clip-path="url(#raster-p071261a3fb)" fill="#122a4c" stroke="#122a4c" />
+    <path d="M 395.857742 26.08828  L 402.656962 26.08828  L 402.656962 25.557091  L 395.857742 25.557091  L 395.857742 26.08828  " clip-path="url(#raster-p071261a3fb)" fill="#122a4b" stroke="#122a4b" />
+    <path d="M 395.857742 25.557091  L 402.656962 25.557091  L 402.656962 25.025902  L 395.857742 25.025902  L 395.857742 25.557091  " clip-path="url(#raster-p071261a3fb)" fill="#11294a" stroke="#11294a" />
+    <path d="M 395.857742 25.025902  L 402.656962 25.025902  L 402.656962 24.494713  L 395.857742 24.494713  L 395.857742 25.025902  " clip-path="url(#raster-p071261a3fb)" fill="#112849" stroke="#112849" />
+    <path d="M 395.857742 24.494713  L 402.656962 24.494713  L 402.656962 23.963524  L 395.857742 23.963524  L 395.857742 24.494713  " clip-path="url(#raster-p071261a3fb)" fill="#112848" stroke="#112848" />
+    <path d="M 395.857742 23.963524  L 402.656962 23.963524  L 402.656962 23.432335  L 395.857742 23.432335  L 395.857742 23.963524  " clip-path="url(#raster-p071261a3fb)" fill="#112747" stroke="#112747" />
+    <path d="M 395.857742 23.432335  L 402.656962 23.432335  L 402.656962 22.901146  L 395.857742 22.901146  L 395.857742 23.432335  " clip-path="url(#raster-p071261a3fb)" fill="#102746" stroke="#102746" />
+    <path d="M 395.857742 22.901146  L 402.656962 22.901146  L 402.656962 22.369957  L 395.857742 22.369957  L 395.857742 22.901146  " clip-path="url(#raster-p071261a3fb)" fill="#102645" stroke="#102645" />
+    <path d="M 395.857742 22.369957  L 402.656962 22.369957  L 402.656962 21.838768  L 395.857742 21.838768  L 395.857742 22.369957  " clip-path="url(#raster-p071261a3fb)" fill="#102544" stroke="#102544" />
+    <path d="M 395.857742 21.838768  L 402.656962 21.838768  L 402.656962 21.307579  L 395.857742 21.307579  L 395.857742 21.838768  " clip-path="url(#raster-p071261a3fb)" fill="#102543" stroke="#102543" />
+    <path d="M 395.857742 21.307579  L 402.656962 21.307579  L 402.656962 20.77639  L 395.857742 20.77639  L 395.857742 21.307579  " clip-path="url(#raster-p071261a3fb)" fill="#0f2442" stroke="#0f2442" />
+    <path d="M 395.857742 20.77639  L 402.656962 20.77639  L 402.656962 20.245201  L 395.857742 20.245201  L 395.857742 20.77639  " clip-path="url(#raster-p071261a3fb)" fill="#0f2341" stroke="#0f2341" />
+    <path d="M 395.857742 20.245201  L 402.656962 20.245201  L 402.656962 19.714012  L 395.857742 19.714012  L 395.857742 20.245201  " clip-path="url(#raster-p071261a3fb)" fill="#0f2340" stroke="#0f2340" />
+    <path d="M 395.857742 19.714012  L 402.656962 19.714012  L 402.656962 19.182823  L 395.857742 19.182823  L 395.857742 19.714012  " clip-path="url(#raster-p071261a3fb)" fill="#0e223f" stroke="#0e223f" />
+    <path d="M 395.857742 19.182823  L 402.656962 19.182823  L 402.656962 18.651634  L 395.857742 18.651634  L 395.857742 19.182823  " clip-path="url(#raster-p071261a3fb)" fill="#0e213e" stroke="#0e213e" />
+    <path d="M 395.857742 18.651634  L 402.656962 18.651634  L 402.656962 18.120445  L 395.857742 18.120445  L 395.857742 18.651634  " clip-path="url(#raster-p071261a3fb)" fill="#0e213d" stroke="#0e213d" />
+    <path d="M 395.857742 18.120445  L 402.656962 18.120445  L 402.656962 17.589256  L 395.857742 17.589256  L 395.857742 18.120445  " clip-path="url(#raster-p071261a3fb)" fill="#0e203c" stroke="#0e203c" />
+    <path d="M 395.857742 17.589256  L 402.656962 17.589256  L 402.656962 17.058067  L 395.857742 17.058067  L 395.857742 17.589256  " clip-path="url(#raster-p071261a3fb)" fill="#0d1f3b" stroke="#0d1f3b" />
+    <path d="M 395.857742 17.058067  L 402.656962 17.058067  L 402.656962 16.526878  L 395.857742 16.526878  L 395.857742 17.058067  " clip-path="url(#raster-p071261a3fb)" fill="#0d1f3a" stroke="#0d1f3a" />
+    <path d="M 395.857742 16.526878  L 402.656962 16.526878  L 402.656962 15.995689  L 395.857742 15.995689  L 395.857742 16.526878  " clip-path="url(#raster-p071261a3fb)" fill="#0d1e39" stroke="#0d1e39" />
+    <path d="M 395.857742 15.995689  L 402.656962 15.995689  L 402.656962 15.4645  L 395.857742 15.4645  L 395.857742 15.995689  " clip-path="url(#raster-p071261a3fb)" fill="#0c1d38" stroke="#0c1d38" />
+    <path d="M 395.857742 15.4645  L 402.656962 15.4645  L 402.656962 14.933311  L 395.857742 14.933311  L 395.857742 15.4645  " clip-path="url(#raster-p071261a3fb)" fill="#0c1d37" stroke="#0c1d37" />
+    <path d="M 395.857742 14.933311  L 402.656962 14.933311  L 402.656962 14.402122  L 395.857742 14.402122  L 395.857742 14.933311  " clip-path="url(#raster-p071261a3fb)" fill="#0c1c36" stroke="#0c1c36" />
+    <path d="M 395.857742 14.402122  L 402.656962 14.402122  L 402.656962 13.870933  L 395.857742 13.870933  L 395.857742 14.402122  " clip-path="url(#raster-p071261a3fb)" fill="#0c1b35" stroke="#0c1b35" />
+    <path d="M 395.857742 13.870933  L 402.656962 13.870933  L 402.656962 13.339744  L 395.857742 13.339744  L 395.857742 13.870933  " clip-path="url(#raster-p071261a3fb)" fill="#0b1b34" stroke="#0b1b34" />
+    <path d="M 395.857742 13.339744  L 402.656962 13.339744  L 402.656962 12.808555  L 395.857742 12.808555  L 395.857742 13.339744  " clip-path="url(#raster-p071261a3fb)" fill="#0b1a33" stroke="#0b1a33" />
+   </g>
+   <g id="raster-LineCollection_1" />
+   <g id="raster-patch_9">
+    <path d="M 395.857742 148.792941  L 399.257352 148.792941  L 402.656962 148.792941  L 402.656962 12.808555  L 399.257352 12.808555  L 395.857742 12.808555  L 395.857742 148.792941  z " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="raster-p91ddd8b837">
+   <rect x="29.791328" y="18.805312" width="165.321161" height="123.990871" />
+  </clipPath>
+  <clipPath id="raster-p46e709667c">
+   <rect x="214.310469" y="18.805313" width="165.321161" height="123.990871" />
+  </clipPath>
+  <clipPath id="raster-p071261a3fb">
+   <rect x="395.857742" y="12.808555" width="6.799219" height="135.984387" />
+  </clipPath>
+ </defs>
+</svg>
