@@ -1,0 +1,732 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.500132 230.07976" role="img" aria-label="Outward normals surround a smoothed circular shoal. The diamond marks the seam. On a separate clean circle, position and area errors fall faster than the unit tangent error." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="closed_contour_fit-figure_1">
+  <g id="closed_contour_fit-patch_1">
+   <path d="M 0 230.07976  L 439.500132 230.07976  L 439.500132 0  L 0 0  L 0 230.07976  z " fill="none" />
+  </g>
+  <g id="closed_contour_fit-axes_1">
+   <g id="closed_contour_fit-patch_2">
+    <path d="M 35.016328 195.899135  L 178.28779 195.899135  L 178.28779 52.627673  L 35.016328 52.627673  L 35.016328 195.899135  z " fill="none" />
+   </g>
+   <g id="closed_contour_fit-matplotlib.axis_1">
+    <g id="closed_contour_fit-xtick_1">
+     <g id="closed_contour_fit-line2d_1">
+      <defs>
+       <path id="closed_contour_fit-meb2df33a9f" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#closed_contour_fit-meb2df33a9f" x="55.48368" y="195.899135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_1">
+      <g transform="translate(50.63868 209.029838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="closed_contour_fit-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="closed_contour_fit-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#closed_contour_fit-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-xtick_2">
+     <g id="closed_contour_fit-line2d_2">
+      <g>
+       <use xlink:href="#closed_contour_fit-meb2df33a9f" x="106.652059" y="195.899135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_2">
+      <g transform="translate(104.419559 209.029838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="closed_contour_fit-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#closed_contour_fit-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-xtick_3">
+     <g id="closed_contour_fit-line2d_3">
+      <g>
+       <use xlink:href="#closed_contour_fit-meb2df33a9f" x="157.820438" y="195.899135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_3">
+      <g transform="translate(155.587938 209.029838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#closed_contour_fit-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-text_4">
+     <g transform="translate(89.033387 222.582104) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="closed_contour_fit-LinLibertineO-45" d="M 1798 2310  L 1216 2310  L 1216 3462  C 1216 3744 1293 3872 1638 3872  L 2118 3872  C 2598 3872 2701 3616 2842 3174  C 2918 3162 2989 3174 3053 3206  C 3021 3469 2925 4083 2912 4134  C 2912 4147 2906 4154 2886 4154  C 2778 4134 2726 4128 2573 4128  L 941 4128  C 742 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 352 -6 736 0 947 0  L 2323 0  C 2630 0 3142 -13 3142 -13  C 3232 307 3328 730 3379 1056  C 3309 1088 3238 1107 3155 1088  C 3027 627 2803 250 2317 250  L 1574 250  C 1306 250 1216 352 1216 653  L 1216 2067  L 1798 2067  C 2342 2067 2362 1920 2381 1632  C 2419 1594 2554 1594 2592 1632  C 2586 1798 2579 1971 2579 2195  C 2579 2374 2586 2592 2592 2746  C 2554 2784 2419 2784 2381 2746  C 2362 2394 2342 2310 1798 2310  z " transform="scale(0.015625)" />
+       <path id="closed_contour_fit-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="closed_contour_fit-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="closed_contour_fit-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="closed_contour_fit-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="closed_contour_fit-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+       <path id="closed_contour_fit-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="closed_contour_fit-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#closed_contour_fit-LinLibertineO-45" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-61" transform="translate(55.699997 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-73" transform="translate(101.399994 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-74" transform="translate(140.399979 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-20" transform="translate(171.999969 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-28" transform="translate(196.999954 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-6d" transform="translate(226.799942 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-29" transform="translate(305.799927 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="closed_contour_fit-matplotlib.axis_2">
+    <g id="closed_contour_fit-ytick_1">
+     <g id="closed_contour_fit-line2d_4">
+      <defs>
+       <path id="closed_contour_fit-ma694e573a7" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#closed_contour_fit-ma694e573a7" x="35.016328" y="175.431783" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_5">
+      <g transform="translate(18.826328 178.747135) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#closed_contour_fit-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-ytick_2">
+     <g id="closed_contour_fit-line2d_5">
+      <g>
+       <use xlink:href="#closed_contour_fit-ma694e573a7" x="35.016328" y="124.263404" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_6">
+      <g transform="translate(24.051328 127.578756) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#closed_contour_fit-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-ytick_3">
+     <g id="closed_contour_fit-line2d_6">
+      <g>
+       <use xlink:href="#closed_contour_fit-ma694e573a7" x="35.016328" y="73.095025" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_7">
+      <g transform="translate(24.051328 76.410376) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#closed_contour_fit-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-text_8">
+     <g transform="translate(12.368672 145.604654) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="closed_contour_fit-LinLibertineO-4e" d="M 3558 3277  L 3558 1184  C 3558 1062 3558 992 3514 992  C 3488 992 3392 1107 3206 1344  L 1011 4128  L 147 4141  C 109 4102 109 3968 147 3930  C 422 3910 614 3686 653 3520  L 653 851  C 653 282 544 243 96 198  C 58 160 58 26 96 -13  C 371 -6 659 0 813 0  C 960 0 1254 -6 1523 -13  C 1562 26 1562 160 1523 198  C 1075 243 966 269 966 851  L 966 2810  C 966 3027 966 3123 1018 3123  C 1056 3123 1126 3053 1235 2912  L 3469 90  C 3539 -6 3622 -64 3725 -64  C 3814 -64 3872 13 3872 134  L 3872 3277  C 3872 3846 3981 3885 4429 3930  C 4467 3968 4467 4102 4429 4141  C 4166 4134 3859 4128 3712 4128  C 3571 4128 3283 4134 3002 4141  C 2963 4102 2963 3968 3002 3930  C 3450 3885 3558 3859 3558 3277  z " transform="scale(0.015625)" />
+       <path id="closed_contour_fit-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="closed_contour_fit-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="closed_contour_fit-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#closed_contour_fit-LinLibertineO-4e" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-6f" transform="translate(69.899994 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-72" transform="translate(120.299988 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-74" transform="translate(157.499985 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-68" transform="translate(189.099976 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-20" transform="translate(242.899963 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-28" transform="translate(267.899948 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-6d" transform="translate(297.699936 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-29" transform="translate(376.699921 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="closed_contour_fit-line2d_7">
+    <path d="M 158.594157 124.361436  L 158.620057 121.93126  L 158.429934 119.544425  L 158.020181 117.197489  L 157.38719 114.887009  L 156.540585 112.606741  L 155.011077 109.203962  L 152.378622 103.420041  L 150.062296 98.152463  L 148.570669 95.337457  L 146.850652 92.653843  L 144.928763 90.0952  L 142.836738 87.652489  L 140.597911 85.338528  L 138.216883 83.214899  L 136.211065 81.69885  L 134.116944 80.379423  L 131.938752 79.255317  L 129.682187 78.308508  L 126.759965 77.346652  L 123.128196 76.449385  L 113.876647 74.352754  L 109.595367 73.3494  L 107.139222 72.964927  L 104.665419 72.801989  L 102.175993 72.851681  L 99.04915 73.171584  L 95.914334 73.729388  L 92.799902 74.503917  L 89.758909 75.514108  L 87.415752 76.506465  L 85.175093 77.668236  L 82.502909 79.326722  L 79.440831 81.550314  L 75.509993 84.759656  L 65.077773 93.695674  L 63.5009 95.517451  L 62.140403 97.510481  L 60.96805 99.654062  L 59.713652 102.504526  L 58.633548 105.496961  L 57.720625 108.590546  L 57.012165 111.752676  L 56.545472 114.951238  L 56.314457 118.16493  L 56.260055 122.031203  L 56.437901 128.465298  L 56.898813 136.636461  L 57.237709 139.649892  L 57.705501 141.977556  L 58.220645 143.664209  L 58.902647 145.295469  L 60.043939 147.397662  L 61.397282 149.438991  L 63.698476 152.440099  L 66.639976 155.883038  L 69.367854 158.706649  L 71.789153 160.910559  L 74.841436 163.378772  L 79.051331 166.478305  L 83.841698 169.779145  L 87.575428 172.091775  L 90.251192 173.519985  L 92.423829 174.456748  L 94.648515 175.15336  L 96.364193 175.486787  L 98.721626 175.678034  L 101.14949 175.646405  L 104.898377 175.349931  L 111.977212 174.548971  L 115.85858 173.900449  L 119.69579 173.013222  L 124.108696 171.731191  L 129.063832 170.05569  L 132.644976 168.639476  L 135.465182 167.305312  L 137.576433 166.109691  L 139.538842 164.773456  L 141.336538 163.270483  L 142.953652 161.574645  L 144.387577 159.673391  L 146.000797 157.073149  L 151.943665 146.447388  L 153.658249 142.945893  L 154.892139 139.937169  L 156.161549 136.241711  L 157.232317 132.48474  L 157.948484 129.33862  L 158.437233 126.21316  L 158.594157 124.361436  L 158.594157 124.361436  " clip-path="url(#closed_contour_fit-p3a23682841)" fill="none" stroke="#17365d" stroke-width="1.75" stroke-linecap="square" />
+   </g>
+   <g id="closed_contour_fit-line2d_8">
+    <path d="M 157.820438 124.263404  L 157.724145 121.125721  L 157.435628 117.999848  L 156.955973 114.89755  L 156.286986 111.830502  L 155.431184 108.810249  L 154.391788 105.848158  L 153.172711 102.955378  L 151.778541 100.142797  L 150.214524 97.421  L 148.486549 94.800232  L 146.601118 92.290357  L 144.565327 89.900821  L 142.38684 87.640618  L 140.073855 85.518255  L 137.635078 83.54172  L 135.079687 81.718452  L 132.417302 80.055313  L 129.657942 78.558564  L 126.811993 77.233838  L 123.890167 76.08612  L 120.90346 75.119731  L 117.863114 74.338307  L 114.780573 73.744791  L 111.667437 73.341415  L 108.535425 73.129697  L 105.396324 73.110436  L 102.26195 73.283702  L 99.144098 73.648845  L 96.054506 74.20449  L 93.0048 74.948545  L 90.006459 75.87821  L 87.070768 76.989986  L 84.208777 78.279688  L 81.431257 79.742463  L 78.748663 81.372804  L 76.171091 83.164576  L 73.708243 85.111035  L 71.369387 87.204855  L 69.163327 89.438154  L 67.098367 91.802528  L 65.182278 94.289077  L 63.422271 96.888443  L 61.824972 99.590842  L 60.396392 102.386103  L 59.141908 105.263705  L 58.066241 108.212818  L 57.17344 111.222341  L 56.466866 114.280948  L 55.949177 117.377127  L 55.622323 120.499225  L 55.487533 123.635489  L 55.545314 126.774117  L 55.79545 129.903296  L 56.236999 133.011247  L 56.868299 136.086273  L 57.686973 139.116801  L 58.689941 142.091423  L 59.873428 144.998945  L 61.232978 147.828423  L 62.763476 150.569208  L 64.459161 153.210984  L 66.31365 155.743807  L 68.319964 158.158146  L 70.470551 160.444912  L 72.757317 162.595499  L 75.171656 164.601813  L 77.704479 166.456302  L 80.346255 168.151987  L 83.08704 169.682485  L 85.916518 171.042036  L 88.82404 172.225522  L 91.798663 173.22849  L 94.82919 174.047165  L 97.904216 174.678464  L 101.012167 175.120013  L 104.141346 175.370149  L 107.279974 175.42793  L 110.416239 175.29314  L 113.538336 174.966286  L 116.634515 174.448597  L 119.693122 173.742023  L 122.702645 172.849222  L 125.651758 171.773555  L 128.52936 170.519071  L 131.324621 169.090491  L 134.02702 167.493192  L 136.626386 165.733185  L 139.112935 163.817096  L 141.477309 161.752136  L 143.710608 159.546076  L 145.804428 157.207221  L 147.750887 154.744372  L 149.542659 152.1668  L 151.173 149.484206  L 152.635775 146.706686  L 153.925477 143.844695  L 155.037253 140.909004  L 155.966918 137.910664  L 156.710973 134.860958  L 157.266618 131.771365  L 157.631761 128.653513  L 157.805027 125.519139  L 157.820438 124.263404  L 157.820438 124.263404  " clip-path="url(#closed_contour_fit-p3a23682841)" fill="none" stroke-dasharray="5,2" stroke-dashoffset="0" stroke="#8e2a3f" />
+   </g>
+   <g id="closed_contour_fit-line2d_9">
+    <defs>
+     <path id="closed_contour_fit-md66412dba3" d="M 0 1.5  C 0.397805 1.5 0.77937 1.341951 1.06066 1.06066  C 1.341951 0.77937 1.5 0.397805 1.5 0  C 1.5 -0.397805 1.341951 -0.77937 1.06066 -1.06066  C 0.77937 -1.341951 0.397805 -1.5 0 -1.5  C -0.397805 -1.5 -0.77937 -1.341951 -1.06066 -1.06066  C -1.341951 -0.77937 -1.5 -0.397805 -1.5 0  C -1.5 0.397805 -1.341951 0.77937 -1.06066 1.06066  C -0.77937 1.341951 -0.397805 1.5 0 1.5  z " stroke-width="0.7" />
+    </defs>
+    <g clip-path="url(#closed_contour_fit-p3a23682841)">
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="159.35549" y="124.263404" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="161.678704" y="118.843753" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="158.803856" y="113.889767" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="153.060898" y="110.185437" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="149.994732" y="106.310281" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="150.74843" y="100.693403" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="150.991558" y="94.636698" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="147.440788" y="90.788959" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="142.066041" y="88.849422" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="138.364396" y="85.62181" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="136.121546" y="80.1592" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="132.422989" y="76.049385" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="126.458153" y="76.447263" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="120.42356" y="78.86485" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="115.842789" y="78.058486" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="111.659339" y="73.423639" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="106.652059" y="70.024922" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="101.453876" y="71.485365" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="96.873891" y="75.105232" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="92.094587" y="76.273849" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="86.396359" y="75.361818" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="81.30124" y="76.835357" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="78.600775" y="82.28169" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="76.877996" y="87.983603" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="72.773128" y="90.384473" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="66.095946" y="90.979863" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="60.894358" y="93.689085" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="59.964687" y="99.308484" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="60.688889" y="105.224836" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="58.858301" y="109.765326" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="55.087701" y="114.006616" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="53.987208" y="119.076369" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="57.018731" y="124.263404" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="59.834725" y="128.874509" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="58.433469" y="133.854678" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="55.130726" y="139.892229" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="55.447896" y="145.472863" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="60.495467" y="148.934617" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="65.901653" y="151.491955" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="68.333404" y="155.710711" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="69.703025" y="161.212438" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="73.442644" y="164.729194" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="79.266289" y="165.249105" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="84.181775" y="166.302349" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="87.295571" y="170.9941" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="90.716767" y="176.795022" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="95.877878" y="178.428872" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="101.628582" y="175.267618" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="106.652059" y="172.361681" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="111.484632" y="173.329344" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="116.838802" y="175.475618" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="121.80138" y="174.204021" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="125.558941" y="169.908654" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="129.542454" y="167.08832" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="135.456031" y="167.371595" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="141.799748" y="167.090988" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="145.136144" y="162.747489" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="145.20333" y="155.901615" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="145.984262" y="150.544342" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="150.21765" y="147.549698" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="155.235726" y="144.387418" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="156.788473" y="139.472119" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="155.458088" y="133.971527" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="155.831187" y="129.107125" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+    </g>
+   </g>
+   <g id="closed_contour_fit-line2d_10">
+    <defs>
+     <path id="closed_contour_fit-mec008b45d6" d="M -0 3.535534  L 3.535534 0  L 0 -3.535534  L -3.535534 -0  z " stroke-width="0.9" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#closed_contour_fit-p3a23682841)">
+     <use xlink:href="#closed_contour_fit-mec008b45d6" x="158.594157" y="124.361436" fill="#ffffff" stroke="#17365d" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="closed_contour_fit-patch_3">
+    <path d="M 35.016328 195.899135  L 35.016328 52.627673  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="closed_contour_fit-patch_4">
+    <path d="M 35.016328 195.899135  L 178.28779 195.899135  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="closed_contour_fit-patch_5">
+    <path d="M 164.933401 124.704396  Q 168.939158 124.921112 171.828514 125.077429  " fill="none" stroke="#007f86" stroke-linecap="round" />
+    <path d="M 167.748094 122.753603  L 171.828514 125.077429  L 167.521201 126.94747  z " fill="#007f86" stroke="#007f86" stroke-linecap="round" />
+   </g>
+   <g id="closed_contour_fit-patch_6">
+    <path d="M 148.015722 83.918367  Q 151.016268 81.255704 153.180565 79.335122  " fill="none" stroke="#007f86" stroke-linecap="round" />
+    <path d="M 148.645262 80.552098  L 153.180565 79.335122  L 151.432964 83.69355  z " fill="#007f86" stroke="#007f86" stroke-linecap="round" />
+   </g>
+   <g id="closed_contour_fit-patch_7">
+    <path d="M 107.851528 66.6565  Q 108.301632 62.670215 108.626293 59.794905  " fill="none" stroke="#007f86" stroke-linecap="round" />
+    <path d="M 106.068312 63.732764  L 108.626293 59.794905  L 110.241791 64.204006  z " fill="#007f86" stroke="#007f86" stroke-linecap="round" />
+   </g>
+   <g id="closed_contour_fit-patch_8">
+    <path d="M 67.120792 83.5285  Q 64.574 80.428999 62.736996 78.193326  " fill="none" stroke="#007f86" stroke-linecap="round" />
+    <path d="M 63.780859 82.771574  L 62.736996 78.193326  L 67.025912 80.105185  z " fill="#007f86" stroke="#007f86" stroke-linecap="round" />
+   </g>
+   <g id="closed_contour_fit-patch_9">
+    <path d="M 49.943658 124.105269  Q 45.93302 124.193788 43.040143 124.257637  " fill="none" stroke="#007f86" stroke-linecap="round" />
+    <path d="M 47.285458 126.26445  L 43.040143 124.257637  L 47.192782 122.065472  z " fill="#007f86" stroke="#007f86" stroke-linecap="round" />
+   </g>
+   <g id="closed_contour_fit-patch_10">
+    <path d="M 66.019179 164.275919  Q 63.301202 167.226454 61.340723 169.354678  " fill="none" stroke="#007f86" stroke-linecap="round" />
+    <path d="M 65.730882 167.688392  L 61.340723 169.354678  L 62.64179 164.842779  z " fill="#007f86" stroke="#007f86" stroke-linecap="round" />
+   </g>
+   <g id="closed_contour_fit-patch_11">
+    <path d="M 106.164029 181.60406  Q 106.562525 185.595834 106.84996 188.475103  " fill="none" stroke="#007f86" stroke-linecap="round" />
+    <path d="M 108.522364 184.087272  L 106.84996 188.475103  L 104.343137 184.504481  z " fill="#007f86" stroke="#007f86" stroke-linecap="round" />
+   </g>
+   <g id="closed_contour_fit-patch_12">
+    <path d="M 147.80317 165.671693  Q 150.867573 168.260611 153.077929 170.127999  " fill="none" stroke="#007f86" stroke-linecap="round" />
+    <path d="M 151.224869 165.813353  L 153.077929 170.127999  L 148.514376 169.021659  z " fill="#007f86" stroke="#007f86" stroke-linecap="round" />
+   </g>
+   <g id="closed_contour_fit-patch_13">
+    <path d="M 135.578071 124.37546  Q 144.550355 124.369152 153.522638 124.362843  " fill="none" stroke="#5c6670" stroke-width="0.8" stroke-linecap="round" />
+   </g>
+   <g id="closed_contour_fit-text_9">
+    <g transform="translate(108.698794 126.821823) scale(0.105 -0.105)" fill="#1c1c1c">
+     <defs>
+      <path id="closed_contour_fit-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+      <path id="closed_contour_fit-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#closed_contour_fit-LinLibertineO-53" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(48.499985 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-61" transform="translate(93.199982 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6d" transform="translate(138.899979 0)" />
+    </g>
+   </g>
+   <g id="closed_contour_fit-text_10">
+    <g transform="translate(35.016328 46.627673) scale(0.11 -0.11)" fill="#1c1c1c">
+     <defs>
+      <path id="closed_contour_fit-LinLibertineO-43" d="M 2285 -64  C 2906 -64 3475 230 3910 800  C 3878 858 3834 896 3763 896  C 3309 397 2874 198 2278 198  C 1414 198 819 1171 819 2106  C 819 2656 960 3117 1197 3405  C 1517 3795 1888 3974 2221 3974  C 3104 3974 3456 3450 3622 2899  C 3699 2874 3757 2893 3834 2931  C 3802 3264 3757 3571 3693 3923  C 3366 3955 3078 4211 2291 4211  C 1747 4211 1293 4013 915 3667  C 486 3277 237 2650 237 1984  C 237 870 909 -64 2285 -64  z " transform="scale(0.015625)" />
+      <path id="closed_contour_fit-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+      <path id="closed_contour_fit-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+      <path id="closed_contour_fit-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+      <path id="closed_contour_fit-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+      <path id="closed_contour_fit-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#closed_contour_fit-LinLibertineO-43" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6c" transform="translate(64.599991 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6f" transform="translate(90.999985 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-73" transform="translate(141.399979 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(180.399963 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-20" transform="translate(225.09996 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-74" transform="translate(250.099945 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-68" transform="translate(281.699936 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(335.499924 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-20" transform="translate(380.199921 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6e" transform="translate(405.199905 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6f" transform="translate(459.399902 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-69" transform="translate(509.799896 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-73" transform="translate(536.899887 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-79" transform="translate(575.899872 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-20" transform="translate(627.399857 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-74" transform="translate(652.399841 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-72" transform="translate(683.999832 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-61" transform="translate(721.199829 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-63" transform="translate(766.899826 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(809.699814 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="closed_contour_fit-axes_2">
+   <g id="closed_contour_fit-patch_14">
+    <path d="M 244.022622 195.899135  L 434.460132 195.899135  L 434.460132 52.627673  L 244.022622 52.627673  L 244.022622 195.899135  z " fill="none" />
+   </g>
+   <g id="closed_contour_fit-matplotlib.axis_3">
+    <g id="closed_contour_fit-xtick_4">
+     <g id="closed_contour_fit-line2d_11">
+      <g>
+       <use xlink:href="#closed_contour_fit-meb2df33a9f" x="252.678873" y="195.899135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_11">
+      <g transform="translate(248.261373 209.029838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="closed_contour_fit-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#closed_contour_fit-LinLibertineO-31" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-36" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-xtick_5">
+     <g id="closed_contour_fit-line2d_12">
+      <g>
+       <use xlink:href="#closed_contour_fit-meb2df33a9f" x="310.387209" y="195.899135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_12">
+      <g transform="translate(305.969709 209.029838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="closed_contour_fit-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+        <path id="closed_contour_fit-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#closed_contour_fit-LinLibertineO-33" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-32" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-xtick_6">
+     <g id="closed_contour_fit-line2d_13">
+      <g>
+       <use xlink:href="#closed_contour_fit-meb2df33a9f" x="368.095546" y="195.899135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_13">
+      <g transform="translate(363.678046 209.029838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="closed_contour_fit-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#closed_contour_fit-LinLibertineO-36" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-34" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-xtick_7">
+     <g id="closed_contour_fit-line2d_14">
+      <g>
+       <use xlink:href="#closed_contour_fit-meb2df33a9f" x="425.803882" y="195.899135" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_14">
+      <g transform="translate(419.177632 209.029838) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="closed_contour_fit-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#closed_contour_fit-LinLibertineO-31" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-32" transform="translate(46.499985 0)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-38" transform="translate(92.999969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-text_15">
+     <g transform="translate(308.329541 222.582104) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="closed_contour_fit-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="closed_contour_fit-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+       <path id="closed_contour_fit-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#closed_contour_fit-LinLibertineO-50" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(54.099991 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-72" transform="translate(98.799988 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-69" transform="translate(135.999985 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-6f" transform="translate(163.099976 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-64" transform="translate(213.499969 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-69" transform="translate(264.09996 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-63" transform="translate(291.199951 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-20" transform="translate(333.999939 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-73" transform="translate(358.999924 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-70" transform="translate(397.999908 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-61" transform="translate(449.899902 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-6e" transform="translate(495.599899 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-73" transform="translate(549.799896 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="closed_contour_fit-matplotlib.axis_4">
+    <g id="closed_contour_fit-ytick_4">
+     <g id="closed_contour_fit-line2d_15">
+      <g>
+       <use xlink:href="#closed_contour_fit-ma694e573a7" x="244.022622" y="189.812288" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_16">
+      <g transform="translate(221.657622 193.12764) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#closed_contour_fit-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-38" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-ytick_5">
+     <g id="closed_contour_fit-line2d_16">
+      <g>
+       <use xlink:href="#closed_contour_fit-ma694e573a7" x="244.022622" y="162.375365" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_17">
+      <g transform="translate(221.657622 165.690717) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="closed_contour_fit-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#closed_contour_fit-LinLibertineO-31" transform="translate(0 0.85)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-30" transform="translate(46.499985 0.85)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-2212" transform="translate(93.75411 31.015625) scale(0.7)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-37" transform="translate(132.254099 31.015625) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-ytick_6">
+     <g id="closed_contour_fit-line2d_17">
+      <g>
+       <use xlink:href="#closed_contour_fit-ma694e573a7" x="244.022622" y="134.938442" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_18">
+      <g transform="translate(221.657622 138.253794) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#closed_contour_fit-LinLibertineO-31" transform="translate(0 0.06875)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-30" transform="translate(46.499985 0.06875)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-2212" transform="translate(93.75411 30.234375) scale(0.7)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-36" transform="translate(132.254099 30.234375) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-ytick_7">
+     <g id="closed_contour_fit-line2d_18">
+      <g>
+       <use xlink:href="#closed_contour_fit-ma694e573a7" x="244.022622" y="107.501519" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_19">
+      <g transform="translate(221.657622 110.816871) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="closed_contour_fit-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#closed_contour_fit-LinLibertineO-31" transform="translate(0 0.06875)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-30" transform="translate(46.499985 0.06875)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-2212" transform="translate(93.75411 30.234375) scale(0.7)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-35" transform="translate(132.254099 30.234375) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-ytick_8">
+     <g id="closed_contour_fit-line2d_19">
+      <g>
+       <use xlink:href="#closed_contour_fit-ma694e573a7" x="244.022622" y="80.064596" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_20">
+      <g transform="translate(221.657622 83.379948) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#closed_contour_fit-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-34" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-ytick_9">
+     <g id="closed_contour_fit-line2d_20">
+      <g>
+       <use xlink:href="#closed_contour_fit-ma694e573a7" x="244.022622" y="52.627673" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="closed_contour_fit-text_21">
+      <g transform="translate(221.657622 55.943025) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#closed_contour_fit-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#closed_contour_fit-LinLibertineO-33" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="closed_contour_fit-text_22">
+     <g transform="translate(215.199966 155.538638) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="closed_contour_fit-LinLibertineO-41" d="M 1683 1811  C 1542 1811 1498 1830 1517 1894  L 2176 3552  L 2214 3552  L 2816 1811  L 1683 1811  z M 992 506  L 1344 1434  C 1376 1517 1414 1542 1568 1542  L 2918 1542  L 3290 461  C 3360 237 3117 218 2816 198  C 2778 160 2778 26 2816 -13  C 3053 -6 3405 0 3654 0  C 3917 0 4160 -6 4384 -13  C 4422 26 4422 160 4384 198  C 4134 218 3917 237 3808 550  L 2490 4211  C 2394 4154 2221 4083 2138 4083  L 685 653  C 518 256 320 218 45 198  C 6 160 6 26 45 -13  C 211 -6 416 0 614 0  C 877 0 1197 -6 1434 -13  C 1472 26 1472 160 1434 198  C 1190 211 890 237 992 506  z " transform="scale(0.015625)" />
+       <path id="closed_contour_fit-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+       <path id="closed_contour_fit-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#closed_contour_fit-LinLibertineO-41" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-62" transform="translate(69.499985 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-73" transform="translate(118.799973 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-6f" transform="translate(157.799957 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-6c" transform="translate(208.199951 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-75" transform="translate(234.599945 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-74" transform="translate(287.699936 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(319.299927 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-20" transform="translate(363.999924 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(388.999908 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-72" transform="translate(433.699905 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-72" transform="translate(470.899902 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-6f" transform="translate(508.099899 0)" />
+      <use xlink:href="#closed_contour_fit-LinLibertineO-72" transform="translate(558.499893 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="closed_contour_fit-line2d_21">
+    <path d="M 252.678873 85.317551  L 310.387209 118.696677  L 368.095546 151.819986  L 425.803882 184.878856  " clip-path="url(#closed_contour_fit-p1ae70f1b43)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+    <defs>
+     <path id="closed_contour_fit-m47bac06053" d="M 0 2.4  C 0.636487 2.4 1.246992 2.147121 1.697056 1.697056  C 2.147121 1.246992 2.4 0.636487 2.4 0  C 2.4 -0.636487 2.147121 -1.246992 1.697056 -1.697056  C 1.246992 -2.147121 0.636487 -2.4 0 -2.4  C -0.636487 -2.4 -1.246992 -2.147121 -1.697056 -1.697056  C -2.147121 -1.246992 -2.4 -0.636487 -2.4 0  C -2.4 0.636487 -2.147121 1.246992 -1.697056 1.697056  C -1.246992 2.147121 -0.636487 2.4 0 2.4  z " stroke-width="0.9" />
+    </defs>
+    <g clip-path="url(#closed_contour_fit-p1ae70f1b43)">
+     <use xlink:href="#closed_contour_fit-m47bac06053" x="252.678873" y="85.317551" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#closed_contour_fit-m47bac06053" x="310.387209" y="118.696677" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#closed_contour_fit-m47bac06053" x="368.095546" y="151.819986" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#closed_contour_fit-m47bac06053" x="425.803882" y="184.878856" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="closed_contour_fit-line2d_22">
+    <path d="M 252.678873 60.959836  L 310.387209 85.955278  L 368.095546 110.785384  L 425.803882 135.690609  " clip-path="url(#closed_contour_fit-p1ae70f1b43)" fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+    <defs>
+     <path id="closed_contour_fit-m2e53e92ea3" d="M -2.4 2.4  L 2.4 2.4  L 2.4 -2.4  L -2.4 -2.4  z " stroke-width="0.9" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#closed_contour_fit-p1ae70f1b43)">
+     <use xlink:href="#closed_contour_fit-m2e53e92ea3" x="252.678873" y="60.959836" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#closed_contour_fit-m2e53e92ea3" x="310.387209" y="85.955278" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#closed_contour_fit-m2e53e92ea3" x="368.095546" y="110.785384" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#closed_contour_fit-m2e53e92ea3" x="425.803882" y="135.690609" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="closed_contour_fit-line2d_23">
+    <path d="M 252.678873 70.929305  L 310.387209 104.292809  L 368.095546 137.412065  L 425.803882 170.469914  " clip-path="url(#closed_contour_fit-p1ae70f1b43)" fill="none" stroke-dasharray="2.08,2.08" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.3" />
+    <defs>
+     <path id="closed_contour_fit-md03bf16916" d="M -0 3.394113  L 3.394113 0  L 0 -3.394113  L -3.394113 -0  z " stroke-width="0.9" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#closed_contour_fit-p1ae70f1b43)">
+     <use xlink:href="#closed_contour_fit-md03bf16916" x="252.678873" y="70.929305" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#closed_contour_fit-md03bf16916" x="310.387209" y="104.292809" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#closed_contour_fit-md03bf16916" x="368.095546" y="137.412065" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
+     <use xlink:href="#closed_contour_fit-md03bf16916" x="425.803882" y="170.469914" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="closed_contour_fit-patch_15">
+    <path d="M 244.022622 195.899135  L 244.022622 52.627673  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="closed_contour_fit-patch_16">
+    <path d="M 244.022622 195.899135  L 434.460132 195.899135  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="closed_contour_fit-text_23">
+    <g transform="translate(244.022622 46.627673) scale(0.11 -0.11)" fill="#1c1c1c">
+     <defs>
+      <path id="closed_contour_fit-LinLibertineO-52" d="M 1741 3955  C 2131 3955 2592 3814 2592 3059  C 2592 2259 2138 2080 1517 2080  L 1210 2080  L 1210 3546  C 1210 3731 1286 3955 1741 3955  z M 1210 781  L 1210 1862  C 1747 1862 1862 1766 1958 1619  L 2643 506  C 2822 205 3104 -64 3488 -64  C 3584 -64 3693 -51 3757 -19  C 3776 19 3776 83 3750 134  C 3462 134 3302 346 3136 627  L 2330 1971  C 2605 2061 3181 2394 3181 3066  C 3181 3386 3072 3648 2842 3866  C 2534 4154 2138 4173 1734 4173  C 1434 4173 1165 4128 934 4128  C 710 4128 410 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 691 0 941 0  C 1178 0 1485 -6 1766 -13  C 1805 26 1805 160 1766 198  C 1318 218 1210 250 1210 781  z " transform="scale(0.015625)" />
+      <path id="closed_contour_fit-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#closed_contour_fit-LinLibertineO-52" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(58.699997 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-66" transform="translate(103.399994 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-69" transform="translate(134.399979 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6e" transform="translate(161.499969 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(215.699966 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-20" transform="translate(260.399963 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-74" transform="translate(285.399948 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-68" transform="translate(316.999939 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(370.799927 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-20" transform="translate(415.499924 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-63" transform="translate(440.499908 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6c" transform="translate(483.299896 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(509.69989 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-61" transform="translate(554.399887 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6e" transform="translate(600.099884 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-20" transform="translate(654.299881 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-63" transform="translate(679.299866 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-69" transform="translate(722.099854 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-72" transform="translate(749.199844 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-63" transform="translate(786.399841 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6c" transform="translate(829.199829 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(855.599823 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="closed_contour_fit-legend_1">
+   <g id="closed_contour_fit-line2d_24">
+    <path d="M 97.082801 10.925  L 108.482801 10.925  L 119.882801 10.925  " fill="none" stroke="#17365d" stroke-width="1.75" stroke-linecap="square" />
+   </g>
+   <g id="closed_contour_fit-text_24">
+    <g transform="translate(125.582801 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+     <use xlink:href="#closed_contour_fit-LinLibertineO-53" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6d" transform="translate(48.499985 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6f" transform="translate(127.499969 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6f" transform="translate(177.899963 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-74" transform="translate(228.299957 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-68" transform="translate(259.899948 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(313.699936 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-64" transform="translate(358.399933 0)" />
+    </g>
+   </g>
+   <g id="closed_contour_fit-line2d_25">
+    <path d="M 97.082801 23.123594  L 108.482801 23.123594  L 119.882801 23.123594  " fill="none" stroke-dasharray="5,2" stroke-dashoffset="0" stroke="#8e2a3f" />
+   </g>
+   <g id="closed_contour_fit-text_25">
+    <g transform="translate(125.582801 26.448594) scale(0.095 -0.095)" fill="#1c1c1c">
+     <use xlink:href="#closed_contour_fit-LinLibertineO-43" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-69" transform="translate(64.599991 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-72" transform="translate(91.699982 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-63" transform="translate(128.899979 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6c" transform="translate(171.699966 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(198.09996 0)" />
+    </g>
+   </g>
+   <g id="closed_contour_fit-line2d_26">
+    <g>
+     <use xlink:href="#closed_contour_fit-md66412dba3" x="188.187801" y="10.925" fill="#ffffff" stroke="#5c6670" stroke-width="0.7" />
+    </g>
+   </g>
+   <g id="closed_contour_fit-text_26">
+    <g transform="translate(205.287801 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+     <use xlink:href="#closed_contour_fit-LinLibertineO-53" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-61" transform="translate(48.499985 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6d" transform="translate(94.199982 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-70" transform="translate(173.199966 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6c" transform="translate(225.09996 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(251.499954 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-73" transform="translate(296.199951 0)" />
+    </g>
+   </g>
+   <g id="closed_contour_fit-line2d_27">
+    <path d="M 176.787801 23.123594  L 188.187801 23.123594  L 199.587801 23.123594  " fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+    <g>
+     <use xlink:href="#closed_contour_fit-m47bac06053" x="188.187801" y="23.123594" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="closed_contour_fit-text_27">
+    <g transform="translate(205.287801 26.448594) scale(0.095 -0.095)" fill="#1c1c1c">
+     <use xlink:href="#closed_contour_fit-LinLibertineO-50" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6f" transform="translate(54.099991 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-73" transform="translate(104.499985 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-69" transform="translate(143.499969 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-74" transform="translate(170.59996 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-69" transform="translate(202.199951 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6f" transform="translate(229.299942 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6e" transform="translate(279.699936 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-20" transform="translate(333.899933 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-28" transform="translate(358.899918 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6d" transform="translate(388.699905 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-29" transform="translate(467.69989 0)" />
+    </g>
+   </g>
+   <g id="closed_contour_fit-line2d_28">
+    <path d="M 264.898816 10.925  L 276.298816 10.925  L 287.698816 10.925  " fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+    <g>
+     <use xlink:href="#closed_contour_fit-m2e53e92ea3" x="276.298816" y="10.925" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="closed_contour_fit-text_28">
+    <g transform="translate(293.398816 14.25) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="closed_contour_fit-LinLibertineO-55" d="M 1101 3347  C 1101 3878 1197 3910 1690 3930  C 1728 3968 1728 4102 1690 4141  C 1389 4134 1075 4128 826 4128  C 576 4128 314 4134 64 4141  C 26 4102 26 3968 64 3930  C 448 3910 557 3878 557 3347  L 557 1491  C 557 186 1395 -64 2054 -64  C 3366 -64 3680 749 3680 1888  L 3680 3347  C 3680 3859 3789 3885 4173 3930  C 4211 3968 4211 4102 4173 4141  C 3930 4134 3667 4128 3520 4128  C 3379 4128 3072 4134 2778 4141  C 2739 4102 2739 3968 2778 3930  C 3258 3885 3366 3866 3366 3347  L 3366 1773  C 3366 1056 3270 198 2189 198  C 1882 198 1619 314 1427 499  C 1114 800 1101 1286 1101 1702  L 1101 3347  z " transform="scale(0.015625)" />
+      <path id="closed_contour_fit-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#closed_contour_fit-LinLibertineO-55" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6e" transform="translate(66.099991 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-69" transform="translate(120.299988 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-74" transform="translate(147.399979 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-20" transform="translate(178.999969 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-74" transform="translate(203.999954 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-61" transform="translate(235.599945 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6e" transform="translate(281.299942 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-67" transform="translate(335.499939 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(385.499924 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6e" transform="translate(430.199921 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-74" transform="translate(484.399918 0)" />
+    </g>
+   </g>
+   <g id="closed_contour_fit-line2d_29">
+    <path d="M 264.898816 23.160703  L 276.298816 23.160703  L 287.698816 23.160703  " fill="none" stroke-dasharray="2.08,2.08" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.3" />
+    <g>
+     <use xlink:href="#closed_contour_fit-md03bf16916" x="276.298816" y="23.160703" fill="#ffffff" stroke="#007f86" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="closed_contour_fit-text_29">
+    <g transform="translate(293.398816 26.485703) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="closed_contour_fit-LinLibertineO-b2" d="M 467 3757  C 531 3757 621 3776 640 3891  C 646 3936 627 4019 653 4077  C 685 4154 762 4211 960 4211  C 1075 4211 1280 4166 1280 3866  C 1280 3520 1126 3373 838 3142  C 531 2906 288 2637 288 2330  L 1606 2330  C 1658 2496 1696 2701 1728 2931  C 1690 2950 1638 2963 1574 2963  C 1504 2784 1414 2534 1216 2534  L 685 2534  C 742 2746 838 2918 1107 3110  C 1466 3366 1677 3578 1677 3872  C 1677 4282 1306 4403 986 4403  C 480 4403 301 4077 301 3910  C 301 3827 390 3757 467 3757  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#closed_contour_fit-LinLibertineO-41" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-72" transform="translate(69.499985 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-65" transform="translate(106.699982 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-61" transform="translate(151.399979 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-20" transform="translate(197.099976 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-28" transform="translate(222.09996 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-6d" transform="translate(251.899948 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-b2" transform="translate(330.899933 0)" />
+     <use xlink:href="#closed_contour_fit-LinLibertineO-29" transform="translate(361.59993 0)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="closed_contour_fit-p3a23682841">
+   <rect x="35.016328" y="52.627673" width="143.271462" height="143.271462" />
+  </clipPath>
+  <clipPath id="closed_contour_fit-p1ae70f1b43">
+   <rect x="244.022622" y="52.627673" width="190.43751" height="143.271462" />
+  </clipPath>
+ </defs>
+</svg>

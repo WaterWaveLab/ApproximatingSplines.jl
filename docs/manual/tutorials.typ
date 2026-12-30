@@ -1,7 +1,7 @@
 // Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
 #import "/WaterWaveDocs/manual.typ": *
 #pagebreak(weak:true)
-= Three worked tutorials <tutorials>
+= Four worked tutorials <tutorials>
 
 Each tutorial below centres on one concrete physical and numerical decision. Start Julia as in @quickstart and run the five parts of any tutorial in order within a single session. Only `ApproximatingSplines` and Julia’s standard `Random` module are required.
 
@@ -130,3 +130,72 @@ Roughness smoothing preserves the tilted plane to within $10^(-14)$ m even at `l
 While the `Float64` factor reports one-norm condition estimate $28.4$, computed by Algorithm 15.3 of @Higham2002, Section 15.3, its second-derivative error at $x = 5 times 10^(-7)$ m reaches $5.68 times 10^(-3)$ m⁻¹ ($log_10$ error $-2.2$). Passing `BigFloat` inputs to the same #name("fit_spline") call returns `Spline{BigFloat}` and reduces the curvature error past $10^(-63)$ m⁻¹ ($log_10$ error $-63.8$) without extra packages.
 
 *Checklist for coastal bathymetry.* Project geographic coordinates to local Cartesian metres before calling #name("gradient"), #name("laplacian") or #name("slope_squared") so horizontal axes share one length unit. Never equate volume conservation on a coarse mesh with resolved slopes, use `penalty = :roughness` (order two) whenever smoothing unequal cells, distinguish measured totals (`preserve = true`, `covariance = :sampling`) from prescribed totals (`preserve = false` with #name("Area")), and verify high-order nearshore derivatives in `BigFloat` whenever span ratios span many decades.
+
+#pagebreak(weak:true)
+== Trace an overturning crest and a closed contour <tutorial-overturning-curve>
+
+A vertical line cuts a plunging crest twice. Keep the points in tracing order to recover both heights. The same #name("fit_curve") call can follow a closed shoreline. Both traces here are synthetic and both coordinates are in metres.
+
+*Predict the fold.* Trace $x=1-u^2$ and $z=1-(u+0.4)^2$ for $-1.4 lt.eq.slant u lt.eq.slant 0.6$. The highest point occurs at $u=-0.4$. At $u=0$ the derivative is $(0,-0.8)$, so the tangent points straight down. The end returns from $x=1$ to $x=0.64$, leaving a $0.36$ m overhang.
+
+#animation("overturning_crest", placement:none, width:90%, caption:[The dashed graph loses the lower branch. The circle marks the vertical tangent and the band spans the overhang. The signed curvature follows the rightmost point, initially the endpoint. The online animation ends at the synthetic fold.]) <fig-overturning_crest>
+
+The frames vary a shape parameter $b$ from zero to one. They show $x_b=(1-b)(u+0.4)+b x$ and $z_b=(0.45+0.55b)z$. At the end of the trace $dif x_b/dif u=1-2.2b$, so the fold first enters at $b=5/11$. The sequence has no physical time scale.
+
+*Check the measuring tools.* A counterclockwise circle of radius one metre has perimeter $2π$ m, area $π$ m² and signed curvature $+1$ m⁻¹. The dimensionless parameter $t$ of a #name("SplineCurve") runs from zero to one. The field `.y` holds the northing here and the elevation on the crest. For $d=c'(t)$, $a=c''(t)$ and speed $v=norm(d)>0$, the unit tangent is $T=d/v$. Differentiating with respect to arc length $s$ gives
+$ κ=det(T,(dif T)/(dif s)) = (d_x a_y-d_y a_x)/v^3, $
+since $dif s=v dif t$ and the term parallel to $d$ drops out of the determinant. See @Farouki2008, Section 14.5.2, p. 338.
+
+#pagebreak(weak:true)
+#example("tut_overturning_curve-1")
+
+Integrate $v$ for length. Green’s theorem in @Oprea2000, p. 69, with $P=x$ and $Q=0$ gives the signed area $integral.cont x dif y$. The three-point Gauss–Legendre rule of @Dahlquist2008, pp. 569 and 572, integrates $x(t)y'(t)$ exactly up to rounding on each cubic span because the product has degree at most five. The speed involves a square root, so we check the subdivision separately.
+
+An open trace has length but encloses no area by itself. For the crest put $w=u+0.2$. Completing the square gives $dif s/dif u=2 sqrt(2) sqrt(w^2+0.04)$. Direct differentiation verifies the primitive
+$ F(w) = sqrt(2) (w sqrt(w^2+0.04) + 0.04 op("asinh")(5w)). $
+The exact arc length is $F(0.8)-F(-1.2) approx 3.25696156$ m.
+
+#pagebreak(weak:true)
+*Ask for both heights.* At $x=0.84$ m the two values $u=±0.4$ give heights of $1.00$ and $0.36$ m. Any single number misses at least one by half the separation or more. The eight-span graph accepts the points and gives $0.6525$ m. No choice of span count lets a graph return two heights.
+
+#example("tut_overturning_curve-2")
+
+The 64-span trace recovers the arc length within $2 times 10^(-7)$ m. The calls #name("spline_roots") and #name("turning_points") locate both crossings and the horizontal maximum (@levels). Although $dif x/dif s=0$ there, #name("derivative") gives a nonzero vector. The fitted curvature is within $0.005$ m⁻¹ of $-1.6/0.8^3=-3.125$ m⁻¹.
+
+*Choose the spacing near the lip.* Take 29 unevenly spaced samples from the same crest. Use eight uniform cubic spans for both fits. Chord length accumulates successive distances as in @Farouki2008, Section 14.5.1, formula (14.20). Eugene Lee’s centripetal rule takes their square roots as in @DeBoor2001, Chapter XVI, p. 278, formula (21). This gives the short steps more of the parameter interval (@curves).
+
+Equal values of $t$ need not describe the same place. Compare each fitted point with the exact arc on the line of constant $x-z$. Subtracting the defining quadratics gives $u=(x-z-0.16)/0.8$. Both coordinate errors on that line are equal, so the distance is $sqrt(2)$ times the absolute horizontal error. The exact signed curvature follows from $d=(-2u,-2u-0.8)$ and $a=(-2,-2)$ with derivatives now taken in $u$.
+
+#pagebreak(weak:true)
+#example("tut_overturning_curve-3")
+
+#drawing("overturning_fold", placement:none, width:100%, caption:[The circles at $0.84$ m mark the two heights and the square marks the graph estimate. At the fold the arrows give the downward tangent $T$ and rightward normal $N$. The close view shows the dashed chord fit bulging above the tip samples.]) <fig-overturning_fold>
+
+Probe each fit at 2,001 equally spaced values of $t$. For $-0.55<u<0.35$ the largest sampled gap drops from $35.3$ to $7.68$ mm and the largest curvature error from $4.21$ to $0.569$ m⁻¹. On another photograph, compare both rules against points left out of the fit.
+
+#pagebreak(weak:true)
+*Smooth a noisy contour without losing its area.* Return to the unit circle. Add two artificial radial ripples of six and three centimetres at 13 and seven cycles per turn. Give #name("fit_curve") the 64 distinct points once with `closed=true`. Both coordinates use a periodic cubic basis with 32 spans. Check $C^2$ closure at the seam by comparing position and the first two derivatives at zero and one.
+
+#example("tut_overturning_curve-4")
+
+The derivative penalty of @Wood2017, Section 5.3.4, p. 207, adds
+$ λ integral_0^1 (x''(t)^2 + y''(t)^2) dif t $
+to the sum of squared position errors. With unit weights and dimensionless $t$, the strength $λ$ is dimensionless. A larger value can reduce the area even when both ends match perfectly.
+
+At $λ=2 times 10^(-5)$ the root mean square radial error over 1,024 sites falls from $0.0447$ to $0.0115$ m. The area and perimeter errors stay below $0.2$ and $0.4$ per cent respectively. Doubling the subdivisions per span from four to eight changes the perimeter by less than $10^(-8)$ m. At $λ=0.001$ the fit loses more than four per cent of the area.
+
+#pagebreak(weak:true)
+*Decide between more points and more digits.* Double the point and span counts together on the clean circle. Equal chords give the exact comparison angle $2π t$. Check position and unit tangent at 2,049 sites and repeat the 64-span fit in `BigFloat`.
+
+#example("tut_overturning_curve-5")
+
+The last doubling reduces the maximum position error from $2.43 times 10^(-7)$ to $1.51 times 10^(-8)$ m. The unit tangent error falls from $7.59 times 10^(-6)$ to $9.39 times 10^(-7)$. These maxima concern the test sites. They give no bound between samples or for the noisy contour.
+
+#pagebreak(weak:true)
+#drawing("closed_contour_fit", placement:none, width:100%, caption:[The diamond marks the seam of the noisy contour and the arrows point outward. On the separate clean circle, doubling the span count cuts position and area errors about sixteenfold and unit tangent error about eightfold.]) <fig-closed_contour_fit>
+
+The curvature error at the seam remains about $0.0008$ m⁻¹ at 64 spans in both precisions. The two computed curvatures agree to within $10^(-11)$ m⁻¹. Refine the trace to resolve the bend. More digits alone cannot supply the missing geometric detail.
+
+*Checklist for photographs and boundary meshes.* Calibrate both axes in metres and convert image rows to upward elevation. Follow the surface in order. Remove consecutive duplicates or #name("fit_curve") raises `ArgumentError`. Leave the ends free unless the trace actually closes.
+
+Before passing a contour to a boundary integral solver, check for self-intersections and vanishing speed. For a simple counterclockwise boundary the outward unit normal is $(T_y,-T_x)$. Reversing the trace reverses the signed area and the choice of normal. Recheck length, area and curvature under refinement.

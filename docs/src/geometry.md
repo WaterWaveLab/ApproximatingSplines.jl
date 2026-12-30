@@ -47,7 +47,7 @@ Compare the [changes in mean depth](@data:shore) with the [residual sums, slopes
 
 The files give [points along the folded profile](@data:curve) and [the full grid of fitted depths](@data:bed).
 
-Use a common length unit on both axes. The parameter runs from zero to one and need not be proportional to physical time; chord-length parameterization follows [Farouki2008](@cite), Section 14.5.1, Eq. (14.20), and centripetal parameterization follows [DeBoor2001](@cite), Chapter XVI, p. 278, Eq. (21). See [curves](@manual) for closed contours.
+Use a common length unit on both axes. The parameter runs from zero to one and need not be proportional to physical time; chord-length parameterization follows [Farouki2008](@cite), Section 14.5.1, Eq. (14.20), and centripetal parameterization follows [DeBoor2001](@cite), Chapter XVI, p. 278, Eq. (21). See [curves](@manual) for closed contours. The [overturning crest tutorial](tutorial-overturning-curve.md) shows how to recover both heights at a fold and check the area inside a noisy contour.
 
 ```@docs
 fit_curve

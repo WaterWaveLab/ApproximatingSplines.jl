@@ -5,7 +5,7 @@ include(joinpath(@__DIR__,"..","test","fixtures","observations.jl"))
 using .HydraulicData
 # Reuse the exact observations and fits of the reader's examples.
 for demo in ("gauge","smooth","rating","curve","surface","cells","unequal","shore","raster",
-             "tut_gauge","tut_rating","tut_bathymetry")
+             "tut_gauge","tut_rating","tut_bathymetry","tut_overturning_curve")
     include(joinpath(@__DIR__,"examples",demo*".jl"))
 end
 
@@ -92,7 +92,10 @@ errors = refinement.([8,16,32,64,128])
 record("convergence","spans,value_m,first_derivative_m_per_s,second_derivative_m_per_s2",errors)
 @assert all([12,6,3] .< collect(errors[end-1][2:end])./collect(errors[end][2:end]))
 
-# Tutorial data files for the three worked five-act tutorials.
+# Tutorial data files for the four worked five-act tutorials.
+record("tut_overturning_curve","u,x_m,z_m",zip(jet_u,jet_x,jet_z))
+record("tut_contour","spans,position_m,unit_tangent,area_m2",
+       ((e.n,e.position,e.tangent,e.area) for e in ring_errors))
 record("tut_gauge_samples","time_s,clean_m,het_m,spiked_m,sd_m",
        zip(gauge_t,gauge_clean,het_record,spiked_record,gauge_sd))
 tg_grid = collect(0.0:0.02:6.0)

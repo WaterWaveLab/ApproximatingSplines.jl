@@ -32,7 +32,7 @@ julia --startup-file=no --project=test/plots test/plots/runtests.jl
 make measure docs check
 ```
 
-Run each changed example alone and in reading order. The three worked five-act tutorials live in `docs/examples/tut_gauge.jl`, `docs/examples/tut_rating.jl` and `docs/examples/tut_bathymetry.jl`, paired with `docs/src/tutorial-*.md` and `docs/manual/tutorials.typ`. A change to a measured number must come from `docs/measure.jl`. The shared documentation tool checks Julia help, both versions of each page and the page numbers in the manual. Regenerate the diagrams with Python 3, NumPy, Matplotlib and the bundled `docs/plots/house_style.py` module.
+Run each changed example alone and in reading order. The four worked five-act tutorials live in `docs/examples/tut_gauge.jl`, `docs/examples/tut_rating.jl`, `docs/examples/tut_bathymetry.jl` and `docs/examples/tut_overturning_curve.jl`, paired with `docs/src/tutorial-*.md` and `docs/manual/tutorials.typ`. A change to a measured number must come from `docs/measure.jl`. The shared documentation tool checks Julia help, both versions of each page and the page numbers in the manual. Regenerate the diagrams with Python 3, NumPy, Matplotlib and the bundled `docs/plots/house_style.py` module.
 
 Compare the banded factor with an independent dense problem. Check both signs of an integral, a crossing at a knot, an exactly flat interval, the closing seam and a rank failure. A synthetic perturbation must be identified as such. Keep the published hydraulic data separate from synthetic cases and preserve their units and source locators. Do not use or translate any legacy implementation.
 

@@ -21,7 +21,8 @@ def fig_to_rgb(fig):
     return np.ascontiguousarray(buf[:, :, :3])
 
 
-def save_gif(frames, path, fps=16, end_hold_ms=0, max_colors=64, dither=False):
+def save_gif(frames, path, fps=16, end_hold_ms=0, max_colors=64, dither=False,
+             preserve_background=False):
     """Save a sequence of uint8 RGB arrays as an optimized looping house-style GIF.
 
     Parameters
@@ -37,6 +38,8 @@ def save_gif(frames, path, fps=16, end_hold_ms=0, max_colors=64, dither=False):
         (use 0 for seamless periodic wave loops).
     max_colors : int
         Palette size (48-64 for 1D curves, 96-128 for 2D contour/field plots).
+    preserve_background : bool
+        Keep the exact colour of the blank top-left corner after quantization.
     dither : bool
         Enable Bayer/Sierra dithering (False for crisp 1D line art, True for smooth 2D colormaps).
     """
@@ -66,6 +69,14 @@ def save_gif(frames, path, fps=16, end_hold_ms=0, max_colors=64, dither=False):
         Image.fromarray(fr, mode="RGB").quantize(palette=palette_img, dither=dither_mode)
         for fr in frames
     ]
+
+    if preserve_background:
+        # Median cut can blend the paper with antialiased edges.
+        palette = paletted[0].getpalette()
+        start = 3 * paletted[0].getpixel((0, 0))
+        palette[start:start+3] = frames[0][0, 0].tolist()
+        for frame in paletted:
+            frame.putpalette(palette)
 
     with tempfile.TemporaryDirectory() as tmp:
         raw_gif = Path(tmp) / "raw.gif"
@@ -100,7 +111,7 @@ def save_gif(frames, path, fps=16, end_hold_ms=0, max_colors=64, dither=False):
 
 
 def draw_sequence(key, description, data, selected, draw, stamp, xlabel, ylabel,
-                  *, periodic=False, height=2.3):
+                  *, periodic=False, height=2.3, preserve_background=False):
     """Draw each still and its corresponding GIF frame with the same renderer and limits."""
     from style import docs, hs, plt, save
 
@@ -109,15 +120,23 @@ def draw_sequence(key, description, data, selected, draw, stamp, xlabel, ylabel,
         if problems:
             raise ValueError((key, problems))
 
-    if not 36 <= len(data) <= 56 or len(selected) != 3:
+    if not 36 <= len(data) <= 56 or len(selected) not in (3, 4):
         raise ValueError(f"Check the frame selection for {key}")
-    fig, axes = plt.subplots(1, 3, sharey=True, figsize=(hs.WIDTH, height))
-    for ax, i in zip(axes, selected):
+    rows, cols = (2, 2) if len(selected) == 4 else (1, 3)
+    fig, axes = plt.subplots(rows, cols, sharex=rows == 2, sharey=True,
+                             figsize=(hs.WIDTH, height))
+    for ax, i in zip(axes.flat, selected):
         draw(ax, data[i])
         ax.set_title(stamp(data[i]), loc="center", fontsize=10, pad=5)
-    axes[0].set_ylabel(ylabel)
-    axes[1].set_xlabel(xlabel)
-    handles, labels = axes[0].get_legend_handles_labels()
+    if rows == 2:
+        for ax in axes[:, 0]:
+            ax.set_ylabel(ylabel)
+        for ax in axes[-1]:
+            ax.set_xlabel(xlabel)
+    else:
+        axes[0].set_ylabel(ylabel)
+        axes[1].set_xlabel(xlabel)
+    handles, labels = axes.flat[0].get_legend_handles_labels()
     if handles:
         fig.legend(handles, labels, loc="outside upper center", ncol=len(handles))
     check(fig)
@@ -151,7 +170,8 @@ def draw_sequence(key, description, data, selected, draw, stamp, xlabel, ylabel,
         frames.append(fig_to_rgb(fig))
     plt.close(fig)
     path = save_gif(frames, docs / "figures" / (key + ".gif"), fps=16,
-                    end_hold_ms=0 if periodic else 500, max_colors=64, dither=False)
+                    end_hold_ms=0 if periodic else 500, max_colors=64, dither=False,
+                    preserve_background=preserve_background)
     if path.stat().st_size >= 650_000:
         raise ValueError(f"{path} exceeds the size limit")
     print(f"{key}: {len(frames)} frames, {path.stat().st_size:,} bytes")

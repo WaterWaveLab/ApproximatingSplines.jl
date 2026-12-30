@@ -23,5 +23,5 @@ Key conventions: fitted `Spline` objects are callable, nonperiodic splines raise
 - [Conventions and tests](https://raw.githubusercontent.com/WaterWaveLab/ApproximatingSplines.jl/main/AGENTS.md): Numerical rules and verification commands.
 - [Agent guide](https://raw.githubusercontent.com/WaterWaveLab/ApproximatingSplines.jl/main/docs/agent/SKILL.md): Concise recipes for fitting, conservation and uncertainty.
 - [Validation targets](https://raw.githubusercontent.com/WaterWaveLab/ApproximatingSplines.jl/main/VALIDATION.md): Reproducible numerical tolerances and benchmarks.
-- [Online manual and pages](https://waterwavelab.org/docs/ApproximatingSplines/): Searchable pages, three five-act tutorials, plain-text twins and Typst PDF manual.
+- [Online manual and pages](https://waterwavelab.org/docs/ApproximatingSplines/): Searchable pages, four five-act tutorials including overturning crests and closed contours, plain-text twins and Typst PDF manual.
 - [Module](https://raw.githubusercontent.com/WaterWaveLab/ApproximatingSplines.jl/main/src/ApproximatingSplines.jl): Public exports and module help.

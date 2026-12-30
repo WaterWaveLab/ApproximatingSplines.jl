@@ -8,7 +8,7 @@ export OPENBLAS_NUM_THREADS = 1
 export JULIA_NUM_THREADS = 1
 export MKL_NUM_THREADS = 1
 export RAYON_NUM_THREADS = 1
-PAGES = index tutorial-gauge tutorial-rating tutorial-bathymetry fitting smoothing constraints losses levels geometry hydraulics
+PAGES = index tutorial-gauge tutorial-rating tutorial-bathymetry tutorial-overturning-curve fitting smoothing constraints losses levels geometry hydraulics
 .NOTPARALLEL:
 .PHONY: docs check measure figures tutorials test
 docs check:
@@ -17,6 +17,7 @@ tutorials:
 	$(JULIA) --startup-file=no --project=. docs/examples/tut_gauge.jl
 	$(JULIA) --startup-file=no --project=. docs/examples/tut_rating.jl
 	$(JULIA) --startup-file=no --project=. docs/examples/tut_bathymetry.jl
+	$(JULIA) --startup-file=no --project=. docs/examples/tut_overturning_curve.jl
 measure:
 	$(JULIA) --startup-file=no --project=. docs/measure.jl
 	$(MAKE) figures

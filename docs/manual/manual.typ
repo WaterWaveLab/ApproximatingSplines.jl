@@ -13,7 +13,7 @@
   This guide shows how to make those choices and recover levels, slopes and areas from one fit. A depth survey shows how to transfer means to a finer grid and distinguish a measured total from a known one. Hydraulic measurements illustrate the importance of choosing coordinates.
 ],guide:[
   #v(4mm)
-  For a gauge start with @gauge and @levels, or work through the three step-by-step tutorials in @tutorials. For a noisy survey go straight to @measured and @shore. For a map of the bed use @surfaces for point soundings and @raster to transfer cell means to a new grid. The constructions in @space and @solution explain why these problems share a least-squares solver.
+  For a gauge start with @gauge and @levels, or work through the four step-by-step tutorials in @tutorials. For a noisy survey go straight to @measured and @shore. For a map of the bed use @surfaces for point soundings and @raster to transfer cell means to a new grid. The constructions in @space and @solution explain why these problems share a least-squares solver.
 ])
 
 = Which crest did the gauge see? <gauge>

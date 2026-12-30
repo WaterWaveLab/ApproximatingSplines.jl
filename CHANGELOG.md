@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 0.1.2
+
+- Add a fourth five-act worked tutorial (`tutorial-overturning-curve`, synchronized between the online documentation and the Typst manual) teaching parametric overturning wave crests and closed coastal contours with `fit_curve`, contrasting chord-length versus centripetal parameterization, verifying `C²` seam closure and Green's theorem enclosed area, and adding two static vector illustrations (`overturning_fold` and `closed_contour_fit`) plus a synchronized 46-frame animation (`overturning_crest`).
+
 ## 0.1.1
 
 - Add three new static SVG illustrations (`gauge_cycle`, `rating_datum`, and `shoal_cells`) and three synchronized animations (`gauge_spike`, `rating_stages`, and `shoal_sections`) as looping GIFs for the online documentation paired with static multi-panel key-frame SVG montages in the Typst manual across all three tutorials (`tutorial-gauge`, `tutorial-rating`, and `tutorial-bathymetry`).

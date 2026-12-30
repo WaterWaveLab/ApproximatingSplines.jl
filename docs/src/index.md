@@ -32,7 +32,9 @@ The least-squares crest time is [ordinary](@number) s. The Huber time is [clippe
 
 ## Choose the observation
 
-Start from the three worked five-act tutorials to practise full decisions from data to diagnostics: the [noisy wave gauge](tutorial-gauge.md), the [monotone river rating curve](tutorial-rating.md) and the [conservative bathymetry transfer](tutorial-bathymetry.md). For reference by topic, use [point readings](fitting.md) for B-spline least-squares samples and [smoothing](smoothing.md) for penalised splines following [Eilers1996](@cite) and [Wahba1990](@cite). A [physical constraint](constraints.md) can fix a value, slope or integral or impose shape restrictions. The [loss](losses.md) controls outliers and envelopes. The [level queries](levels.md) distinguish crossings from isolated contacts and intervals. See [geometry](geometry.md) for folded profiles, point soundings and volume-preserving histospline transfers following [Hiemstra2014](@cite). The [hydraulic comparisons](hydraulics.md) test published measurements and a steep transition.
+Choose one of four worked tutorials. Recover a crest from a [noisy wave gauge](tutorial-gauge.md), keep a [river rating curve](tutorial-rating.md) monotone, [transfer bathymetry](tutorial-bathymetry.md) between grids or [trace an overturning crest and a closed contour](tutorial-overturning-curve.md).
+
+For reference by topic, use [point readings](fitting.md) for B-spline least-squares samples and [smoothing](smoothing.md) for penalised splines following [Eilers1996](@cite) and [Wahba1990](@cite). A [physical constraint](constraints.md) can fix a value, slope or integral or impose shape restrictions. The [loss](losses.md) controls outliers and envelopes. The [level queries](levels.md) distinguish crossings from isolated contacts and intervals. See [geometry](geometry.md) for folded profiles, point soundings and volume-preserving histospline transfers following [Hiemstra2014](@cite). The [hydraulic comparisons](hydraulics.md) test published measurements and a steep transition.
 
 ## Julia help
 

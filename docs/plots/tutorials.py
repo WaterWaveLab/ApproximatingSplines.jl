@@ -1,10 +1,10 @@
 # Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
-"""Synthetic measurements and fitted curves from the three worked examples."""
+"""Synthetic measurements and fitted curves from the four worked examples."""
 from pathlib import Path
 import sys
 
 from anim_helper import draw_sequence
-from style import hs, np, plt, save
+from style import docs, hs, np, plt, save
 
 
 def read(key):
@@ -97,7 +97,89 @@ def shoal():
                   "East (m)", "Bed elevation (m)")
 
 
+def crest_profile(ax, rows):
+    _, x, z, gx, gz, tx, tz, _, width = rows.T
+    if width[0] > 0:
+        ax.axvspan(x[-1], tx[0], color=hs.SAND)
+        ax.plot([tx[0]] * 2, [tz[0] - .15, tz[0] + .15], color=hs.TEAL, lw=1)
+        ax.plot(tx[0], tz[0], "o", color=hs.TEAL, mfc="white", ms=5, zorder=5)
+    ax.plot(x, z, color=hs.NAVY, lw=1.8, label="Traced curve")
+    ax.plot(gx, gz, color=hs.WINE, ls=hs.DASHES[1], lw=1.2, label="Height graph")
+    ax.set(aspect="equal", xlim=(-1.08, 1.17), ylim=(-.18, 1.16),
+           xticks=[-1, 0, 1], yticks=[0, .5, 1])
+
+
+def crest_stamp(rows):
+    k, width = rows[0, -2:]
+    return f"Overhang {1000*width:.1f} mm   ·   κ = {k:.2f} m⁻¹".replace("-", "−")
+
+
+def overturning():
+    frames = sweep("fold")
+    fig, (left, right) = plt.subplots(1, 2, figsize=(hs.WIDTH, 2.48))
+    final = frames[-1]
+    crest_profile(left, final)
+    x, high, low, graph = read("heights")
+    left.plot([x, x], [low, high], "o:", mfc="white", color=hs.NAVY, lw=.8)
+    left.plot(x, graph, "s", color=hs.WINE, mfc="white", ms=4)
+    tx, tz = final[0, 5:7]
+    for dx, dy, label in ((0, -.42, "T"), (.30, 0, "N")):
+        left.annotate("", xy=(tx+dx, tz+dy), xytext=(tx, tz),
+                      arrowprops=dict(arrowstyle="-|>", lw=1, color=hs.TEAL))
+        left.text(tx+dx+.03, tz+dy, label, va="center", color=hs.TEAL, style="italic")
+    left.set(xlabel="Distance (m)", ylabel="Elevation (m)", xlim=(-1.08, 1.55),
+             ylim=(-.18, 1.42), title="Two heights at 0.84 m")
+
+    x, z, cx, cz, px, pz = read("jet").T
+    _, sx, sz = np.loadtxt(docs / "data/tut_overturning_curve.csv", delimiter=",", skiprows=2).T
+    right.plot(x, z, color=hs.TEAL, ls=hs.DASHES[2], lw=2, label="Exact")
+    right.plot(cx, cz, color=hs.WINE, ls=hs.DASHES[1], lw=1.4, label="Chord")
+    right.plot(px, pz, color=hs.NAVY, lw=1.3, label="Centripetal")
+    right.plot(sx, sz, "o", color=hs.SLATE, ms=3.3, mfc="white")
+    right.set(xlabel="Distance (m)", xlim=(.59, 1.05), ylim=(.775, 1.055),
+              xticks=[.6, .7, .8, .9, 1], yticks=[.8, .9, 1], aspect="equal",
+              title="Uneven samples near the lip")
+    hs.legend_outside(fig, ncol=5, handlelength=1.7, columnspacing=1.1)
+    save(fig, "overturning_fold", "A vertical line meets the traced crest twice and the height graph once. Near the lip, the centripetal fit stays closer to the exact arc than the chord fit.")
+
+    draw_sequence("overturning_crest", "A synthetic crest steepens and folds. The marker follows the vertical tangent and the shaded band grows to 360 mm.",
+                  frames, (0, 20, 32, 45), crest_profile, crest_stamp,
+                  "Distance (m)", "Elevation (m)", height=4.28, preserve_background=True)
+
+
+def closed_contour():
+    fig, (left, right) = plt.subplots(1, 2, figsize=(hs.WIDTH, 3.15))
+    x, y, xc, yc = read("boundary").T
+    sx, sy = read("noisy").T
+    left.plot(x, y, color=hs.NAVY, lw=1.75, label="Smoothed")
+    left.plot(xc, yc, color=hs.WINE, ls=hs.DASHES[1], lw=1, label="Circle")
+    left.plot(sx, sy, "o", color=hs.SLATE, mfc="white", ms=3, mew=.7, label="Samples")
+    for u, v, nx, ny in read("normals"):
+        left.annotate("", xy=(u+.32*nx, v+.32*ny), xytext=(u+.085*nx, v+.085*ny),
+                      arrowprops=dict(arrowstyle="-|>", color=hs.TEAL, lw=1))
+    left.plot(x[0], y[0], "D", color=hs.NAVY, mfc="white", ms=5)
+    left.annotate("Seam", xy=(x[0]-.06, y[0]), xytext=(.04, -.05),
+                  arrowprops=dict(arrowstyle="-", color=hs.SLATE, lw=.8))
+    left.set(xlim=(-1.4, 1.4), ylim=(-1.4, 1.4), aspect="equal",
+             xlabel="East (m)", ylabel="North (m)", xticks=[-1, 0, 1],
+             yticks=[-1, 0, 1], title="Close the noisy trace")
+
+    spans, *errors = np.loadtxt(docs / "data/tut_contour.csv", delimiter=",", skiprows=2).T
+    right.set_xscale("log", base=2)
+    right.set_yscale("log")
+    for i, (values, label) in enumerate(zip(errors, ("Position (m)", "Unit tangent", "Area (m²)"))):
+        right.plot(spans, values, **hs.series(i), label=label, ms=4.8)
+    right.set_xticks(spans, labels=[str(int(n)) for n in spans])
+    right.set(xlabel="Periodic spans", ylabel="Absolute error", title="Refine the clean circle",
+              ylim=(6e-9, 1e-3))
+    right.minorticks_off()
+    hs.legend_outside(fig, ncol=3)
+    save(fig, "closed_contour_fit", "Outward normals surround a smoothed circular shoal. The diamond marks the seam. On a separate clean circle, position and area errors fall faster than the unit tangent error.")
+
+
 if __name__ == "__main__":
     gauge()
     rating()
     shoal()
+    overturning()
+    closed_contour()
