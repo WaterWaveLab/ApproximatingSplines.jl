@@ -59,13 +59,13 @@ fine = cell_means(bed, 0:0.5:3, 0:0.5:2)
 @assert 0.25sum(fine) ≈ integral(bed, 0, 3, 0, 2) ≈ 17
 ```
 
-A smoothed fit can move individual means while keeping their measured total. The [survey examples](docs/src/geometry.md) compare grids and check the resulting slopes. Unequal cells can produce uneven automatic knots. With degree at least two on each smoothed axis, use `penalty=:roughness` with order two to preserve linear trends. The degree-one example above uses no smoothing.
+A smoothed fit can move individual means while keeping their measured total. The [survey examples](https://waterwavelab.org/docs/ApproximatingSplines/geometry.html) compare grids and check the resulting slopes. Unequal cells can produce uneven automatic knots. With degree at least two on each smoothed axis, use `penalty=:roughness` with order two to preserve linear trends. The degree-one example above uses no smoothing.
 
-For a profile, `confidence_band` treats prescribed quantities as fixed by default. Use `covariance=:sampling` when repeating the observations also changes the measured total. The [uncertainty guide](docs/src/levels.md) distinguishes instrument precision from other weights. For an envelope, `bootstrap_band` can resample complete observations with `resampling=:pairs`.
+For a profile, `confidence_band` treats prescribed quantities as fixed by default. Use `covariance=:sampling` when repeating the observations also changes the measured total. The [uncertainty guide](https://waterwavelab.org/docs/ApproximatingSplines/levels.html) distinguishes instrument precision from other weights. For an envelope, `bootstrap_band` can resample complete observations with `resampling=:pairs`.
 
 ## The manual
 
-The [guide source](docs/src/index.md) and [mathematical manual](docs/manual/manual.typ) share measured tables, figures and [runnable examples](docs/examples). See [docs/README.md](docs/README.md) for the exact commands to build `docs/build/manual.pdf` and the searchable web pages (`make docs check`) and to repeat every experiment and figure (`make measure`).
+The [online documentation](https://waterwavelab.org/docs/ApproximatingSplines/) and [mathematical manual](https://waterwavelab.org/docs/ApproximatingSplines/manual.pdf) (built from [docs/manual/manual.typ](docs/manual/manual.typ)) share measured tables, figures and [runnable examples](docs/examples). See [docs/README.md](docs/README.md) for the exact commands to build `docs/build/manual.pdf` and the searchable web pages (`make docs check`) and to repeat every experiment and figure (`make measure`).
 
 ## Checks and licence
 
