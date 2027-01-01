@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 0.1.3
+
+- Update `README.md` installation instructions for Julia's `General` registry and link documentation and examples to the rendered pages on `https://waterwavelab.org/docs/ApproximatingSplines/`.
+- Collect Linux stable test coverage with Codecov upload in automated GitHub checks.
+
 ## 0.1.2
 
 - Add a fourth five-act worked tutorial (`tutorial-overturning-curve`, synchronized between the online documentation and the Typst manual) teaching parametric overturning wave crests and closed coastal contours with `fit_curve`, contrasting chord-length versus centripetal parameterization, verifying `C²` seam closure and Green's theorem enclosed area, and adding two static vector illustrations (`overturning_fold` and `closed_contour_fit`) plus a synchronized 46-frame animation (`overturning_crest`).

@@ -14,14 +14,11 @@ Use Julia 1.10 or later. Start Julia in any folder and paste these lines once.
 
 ```julia
 using Pkg
-Pkg.Registry.add("General")
-Pkg.Registry.add(Pkg.RegistrySpec(
-    url="https://github.com/WaterWaveLab/WaterWaveRegistry.git"))
 Pkg.activate("WaterWaveLab"; shared = true)
 Pkg.add("ApproximatingSplines")
 ```
 
-From then on start Julia with `julia --project=@WaterWaveLab`. The library depends only on the standard library `LinearAlgebra`.
+From then on start Julia with `julia --project=@WaterWaveLab`. The library depends only on the standard library `LinearAlgebra`. Sibling WaterWaveLab libraries not yet in `General` are available by also adding `https://github.com/WaterWaveLab/WaterWaveRegistry.git`.
 
 ## Find a crest
 
